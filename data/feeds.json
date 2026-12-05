@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:54:37.725Z",
+  "generatedAt": "2026-12-05T14:17:02.395Z",
   "categories": [
     {
       "id": "radar",
@@ -26,25 +26,502 @@
       "label": "France & Europe"
     }
   ],
-  "count": 176,
+  "count": 183,
   "items": [
     {
-      "id": "https://www.techmeme.com/261204/p2#a261204p2",
-      "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
-      "link": "https://www.techmeme.com/261204/p2#a261204p2",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796363101000,
-      "snippet": "Maggie Eastland / Bloomberg: Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package — Congress is moving closer to passing tougher restrictions on sales of Nvidia Corp.'s art"
+      "id": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+      "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+      "link": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1796479380000,
+      "snippet": "[TRIBUNE] Les assistants d’IA lisent désormais nos comptes et commencent à payer pour nous. Reste à savoir jusqu’où se fier à leurs réponses, et qui portera la responsabilité de leurs actes, estime Tony Phe, CTPO de Panoply."
     },
     {
-      "id": "https://www.techmeme.com/261204/p1#a261204p1",
-      "title": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
-      "link": "https://www.techmeme.com/261204/p1#a261204p1",
+      "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796478599000,
+      "snippet": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796476107000,
+      "snippet": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May."
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p8#a261205p8",
+      "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
+      "link": "https://www.techmeme.com/261205/p8#a261205p8",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1796360526000,
-      "snippet": "Jennifer Hiller / Wall Street Journal: A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation — Elon Musk wants data centers in space. Panthalassa raised $250 million to powe"
+      "ts": 1796472300000,
+      "snippet": "K. Oanh Ha / Bloomberg: A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally — In 2023, Jace Colvin was busy running her massage business. Divorced and with little time for dati"
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p7#a261205p7",
+      "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
+      "link": "https://www.techmeme.com/261205/p7#a261205p7",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796457901000,
+      "snippet": "Bloomberg: Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China — Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipm"
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p4#a261205p4",
+      "title": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)",
+      "link": "https://www.techmeme.com/261205/p4#a261205p4",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796453402000,
+      "snippet": "Yuki Naganawa / Nikkei Asia: Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment — Gifu, Japan — Japanese chip substrate maker and Nvidia supplier Ibiden said on Monday that "
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p2#a261205p2",
+      "title": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
+      "link": "https://www.techmeme.com/261205/p2#a261205p2",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796451602000,
+      "snippet": "Lynn Doan / Bloomberg: Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 — The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Exec"
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p1#a261205p1",
+      "title": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
+      "link": "https://www.techmeme.com/261205/p1#a261205p1",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796451001000,
+      "snippet": "Nick Wingfield / The Information: Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% — President Donald Trump initially asked for a 50% share of Nvidia's chip sales in Chi"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales",
+      "link": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796444839000,
+      "snippet": "President Donald Trump initially asked for a 50% share of Nvidia’s chip sales in China, and Jensen Huang initiated his intimate relationship with Alice Huang, the Nvidia CEO told lawmakers in a closed-door hearing earlier this week. Those were among the details in a 253-page tran"
+    },
+    {
+      "id": "https://www.techmeme.com/261204/p48#a261204p48",
+      "title": "Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president (Alicia Diaz/Bloomberg)",
+      "link": "https://www.techmeme.com/261204/p48#a261204p48",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796437801000,
+      "snippet": "Alicia Diaz / Bloomberg: Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president — Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that Commerce Secretary Howard Lutnic"
+    },
+    {
+      "id": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1796435773000,
+      "snippet": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 221 # Comments: 143"
+    },
+    {
+      "id": "https://www.techmeme.com/261204/p46#a261204p46",
+      "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
+      "link": "https://www.techmeme.com/261204/p46#a261204p46",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796435477000,
+      "snippet": "Steve Kopack / NBC News: The House Foreign Affairs Committee says Jensen Huang “claims to lack basic knowledge of Megaspeed” and refuses to repeat previous denials of AI chip smuggling — House members on Friday released a 253-page transcript of the Nvidia CEO's closed-door testim"
+    },
+    {
+      "id": "https://www.techmeme.com/261204/p45#a261204p45",
+      "title": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump (Bloomberg)",
+      "link": "https://www.techmeme.com/261204/p45#a261204p45",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796434564000,
+      "snippet": "Bloomberg: Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump — Nvidia Corp. Chief Executive Officer Jensen Huang claimed to lack knowledge about a key corporate client a"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796434148000,
+      "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796432312000,
+      "snippet": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security."
+    },
+    {
+      "id": "https://www.techmeme.com/261204/p44#a261204p44",
+      "title": "Transcript summary: Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during his closed-door testimony on December 1 (Associated Press)",
+      "link": "https://www.techmeme.com/261204/p44#a261204p44",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796431866000,
+      "snippet": "Associated Press: Transcript summary: Jensen Huang said “I do not recall” 138 times and “I don't know” 122 times during his closed-door testimony on December 1 — Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during his private inte"
+    },
+    {
+      "id": "https://echo.ls/dots-cwc/",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1796430762000,
+      "snippet": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 697 # Comments: 344"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796429687000,
+      "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796428601000,
+      "snippet": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company."
+    },
+    {
+      "id": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1796427155000,
+      "snippet": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, i"
+    },
+    {
+      "id": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1796425048000,
+      "snippet": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report"
+    },
+    {
+      "id": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1796424723000,
+      "snippet": "Large companies must offer a real person within 15 minutes or schedule a call."
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+      "link": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796423679000,
+      "snippet": "Nvidia delayed the filing of its third-quarter financial report to securities regulators for the second time, citing “material weaknesses” in internal controls as well as the company’s independent board investigation of CEO Jensen Huang, according to a Friday regulatory filing. N"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal",
+      "title": "Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal",
+      "link": "https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796422497000,
+      "snippet": "Anthropic published key internal metrics about its AI models that show steep improvement over the past year and reveal that its internal models outperform what the company has publicly released. The highly guarded figures released Friday include data on how well the models can pr"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796422055000,
+      "snippet": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1796421684000,
+      "snippet": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 218 # Comments: 45"
+    },
+    {
+      "id": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1796418727000,
+      "snippet": "Jensen Huang wants to believe Nvidia did nothing wrong."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+      "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796418367000,
+      "snippet": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday."
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796418162000,
+      "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears",
+      "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears",
+      "link": "https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796417156000,
+      "snippet": "Bitcoin fell below $50,000 for the first time since 2024 over investor fears that rapid artificial intelligence breakthroughs could threaten blockchain security. Bitcoin dropped 8% to $48,347 on Friday afternoon, while the total market value of bitcoin fell below $1 trillion. Eth"
+    },
+    {
+      "id": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1796413719000,
+      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "title": "Jensen Huang’s New Jackets",
+      "link": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796411729000,
+      "snippet": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796410335000,
+      "snippet": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    },
+    {
+      "id": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1796409903000,
+      "snippet": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Sen"
+    },
+    {
+      "id": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "source": "Crunchbase News",
+      "category": "capital",
+      "ts": 1796409601000,
+      "snippet": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent."
+    },
+    {
+      "id": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1796407399000,
+      "snippet": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 379 # Comments: 224"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+      "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796404503000,
+      "snippet": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga."
+    },
+    {
+      "id": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
+      "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip",
+      "link": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796400054000,
+      "snippet": "With the financial wind at its back, Amazon Web Services this week pushed deeper in two areas where it has been a laggard: AI chips and models. Its unveiling of a server chip system for powering AI apps faster than its other chips do, and an open-weight model to create such apps,"
+    },
+    {
+      "id": "https://an.dywa.ng/ecc.html",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1796400011000,
+      "snippet": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 942 # Comments: 634"
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/04/le-cyber-monday-bat-tous-les-records-aux-etats-unis-et-confirme-le-role-grandissant-de-lia-dans-les-achats-en-ligne/",
+      "title": "Le Cyber Monday bat tous les records aux États-Unis et confirme le rôle grandissant de l’IA dans les achats en ligne",
+      "link": "https://siecledigital.fr/2026/12/04/le-cyber-monday-bat-tous-les-records-aux-etats-unis-et-confirme-le-role-grandissant-de-lia-dans-les-achats-en-ligne/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1796398315000,
+      "snippet": "D’après une récente étude, le Cyber Monday a battu tous les records aux États-Unis. Des résultats qui montrent également le rôle de plus en plus important de l’IA dans les achats en ligne. Des ventes en ligne en augmentation pour le Cyber Monday Les consommateurs qui ont raté le "
+    },
+    {
+      "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "category": "capab",
+      "ts": 1796398206000,
+      "snippet": ""
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/04/wordpress-mise-sur-lintelligence-artificielle-pour-transformer-la-creation-de-sites-web/",
+      "title": "WordPress mise sur l’intelligence artificielle pour transformer la création de sites web",
+      "link": "https://siecledigital.fr/2026/12/04/wordpress-mise-sur-lintelligence-artificielle-pour-transformer-la-creation-de-sites-web/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1796398157000,
+      "snippet": "Pour que l’IA puisse générer le design d’un site tout en utilisant WordPress, il est déjà possible de faire appel à des agents comme Claude Code. Mais Automattic vient de faire une annonce assez intéressante. La société dévoile l’acquisition de Miles, un outil de conception repos"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "title": "The Public Interrogation of Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796396931000,
+      "snippet": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened."
+    },
+    {
+      "id": "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus",
+      "title": "Why the Data Center Bond Drought Puts Bridge Loans in Focus",
+      "link": "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796396456000,
+      "snippet": "Greetings! A dry spell in new bond issuance to finance data center projects has dragged on for the past couple of months. But if you’ve been looking for a fresh read on AI infrastructure, it’s worth watching the short-term bank loans that developers are still taking out. Data cen"
+    },
+    {
+      "id": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html",
+      "title": "Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches",
+      "link": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1796394328000,
+      "snippet": "D'après le New York Times de ce jeudi 3 décembre 2026, la NSA a demandé ces dernières semaines à OpenAI et Anthropic de suspendre leurs recherches en cryptographie. Elle voudrait aussi que la suite de ces travaux revienne à une petite équipe en lien étroit avec elle."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source": "MIT Technology Review",
+      "category": "monde",
+      "ts": 1796389800000,
+      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796389200000,
+      "snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    },
+    {
+      "id": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+      "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+      "link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+      "source": "Crunchbase News",
+      "category": "capital",
+      "ts": 1796385639000,
+      "snippet": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+      "title": "Can A.I. Help You Get a Second Date?",
+      "link": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796382517000,
+      "snippet": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”"
+    },
+    {
+      "id": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "title": "If Character.AI is sold, who protects the private chats of its global users?",
+      "link": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "source": "Rest of World",
+      "category": "monde",
+      "ts": 1796382000000,
+      "snippet": "Companion chatbot maker Character.AI will transfer the data and accounts of tens of millions of global users to a company backed by an investment firm."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "category": "monde",
+      "ts": 1796378400000,
+      "snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a simil"
+    },
+    {
+      "id": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+      "title": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+      "link": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+      "source": "ActuIA",
+      "category": "france",
+      "ts": 1796377422000,
+      "snippet": "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur."
+    },
+    {
+      "id": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
+      "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+      "link": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
+      "source": "Sifted",
+      "category": "capital",
+      "ts": 1796373957000,
+      "snippet": ""
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases",
+      "title": "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases",
+      "link": "https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796370900000,
+      "snippet": "Chinese AI developer DeepSeek announced a new safety risk management policy that lays out specific conditions for releasing its future models with open weights. In a policy summary released Thursday, DeepSeek introduced a three-tier system for evaluating risks around cyber offens"
+    },
+    {
+      "id": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1796369084000,
+      "snippet": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 618 # Comments: 414"
     },
     {
       "id": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
@@ -54,42 +531,6 @@
       "category": "capital",
       "ts": 1796360446000,
       "snippet": ""
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p70#a261203p70",
-      "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
-      "link": "https://www.techmeme.com/261203/p70#a261203p70",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796354705000,
-      "snippet": "Wall Street Journal: Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter — The company ended November with $50 billion in a measure of annualized revenue, roughly where it "
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p69#a261203p69",
-      "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
-      "link": "https://www.techmeme.com/261203/p69#a261203p69",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796353801000,
-      "snippet": "Natalie Lung / Bloomberg: DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed — DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access th"
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p68#a261203p68",
-      "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
-      "link": "https://www.techmeme.com/261203/p68#a261203p68",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796352303000,
-      "snippet": "Shikhar Gupta / CNBC: Nvidia says Jensen Huang's Thursday testimony demonstrates the company's “broad commitment” to “promote national security and American technology leadership” — Jensen Huang's public testimony Thursday demonstrated Nvidia's “broad commitment to partner with g"
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p67#a261203p67",
-      "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
-      "link": "https://www.techmeme.com/261203/p67#a261203p67",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796351102000,
-      "snippet": "Lu Wang / Bloomberg: Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May — Anthropic PBC is poised to join the Nasdaq 100 Index as part of its regular December reconstitutio"
     },
     {
       "id": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
@@ -108,33 +549,6 @@
       "category": "capital",
       "ts": 1796350189000,
       "snippet": "Senator Elizabeth Warren on Thursday told MSNOW that she would start the process of referring Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee to the Department of Justice for a perjury investigation. She said Huang “demonstrably lied to Congress,” without "
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p66#a261203p66",
-      "title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)",
-      "link": "https://www.techmeme.com/261203/p66#a261203p66",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796348701000,
-      "snippet": "Rohan Goswami / Semafor: Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave — Nvidia CEO Jensen Huang told senators Tuesday that he submitted his resignation of his own voli"
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p65#a261203p65",
-      "title": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
-      "link": "https://www.techmeme.com/261203/p65#a261203p65",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796347205000,
-      "snippet": "Ashley Gold / Semafor: Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors — THE SCOOP — The Trump administration's AI task force chairs agreed on Thursday to set official "
-    },
-    {
-      "id": "https://drawsolve.com/blog/building-with-ai",
-      "title": "I quit big tech to build with AI",
-      "link": "https://drawsolve.com/blog/building-with-ai",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796345748000,
-      "snippet": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an i"
     },
     {
       "id": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -164,24 +578,6 @@
       "snippet": "OpenAI and Anthropic made new discoveries in encryption systems currently in use, triggering the National Security Agency’s advisory to urge an immediate switch to updated encryption methods, the Financial Times reported Thursday citing the UK National Cyber Security Centre and m"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
-      "title": "Jensen Huang’s New Jackets",
-      "link": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
-      "source": "The New York Times",
-      "category": "usages",
-      "ts": 1796343984000,
-      "snippet": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?"
-    },
-    {
-      "id": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "title": "Personal Finance in Claude",
-      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796343785000,
-      "snippet": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 119 # Comments: 132"
-    },
-    {
       "id": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
       "title": "Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
       "link": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
@@ -206,7 +602,7 @@
       "source": "TechCrunch",
       "category": "capital",
       "ts": 1796341786000,
-      "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
+      "snippet": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation."
     },
     {
       "id": "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation",
@@ -216,42 +612,6 @@
       "category": "capital",
       "ts": 1796341626000,
       "snippet": "AI coding startup Cognition raised over $3 billion at a $78 billion valuation after the investment, the company announced Thursday. Existing investors Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures and growth investment firm Avenir led the financing"
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "title": "Silicon Valley, is this your king?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1796339700000,
-      "snippet": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated su"
-    },
-    {
-      "id": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796339387000,
-      "snippet": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 159 # Comments: 483"
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1796338754000,
-      "snippet": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of so"
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p64#a261203p64",
-      "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
-      "link": "https://www.techmeme.com/261203/p64#a261203p64",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796338501000,
-      "snippet": "Bloomberg: Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak — Nvidia Corp. is issuing one-time stock grants to some employees that vest in two years, an unusually short period fo"
     },
     {
       "id": "https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt",
@@ -290,24 +650,6 @@
       "snippet": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
     },
     {
-      "id": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1796334438000,
-      "snippet": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy "
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-      "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "source": "The New York Times",
-      "category": "usages",
-      "ts": 1796334405000,
-      "snippet": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods."
-    },
-    {
       "id": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
@@ -315,33 +657,6 @@
       "category": "capab",
       "ts": 1796333910000,
       "snippet": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
-    },
-    {
-      "id": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "title": "Congress to Jensen: Seriously?",
-      "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1796333816000,
-      "snippet": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing tec"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
-      "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
-      "source": "The New York Times",
-      "category": "usages",
-      "ts": 1796333126000,
-      "snippet": "The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence."
-    },
-    {
-      "id": "https://www.techmeme.com/261203/p60#a261203p60",
-      "title": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)",
-      "link": "https://www.techmeme.com/261203/p60#a261203p60",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796331901000,
-      "snippet": "Bloomberg: Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders — CoreWeave Inc. sealed a $4.35 billion investment-grade loan sale, capitalizing on strong investor demand t"
     },
     {
       "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
@@ -353,15 +668,6 @@
       "snippet": "Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished."
     },
     {
-      "id": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796329854000,
-      "snippet": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 272 # Comments: 58"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
       "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
       "link": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
@@ -371,24 +677,6 @@
       "snippet": "Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies."
     },
     {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1796329366000,
-      "snippet": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796327995000,
-      "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-    },
-    {
       "id": "https://www.theinformation.com/articles/snowflake-winning-ai-trade-salesforce",
       "title": "Why Snowflake Is Winning the AI Trade and Salesforce Isn’t",
       "link": "https://www.theinformation.com/articles/snowflake-winning-ai-trade-salesforce",
@@ -396,15 +684,6 @@
       "category": "capital",
       "ts": 1796327651000,
       "snippet": "Quarterly results from Snowflake and Salesforce on Wednesday provided another example of how software companies’ performance moves in opposite directions in the AI era, depending on the business models they started with."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796327531000,
-      "snippet": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
     },
     {
       "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
@@ -434,33 +713,6 @@
       "snippet": "Did some AI developers overcommit to renting servers they no longer need? That’s the sense we’ve gotten from conversations with people in the trenches of buying and selling graphics processing units. Brokers that sit in the middle of transactions say that some AI startups are qui"
     },
     {
-      "id": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "source": "Ars Technica",
-      "category": "capab",
-      "ts": 1796323146000,
-      "snippet": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796319394000,
-      "snippet": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796316008000,
-      "snippet": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
-    },
-    {
       "id": "https://huggingface.co/blog/allenai/molmo3",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "link": "https://huggingface.co/blog/allenai/molmo3",
@@ -468,24 +720,6 @@
       "category": "capab",
       "ts": 1796313332000,
       "snippet": ""
-    },
-    {
-      "id": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796313154000,
-      "snippet": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 457 # Comments: 150"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796312882000,
-      "snippet": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
     },
     {
       "id": "https://siecledigital.fr/2026/12/03/face-a-une-nouvelle-menace-les-geants-de-la-tech-appellent-a-renforcer-durgence-la-securite-des-systemes-informatiques/",
@@ -551,13 +785,13 @@
       "snippet": "Selon Emmanuel Macron, huit géants industriels vont créer une alliance afin de faire face à la concurrence chinoise et américaine . Il suffit de parler d’IA pour évoquer OpenAI, Anthropic, Kimi ou encore Qwen. Au vu de leur progression, l’Europe doit réagir pour combler son retar"
     },
     {
-      "id": "https://www.theinformation.com/briefings/exclusive-alphasense-readies-2027-ipo-700-million-credit-facility",
-      "title": "Exclusive: AlphaSense Readies for 2027 IPO With $700 Million Credit Facility",
-      "link": "https://www.theinformation.com/briefings/exclusive-alphasense-readies-2027-ipo-700-million-credit-facility",
-      "source": "The Information",
+      "id": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+      "title": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+      "link": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+      "source": "Crunchbase News",
       "category": "capital",
-      "ts": 1796301053000,
-      "snippet": "AI startup AlphaSense has secured a $700 million credit line led by J.P. Morgan, Goldman Sachs and Morgan Stanley as the firm prepares to go public next year, according to the company. “Putting this revolver in place is part of the preparation gearing up for a 2027 IPO,” said CEO"
+      "ts": 1796299232000,
+      "snippet": "Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month’s bigge"
     },
     {
       "id": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
@@ -596,24 +830,6 @@
       "snippet": "Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks."
     },
     {
-      "id": "https://www.theinformation.com/briefings/alice-huang-asked-nvidia-ceo-government-relations-job-lawmaker-says",
-      "title": "Alice Huang Asked Nvidia CEO for Government Relations Job, Lawmaker Says",
-      "link": "https://www.theinformation.com/briefings/alice-huang-asked-nvidia-ceo-government-relations-job-lawmaker-says",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796286885000,
-      "snippet": "Alice Huang, the former Megaspeed executive who had an affair with Jensen Huang, once asked the Nvidia CEO for a government affairs job focusing on China, U.S. Representative Gregory Meeks said, citing the testimony of Nvidia general counsel Tim Teter. Teter said Alice Huang had "
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing",
-      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing",
-      "link": "https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796280207000,
-      "snippet": "Nvidia CEO Jensen Huang plans to reiterate that he did not believe he or Nvidia knowingly enabled chip smuggling in his Thursday testimony in front of the Senate Banking Committee, according to a copy of his opening statement shared with reporters. “It is my belief that Nvidia ha"
-    },
-    {
       "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -630,87 +846,6 @@
       "category": "france",
       "ts": 1796270079000,
       "snippet": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. Le rapport Snabe, endossé par le sommet, propose une maiso"
-    },
-    {
-      "id": "https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington",
-      "title": "Nvidia’s Top Lawyer Has His Day in Washington",
-      "link": "https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796263974000,
-      "snippet": "Greetings! The Nvidia plot thickens. One day after the chipmaker’s CEO, Jensen Huang, testified at a marathon hearing on Capitol Hill, its general counsel, Tim Teter, got to spend most of the day in the congressional meatgrinder. Teter’s behind-closed-doors grilling in front of t"
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture",
-      "title": "Meta Said To Be Near Deal to Lease TPUs From Google-Blackstone Venture",
-      "link": "https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796257752000,
-      "snippet": "Meta Platforms is nearing a deal to rent Google’s AI chips from the search giant’s AI joint venture, Bloomberg reported. Meta will reportedly lease about 375 megawatts as part of a five-year lease deal expected to total tens of billions of dollars with Crux, a data center joint v"
-    },
-    {
-      "id": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
-      "title": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
-      "link": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796257689000,
-      "snippet": "Tesla has scrapped its planned next chip to power full self-driving capabilities, according to two people familiar with the matter, forcing the company to rethink its hardware strategy for its vehicles. Chief Executive Elon Musk decided to abandon the planned chip, called AI4.5, "
-    },
-    {
-      "id": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
-      "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
-      "link": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796256045000,
-      "snippet": "Chinese AI developers are rushing to extract capabilities from Google’s latest Gemini models through distillation after Anthropic and OpenAI cracked down on similar attempts in recent months, according to people with direct knowledge of the matter. Many Chinese AI firms are now t"
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
-      "title": "Exclusive: OpenAI Has Held Talks To Buy AI Agent Startup Cowboy Labs",
-      "link": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796250273000,
-      "snippet": "OpenAI has held talks with Cowboy Labs about a possible acquisition of the startup, which runs a marketplace for buying and selling agents made by developers, according to people familiar with the discussions. Cowboy was founded in November 2025 and emerged from stealth last mont"
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/aws-helps-openai-anthropic-models-run-private-data-centers",
-      "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
-      "link": "https://www.theinformation.com/briefings/aws-helps-openai-anthropic-models-run-private-data-centers",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796249925000,
-      "snippet": "Amazon Web Services, at its annual re:Invent customer conference, announced that customers can now process AI requests from OpenAI and Anthropic models in private data centers for the first time. This is made possible by a product called AWS AI Factories, a hardware package launc"
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/nsa-advises-immediate-switch-post-quantum-cryptography-ai-findings",
-      "title": "NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings",
-      "link": "https://www.theinformation.com/briefings/nsa-advises-immediate-switch-post-quantum-cryptography-ai-findings",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796249867000,
-      "snippet": "The National Security Agency on Wednesday called for an upgrade in all National Security Systems, which are federal information systems of a certain cybersecurity sensitivity, to accelerate their transition to cryptographic methods robust to being broken by quantum computers. The"
-    },
-    {
-      "id": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796245464000,
-      "snippet": "Article URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding Comments URL: https://news.ycombinator.com/item?id=50736151 Points: 202 # Comments: 110"
-    },
-    {
-      "id": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "source": "Ars Technica",
-      "category": "capab",
-      "ts": 1796239296000,
-      "snippet": "Google's voice models are finally getting the Gemini 4 treatment."
     },
     {
       "id": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
@@ -765,6 +900,15 @@
       "category": "monde",
       "ts": 1796217000000,
       "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to "
+    },
+    {
+      "id": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
+      "title": "Biotech Megarounds Are On The Rise, Boosted By AI",
+      "link": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
+      "source": "Crunchbase News",
+      "category": "capital",
+      "ts": 1796212859000,
+      "snippet": "This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025."
     },
     {
       "id": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
@@ -848,22 +992,13 @@
       "snippet": "Une étude de SE Ranking a montré que le CTR a chuté pour les trois premières positions sur Google, notamment depuis l’arrivée des AI Overviews. Beaucoup de professionnels s’intéressent aux citations dans les IA afin d’accroître leur visibilité. Il n’est pas surprenant que Google "
     },
     {
-      "id": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "id": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
       "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
-      "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
       "source": "The New York Times",
       "category": "usages",
       "ts": 1796143622000,
       "snippet": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough."
-    },
-    {
-      "id": "https://siecledigital.fr/2026/12/01/fetes-locales-evenements-associatifs-marches-de-noelles-affiches-generees-par-ia-sont-partout-et-font-debat/",
-      "title": "Fêtes locales, événements associatifs, marchés de Noël…Les affiches générées par IA sont partout et font débat",
-      "link": "https://siecledigital.fr/2026/12/01/fetes-locales-evenements-associatifs-marches-de-noelles-affiches-generees-par-ia-sont-partout-et-font-debat/",
-      "source": "Siècle Digital",
-      "category": "france",
-      "ts": 1796142634000,
-      "snippet": "Ces derniers mois, le recours à l’IA s’est démocratisé au point que les affiches générées par intelligence artificielle envahissent les villes et les villages. Une multiplication qui fait débat et commence à susciter de vives critiques. Des affiches générées par IA de plus en plu"
     },
     {
       "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -875,31 +1010,13 @@
       "snippet": ""
     },
     {
-      "id": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "source": "MIT Technology Review",
-      "category": "monde",
-      "ts": 1796130600000,
-      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in c"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "title": "Securing the enterprise with AI detection and response",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review",
-      "category": "monde",
-      "ts": 1796130000000,
-      "snippet": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "category": "monde",
-      "ts": 1796126400000,
-      "snippet": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne"
+      "id": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+      "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+      "link": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+      "source": "Crunchbase News",
+      "category": "capital",
+      "ts": 1796126443000,
+      "snippet": "Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker’s turn on Wall Street? OpenAI has already submitted a confidential draft registration statement for an initial public offering, and its president, Greg Brockman, said in November that he expects "
     },
     {
       "id": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
@@ -965,6 +1082,15 @@
       "snippet": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singu"
     },
     {
+      "id": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+      "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+      "link": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+      "source": "Crunchbase News",
+      "category": "capital",
+      "ts": 1796040005000,
+      "snippet": "When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from"
+    },
+    {
       "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "title": "Edge AI in wonderland",
       "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
@@ -974,15 +1100,6 @@
       "snippet": ""
     },
     {
-      "id": "https://siecledigital.fr/2026/11/30/openai-accuse-apple-de-tout-faire-pour-empecher-le-lancement-de-ses-futurs-appareils-ia/",
-      "title": "OpenAI accuse Apple de tout faire pour empêcher le lancement de ses futurs appareils IA",
-      "link": "https://siecledigital.fr/2026/11/30/openai-accuse-apple-de-tout-faire-pour-empecher-le-lancement-de-ses-futurs-appareils-ia/",
-      "source": "Siècle Digital",
-      "category": "france",
-      "ts": 1796037339000,
-      "snippet": "Les affaires de vol de secrets industriels ne sont pas rares dans le monde de la technologie. Ces informations représentent le nerf de la guerre pour les entreprises qui développent de nouveaux produits. Le secteur de l’intelligence artificielle n’échappe pas à ces litiges. Alors"
-    },
-    {
       "id": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
       "title": "Agentic Commerce and Cart Construction",
       "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
@@ -990,24 +1107,6 @@
       "category": "radar",
       "ts": 1796036400000,
       "snippet": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity."
-    },
-    {
-      "id": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
-      "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-      "link": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
-      "source": "Sifted",
-      "category": "capital",
-      "ts": 1796029215000,
-      "snippet": ""
-    },
-    {
-      "id": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
-      "title": "AI has solved maths' greatest problem. What next?",
-      "link": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
-      "source": "Sifted",
-      "category": "capital",
-      "ts": 1796014818000,
-      "snippet": ""
     },
     {
       "id": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
@@ -1190,15 +1289,6 @@
       "snippet": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize Huawei chips with a kernel improvement benchmark:…AscendGYM will help China do its own form of RSI…Researchers with th"
     },
     {
-      "id": "https://www.actuia.com/actualite/lia-de-conduite-de-yokogawa-devient-une-fonction-standard-de-centum/",
-      "title": "L'IA de conduite de Yokogawa devient une fonction standard de CENTUM",
-      "link": "https://www.actuia.com/actualite/lia-de-conduite-de-yokogawa-devient-une-fonction-standard-de-centum/",
-      "source": "ActuIA",
-      "category": "france",
-      "ts": 1795442192000,
-      "snippet": "Yokogawa ajoute à CENTUM R7.02, sorti le 19 novembre 2026, un bloc de contrôle par apprentissage par renforcement et un capteur logiciel par IA. L'algorithme FKDPP conduit depuis 2022 une colonne de butadiène à Yokkaichi, et Yokogawa a annoncé en octobre 2025 son déploiement sur "
-    },
-    {
       "id": "https://huggingface.co/blog/agentic-evals",
       "title": "How to build and maintain an agentic evaluation",
       "link": "https://huggingface.co/blog/agentic-evals",
@@ -1235,15 +1325,6 @@
       "snippet": ""
     },
     {
-      "id": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
-      "title": "An Interview With Eric Seufert About Agentic Commerce",
-      "link": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
-      "source": "Stratechery",
-      "category": "radar",
-      "ts": 1795086000000,
-      "snippet": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents."
-    },
-    {
       "id": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
       "title": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
       "link": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
@@ -1269,15 +1350,6 @@
       "category": "capab",
       "ts": 1795028023000,
       "snippet": ""
-    },
-    {
-      "id": "https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/",
-      "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition",
-      "link": "https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/",
-      "source": "Stratechery",
-      "category": "radar",
-      "ts": 1794999600000,
-      "snippet": "Nvidia's earnings were boring, and also a statement as to why Jensen Huang probably isn't coming back; then, Microsoft and Anthropic ship dueling operating system updates."
     },
     {
       "id": "https://huggingface.co/blog/moe-expert-streaming",
@@ -1521,15 +1593,6 @@
       "category": "capab",
       "ts": 1793281027000,
       "snippet": ""
-    },
-    {
-      "id": "https://restofworld.org/2026/africa-sovereign-ai-off-switch/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "title": "Why Africa needs its own AI off switch",
-      "link": "https://restofworld.org/2026/africa-sovereign-ai-off-switch/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "source": "Rest of World",
-      "category": "monde",
-      "ts": 1793268000000,
-      "snippet": "Africa must develop AI systems with local control to protect critical infrastructure such as mobile money networks from growing AI-powered cyberthreats."
     },
     {
       "id": "https://huggingface.co/blog/announcing-project-protostar",
