@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:21:48.974Z",
+  "generatedAt": "2026-12-07T16:56:08.035Z",
   "categories": [
     {
       "id": "radar",
@@ -26,88 +26,403 @@
       "label": "France & Europe"
     }
   ],
-  "count": 186,
+  "count": 181,
   "items": [
     {
-      "id": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
-      "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
-      "link": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+      "id": "https://www.techmeme.com/261207/p46#a261207p46",
+      "title": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China (Josh Boswell/CBS News)",
+      "link": "https://www.techmeme.com/261207/p46#a261207p46",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796661602000,
+      "snippet": "Josh Boswell / CBS News: Chinese filings detail Nvidia's 2020 “secret agreement” with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China — Nvidia made a “secret agreement” in 2020 with the Chinese government that helped state-controll"
+    },
+    {
+      "id": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1796659239000,
+      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/07/youtube-coupe-les-revenus-dabonnement-des-morceaux-100-ia-et-sattaque-aux-voix-clonees/",
+      "title": "YouTube coupe les revenus d’abonnement des morceaux 100 % IA et s’attaque aux voix clonées",
+      "link": "https://siecledigital.fr/2026/12/07/youtube-coupe-les-revenus-dabonnement-des-morceaux-100-ia-et-sattaque-aux-voix-clonees/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1796658914000,
+      "snippet": "Avec l’essor de l’intelligence artificielle, il est désormais beaucoup plus facile de créer des chaînes YouTube. Des agents IA peuvent notamment faciliter la recherche d’une niche et la création de contenus. Il n’est pas surprenant que la firme réagisse face aux musiques générées"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+      "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796658654000,
+      "snippet": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found."
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/07/le-bitcoin-sous-pression-face-aux-nouvelles-menaces-de-lia-et-de-linformatique-quantique/",
+      "title": "Le bitcoin sous pression face aux nouvelles menaces de l’IA et de l’informatique quantique",
+      "link": "https://siecledigital.fr/2026/12/07/le-bitcoin-sous-pression-face-aux-nouvelles-menaces-de-lia-et-de-linformatique-quantique/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1796658642000,
+      "snippet": "Ils sont nombreux à penser que l’intelligence artificielle aura les moyens de révolutionner leur quotidien, mais ce n’est pas forcément le cas dans tous les domaines. Si certains profitent d’une augmentation des revenus, d’autres, comme la NSA, avaient tiré la sonnette d’alarme. "
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796658453000,
+      "snippet": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p45#a261207p45",
+      "title": "An interview with OpenAI's Jakub Pachocki on enforcing a slowdown using \"perplexity\" scores, RSI progress, Anthropic sharing its perplexity scores, and more (Will Douglas Heaven/MIT Technology Review)",
+      "link": "https://www.techmeme.com/261207/p45#a261207p45",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796658300000,
+      "snippet": "Will Douglas Heaven / MIT Technology Review: An interview with OpenAI's Jakub Pachocki on enforcing a slowdown using “perplexity” scores, RSI progress, Anthropic sharing its perplexity scores, and more — Each time I speak to OpenAI's chief scientist, Jakub Pachocki, he sounds mor"
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/07/face-a-lexplosion-de-ses-depenses-openai-cherche-a-faire-decoller-son-chiffre-daffaires/",
+      "title": "Face à l’explosion de ses dépenses, OpenAI cherche à faire décoller son chiffre d’affaires",
+      "link": "https://siecledigital.fr/2026/12/07/face-a-lexplosion-de-ses-depenses-openai-cherche-a-faire-decoller-son-chiffre-daffaires/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1796658199000,
+      "snippet": "Alors que le groupe OpenAI prépare son entrée en Bourse, l’entreprise cherche désormais à faire décoller son chiffre d’affaires. Il faut dire que cette dernière fait face, cette année, à une explosion de ses dépenses. OpenAI se concentre désormais sur son chiffre d’affaires OpenA"
+    },
+    {
+      "id": "https://www.numerama.com/tech/2394719-amazon-coupe-presque-en-deux-le-prix-de-cet-immense-ecran-gaming-45%e2%80%b3-oled-incurve-de-lg.html",
+      "title": "Amazon coupe presque en deux le prix de cet immense écran gaming 45″ OLED incurvé de LG",
+      "link": "https://www.numerama.com/tech/2394719-amazon-coupe-presque-en-deux-le-prix-de-cet-immense-ecran-gaming-45%e2%80%b3-oled-incurve-de-lg.html",
       "source": "Numerama",
       "category": "france",
-      "ts": 1796562060000,
-      "snippet": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant."
+      "ts": 1796657633000,
+      "snippet": "[Deal du jour] Amazon fait passer l'écran gaming LG UltraGear 45GX900A à 799,99 € au lieu de 1 499,99 €. Ce modèle a une dalle OLED incurvée de 45 pouces qui monte à 240 Hz. La remise atteint 700 €, soit presque la moitié du prix."
     },
     {
-      "id": "https://www.techmeme.com/261206/p6#a261206p6",
-      "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
-      "link": "https://www.techmeme.com/261206/p6#a261206p6",
+      "id": "https://www.techmeme.com/261207/p44#a261207p44",
+      "title": "Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May (Iain Martin/Forbes)",
+      "link": "https://www.techmeme.com/261207/p44#a261207p44",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1796558700000,
-      "snippet": "Bloomberg: How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his pr"
+      "ts": 1796657402000,
+      "snippet": "Iain Martin / Forbes: Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May — Polish agentic startup Viktor's valuation has quadrupled to $2 billion just ten months after it"
     },
     {
-      "id": "https://www.techmeme.com/261206/p5#a261206p5",
-      "title": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)",
-      "link": "https://www.techmeme.com/261206/p5#a261206p5",
+      "id": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+      "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796656710000,
+      "snippet": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes."
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p43#a261207p43",
+      "title": "Kora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker (Tim Keary/Forbes)",
+      "link": "https://www.techmeme.com/261207/p43#a261207p43",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1796554203000,
-      "snippet": "New York Times: When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure “policymakers are aware of them” — John Ratcliffe, the C.I.A. director, said it was good China's efforts to obtain Nvidia chips had come i"
+      "ts": 1796656501000,
+      "snippet": "Tim Keary / Forbes: Kora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker — This voice experience is generated by AI. Learn more. … Agentic security is gaining traction across the "
     },
     {
-      "id": "https://www.techmeme.com/261206/p4#a261206p4",
-      "title": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
-      "link": "https://www.techmeme.com/261206/p4#a261206p4",
+      "id": "https://www.theinformation.com/articles/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research",
+      "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research",
+      "link": "https://www.theinformation.com/articles/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796655671000,
+      "snippet": "Monday marks the start of a new legislative session in California, and state lawmakers plan to introduce a raft of bills targeting AI companies. California State Senator Josh Becker is expected to introduce the main bill in the legislature supporting the slowing down of AI develo"
+    },
+    {
+      "id": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html",
+      "title": "Le « Mozart des maths » a tenté une expérience : lire une preuve IA de Claude en direct pour l’expliquer (et la comprendre)",
+      "link": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1796655126000,
+      "snippet": "Terence Tao, médaillé Fields en 2006, surnommé le « Mozart des maths », a tenté une expérience : lire en direct la preuve mathématique signée par Claude, l'IA d'Anthropic. Au fil de la séance, il schématise la construction comme le décalage d'une machine à écrire, demande un résu"
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p40#a261207p40",
+      "title": "Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months (Meta Newsroom)",
+      "link": "https://www.techmeme.com/261207/p40#a261207p40",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1796540401000,
-      "snippet": "Delphine Strauss / Financial Times: Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important — Soft skills that cannot be replicated by technology may become more important in econo"
+      "ts": 1796654416000,
+      "snippet": "Meta Newsroom: Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months — Takeaways — Muse is now available in the EU: Meta's personal AI agent helps carry out tasks and work t"
     },
     {
-      "id": "https://www.techmeme.com/261206/p3#a261206p3",
-      "title": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)",
-      "link": "https://www.techmeme.com/261206/p3#a261206p3",
+      "id": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1796653664000,
+      "snippet": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+    },
+    {
+      "id": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source": "Import AI",
+      "category": "radar",
+      "ts": 1796652165000,
+      "snippet": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at "
+    },
+    {
+      "id": "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals",
+      "title": "White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals",
+      "link": "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796652070000,
+      "snippet": "For the past eight months, as the Trump administration grappled with the implications of advancing AI models, then–Chief of Staff Susie Wiles was the White House’s undisputed AI wrangler. Wiles orchestrated the array of departments and agencies tasked with AI policy, routing thei"
+    },
+    {
+      "id": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+      "title": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
+      "link": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1796652015000,
+      "snippet": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place. Meta a plusieurs avantages sur la concurrence : un Muse peut accéder à vos mails, iMessage ou Whats"
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p39#a261207p39",
+      "title": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\" (Eric S. Raymond/@esrtweet)",
+      "link": "https://www.techmeme.com/261207/p39#a261207p39",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1796539803000,
-      "snippet": "Sarah Basford Canales / The Guardian: Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 — Tech company is using AI to identify more underage accounts but Australian commu"
+      "ts": 1796651403000,
+      "snippet": "Eric S. Raymond / @esrtweet: Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement “did the dirty work by spreading rumors” — The secret is that taking down Jensen Huang wasn't about national security or chips smug"
     },
     {
-      "id": "https://www.techmeme.com/261206/p2#a261206p2",
-      "title": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
-      "link": "https://www.techmeme.com/261206/p2#a261206p2",
+      "id": "https://www.techmeme.com/261207/p37#a261207p37",
+      "title": "Jane Street invests an additional $3B in CoreWeave to fund its backlog of operations through 2027-end, after investing $1B in April; CoreWeave also raises $650M (Aaron Weinman/Bloomberg)",
+      "link": "https://www.techmeme.com/261207/p37#a261207p37",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1796537700000,
-      "snippet": "Financial Times: Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia scand"
+      "ts": 1796650501000,
+      "snippet": "Aaron Weinman / Bloomberg: Jane Street invests an additional $3B in CoreWeave to fund its backlog of operations through 2027-end, after investing $1B in April; CoreWeave also raises $650M — Jane Street Group invested an additional $3 billion in CoreWeave Inc., in a deal the AI cl"
     },
     {
-      "id": "https://oleksgorpynich.com/blog/claude-drone",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
+      "id": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Technology Review",
+      "category": "monde",
+      "ts": 1796649000000,
+      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pacho"
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p34#a261207p34",
+      "title": "Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August (Bloomberg)",
+      "link": "https://www.techmeme.com/261207/p34#a261207p34",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796647200000,
+      "snippet": "Bloomberg: Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August — Higgsfield Inc. is preparing to close new funding that would value the artificial intelligence video startup a"
+    },
+    {
+      "id": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html",
+      "title": "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué »",
+      "link": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1796646660000,
+      "snippet": "Le comité de cinq physiciens chargé d'examiner la preuve d'OpenAI sur la théorie de Yang-Mills a mis en ligne tous les documents que l'entreprise lui avait confiés, sans les valider. Il reconnaît aussi que le premier théorème formel d'OpenAI était au départ un peu trop faible pou"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "title": "Welcome to the age of AI paranoia",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1796646600000,
+      "snippet": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a"
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p33#a261207p33",
+      "title": "Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times)",
+      "link": "https://www.techmeme.com/261207/p33#a261207p33",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796646301000,
+      "snippet": "New York Times: Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients — For years, the United States has blocked sales of powerful artificial intelligence chips to China, hopin"
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p32#a261207p32",
+      "title": "WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal)",
+      "link": "https://www.techmeme.com/261207/p32#a261207p32",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1796645700000,
+      "snippet": "Megan Graham / Wall Street Journal: WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 — Generative search is the fastest-growing category of ad spending, expected to hit nea"
+    },
+    {
+      "id": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html",
+      "title": "« Une sorte de régime réglementaire secret » : en coulisses, la NSA aurait déjà gelé les travaux d’Anthropic, OpenAI et Google sur le chiffrement",
+      "link": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1796642583000,
+      "snippet": "Les laboratoires d'IA auraient suspendu leurs travaux en cryptographie à la demande de la NSA, dès octobre 2026 pour certains. Selon Axios et Reuters, l'agence était alertée depuis l'été de leurs progrès, et voudrait désormais encadrer durablement ces recherches."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "category": "monde",
+      "ts": 1796642468000,
+      "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development "
+    },
+    {
+      "id": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+      "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "source": "Stratechery",
+      "category": "radar",
+      "ts": 1796641200000,
+      "snippet": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing."
+    },
+    {
+      "id": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "title": "The Gulf is putting AI models to the test on local customs and language",
+      "link": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "source": "Rest of World",
+      "category": "monde",
+      "ts": 1796641200000,
+      "snippet": "The UAE, Qatar, and Saudi Arabia have started setting exams for chatbots that work in Arabic, and the marks are shaping what the region builds next."
+    },
+    {
+      "id": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "source": "Hacker News",
       "category": "usages",
-      "ts": 1796512383000,
-      "snippet": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 251 # Comments: 97"
+      "ts": 1796627283000,
+      "snippet": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 182 # Comments: 53"
     },
     {
-      "id": "https://www.techmeme.com/261205/p15#a261205p15",
-      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
-      "link": "https://www.techmeme.com/261205/p15#a261205p15",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796511300000,
-      "snippet": "Bloomberg: Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% — After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest "
+      "id": "https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain",
+      "title": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+      "link": "https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796605271000,
+      "snippet": "WASHINGTON—A band of unlikely allies who have spent years trying to get America to build big energy infrastructure again is thankful that Big Tech gave Congress a villain this past week—and I don’t mean Jensen Huang. I’m speaking of permitting reform. I was in the capital to see "
     },
     {
-      "id": "https://www.techmeme.com/261205/p14#a261205p14",
-      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
-      "link": "https://www.techmeme.com/261205/p14#a261205p14",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796506200000,
-      "snippet": "The Information: Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew — Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company l"
+      "id": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "category": "capab",
+      "ts": 1796601600000,
+      "snippet": ""
+    },
+    {
+      "id": "https://www.theinformation.com/articles/nvidias-worsening-weakness",
+      "title": "Nvidia’s Worsening Weakness",
+      "link": "https://www.theinformation.com/articles/nvidias-worsening-weakness",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796598074000,
+      "snippet": "Greetings! I’m not so much waiting for the proverbial other shoe to drop in the Nvidia-Jensen Huang drama as I am sitting here expecting to see an anvil or a baby grand piano fall from the sky, Looney Tunes style. On Friday, Nvidia said in an SEC filing it would have to delay sub"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+      "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "link": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796593975000,
+      "snippet": "The National Security Agency is considering broad restrictions on cryptography research by AI companies, Reuters reported Sunday, citing people familiar with the matter. The potential rules include requiring people in the AI industry doing sensitive cryptography work to get U.S. "
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796593369000,
+      "snippet": "Anything is recommending that its app-building customers migrate to rival Replit."
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796588962000,
+      "snippet": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    },
+    {
+      "id": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1796588953000,
+      "snippet": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 436 # Comments: 446"
+    },
+    {
+      "id": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+      "link": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796583642000,
+      "snippet": "Businesses are starting to embrace Google’s new crop of Gemini models, propelling the company’s resurgence as a competitor to Anthropic and OpenAI on the AI frontier. Companies including AI coding-tools maker Replit and human resources software company Rippling have incorporated "
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796576700000,
+      "snippet": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1796574756000,
+      "snippet": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
+    {
+      "id": "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
+      "title": "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.",
+      "link": "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1796572847000,
+      "snippet": "OpenAI’s recent forecast for cash burn—$45 billion this year and $40 billion next year—means that the gap between the ChatGPT maker and rival Anthropic will continue to yawn for the foreseeable future. But the expected degree of difference varies widely, according to a review of "
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+      "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1796568448000,
+      "snippet": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate."
     },
     {
       "id": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -128,24 +443,6 @@
       "snippet": "Nvidia delayed the filing of its third-quarter financial report to securities regulators for the second time, citing “material weaknesses” in internal controls as well as the company’s independent board investigation of CEO Jensen Huang, according to a Friday regulatory filing. N"
     },
     {
-      "id": "https://www.techmeme.com/261205/p13#a261205p13",
-      "title": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
-      "link": "https://www.techmeme.com/261205/p13#a261205p13",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796500501000,
-      "snippet": "Bloomberg: Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors — As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about chip "
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1796500172000,
-      "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed the"
-    },
-    {
       "id": "https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
       "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
       "link": "https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
@@ -153,15 +450,6 @@
       "category": "capital",
       "ts": 1796498937000,
       "snippet": "Anthropic and OpenAI issued a rare joint statement Saturday seeking to calm fears about AI’s immediate impact on the cryptography that protects digital data while urging institutions to accelerate upgrades to their encryption systems. The coordinated communiqué followed mounting "
-    },
-    {
-      "id": "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
-      "title": "Le loup d’Intermarché fait son grand retour : où écouter la chanson de la nouvelle publicité ?",
-      "link": "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
-      "source": "Numerama",
-      "category": "france",
-      "ts": 1796498734000,
-      "snippet": "Intermarché a dévoilé ce samedi 5 décembre 2026 la suite de sa publicité de Noël avec le loup « mal-aimé ». Cette fois, c'est la chanson Toi et moi contre le monde entier de Claude François qui accompagne le court-métrage animé. Vous pouvez l'écouter sur les différentes plateform"
     },
     {
       "id": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -182,24 +470,6 @@
       "snippet": "Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company led in part by a former executive of Megaspeed, another data center firm the U.S. is investigating for smuggling Nvidia chips into China, according to two people with "
     },
     {
-      "id": "https://www.techmeme.com/261205/p12#a261205p12",
-      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
-      "link": "https://www.techmeme.com/261205/p12#a261205p12",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796492101000,
-      "snippet": "Anthropic: Anthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don't affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found we"
-    },
-    {
-      "id": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796491351000,
-      "snippet": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1161 # Comments: 774"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "title": "Jensen Huang does not recall",
       "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
@@ -207,15 +477,6 @@
       "category": "capital",
       "ts": 1796489111000,
       "snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
-    },
-    {
-      "id": "https://www.techmeme.com/261205/p11#a261205p11",
-      "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
-      "link": "https://www.techmeme.com/261205/p11#a261205p11",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796489101000,
-      "snippet": "Julie Bort / TechCrunch: OpenAI CFO says its ad business “annualized a $3B run rate” off Cyber Monday, “less than a month” after hitting $2B, but “it will take a bit” to become steady — OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tel"
     },
     {
       "id": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
@@ -227,15 +488,6 @@
       "snippet": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
     },
     {
-      "id": "https://www.techmeme.com/261205/p10#a261205p10",
-      "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
-      "link": "https://www.techmeme.com/261205/p10#a261205p10",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796486504000,
-      "snippet": "Alex Wickham / Bloomberg: The head of MI6 calls for “crisis hotlines” between the West and China on AI and says the world should prepare for “a period of broad, complex cyber disruption” — The head of Britain's foreign intelligence service, MI6, has called for crisis hotlines to "
-    },
-    {
       "id": "https://www.theinformation.com/articles/buffett-anti-jensen",
       "title": "Buffett Was the Anti-Jensen",
       "link": "https://www.theinformation.com/articles/buffett-anti-jensen",
@@ -243,33 +495,6 @@
       "category": "capital",
       "ts": 1796486493000,
       "snippet": "Welcome, Weekenders! The death of Warren Buffett, the billionaire former Berkshire Hathaway CEO, coming amid the resurrection of Jensen Huang, the billionaire Nvidia co-founder, presents a study of sharp contrasts, don’t it? On Tuesday, Buffett died at 96, prompting an outpouring"
-    },
-    {
-      "id": "https://mistral.ai/products/vibe/",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "link": "https://mistral.ai/products/vibe/",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796485116000,
-      "snippet": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 447 # Comments: 152"
-    },
-    {
-      "id": "https://www.techmeme.com/261205/p9#a261205p9",
-      "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
-      "link": "https://www.techmeme.com/261205/p9#a261205p9",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796484600000,
-      "snippet": "Jeanna Smialek / New York Times: As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps — Much of the world has been left on the outside as two superpowers remake the economic o"
-    },
-    {
-      "id": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1796482800000,
-      "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent y"
     },
     {
       "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
@@ -290,24 +515,6 @@
       "snippet": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May."
     },
     {
-      "id": "https://www.techmeme.com/261205/p8#a261205p8",
-      "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-      "link": "https://www.techmeme.com/261205/p8#a261205p8",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796472300000,
-      "snippet": "K. Oanh Ha / Bloomberg: A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally — In 2023, Jace Colvin was busy running her massage business. Divorced and with little time for dati"
-    },
-    {
-      "id": "https://www.techmeme.com/261205/p7#a261205p7",
-      "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
-      "link": "https://www.techmeme.com/261205/p7#a261205p7",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1796457901000,
-      "snippet": "Bloomberg: Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China — Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipm"
-    },
-    {
       "id": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
       "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales",
       "link": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
@@ -317,15 +524,6 @@
       "snippet": "President Donald Trump initially asked for a 50% share of Nvidia’s chip sales in China, and Jensen Huang initiated his intimate relationship with Alice Huang, the Nvidia CEO told lawmakers in a closed-door hearing earlier this week. Those were among the details in a 253-page tran"
     },
     {
-      "id": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796434148000,
-      "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
       "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
       "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
@@ -333,15 +531,6 @@
       "category": "usages",
       "ts": 1796432312000,
       "snippet": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796429687000,
-      "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
     },
     {
       "id": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
@@ -380,15 +569,6 @@
       "snippet": "Anthropic published key internal metrics about its AI models that show steep improvement over the past year and reveal that its internal models outperform what the company has publicly released. The highly guarded figures released Friday include data on how well the models can pr"
     },
     {
-      "id": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796422055000,
-      "snippet": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
-    },
-    {
       "id": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
       "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
       "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
@@ -407,15 +587,6 @@
       "snippet": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday."
     },
     {
-      "id": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796418162000,
-      "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-    },
-    {
       "id": "https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears",
       "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears",
       "link": "https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears",
@@ -423,15 +594,6 @@
       "category": "capital",
       "ts": 1796417156000,
       "snippet": "Bitcoin fell below $50,000 for the first time since 2024 over investor fears that rapid artificial intelligence breakthroughs could threaten blockchain security. Bitcoin dropped 8% to $48,347 on Friday afternoon, while the total market value of bitcoin fell below $1 trillion. Eth"
-    },
-    {
-      "id": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "category": "capab",
-      "ts": 1796413719000,
-      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
     },
     {
       "id": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
@@ -443,15 +605,6 @@
       "snippet": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?"
     },
     {
-      "id": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796410335000,
-      "snippet": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
-    },
-    {
       "id": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
       "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
       "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
@@ -459,24 +612,6 @@
       "category": "capital",
       "ts": 1796409601000,
       "snippet": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent."
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-      "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "source": "The New York Times",
-      "category": "usages",
-      "ts": 1796404503000,
-      "snippet": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga."
-    },
-    {
-      "id": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
-      "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip",
-      "link": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796400054000,
-      "snippet": "With the financial wind at its back, Amazon Web Services this week pushed deeper in two areas where it has been a laggard: AI chips and models. Its unveiling of a server chip system for powering AI apps faster than its other chips do, and an open-weight model to create such apps,"
     },
     {
       "id": "https://siecledigital.fr/2026/12/04/le-cyber-monday-bat-tous-les-records-aux-etats-unis-et-confirme-le-role-grandissant-de-lia-dans-les-achats-en-ligne/",
@@ -515,15 +650,6 @@
       "snippet": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened."
     },
     {
-      "id": "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus",
-      "title": "Why the Data Center Bond Drought Puts Bridge Loans in Focus",
-      "link": "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796396456000,
-      "snippet": "Greetings! A dry spell in new bond issuance to finance data center projects has dragged on for the past couple of months. But if you’ve been looking for a fresh read on AI infrastructure, it’s worth watching the short-term bank loans that developers are still taking out. Data cen"
-    },
-    {
       "id": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
@@ -531,15 +657,6 @@
       "category": "monde",
       "ts": 1796389800000,
       "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796389200000,
-      "snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
     },
     {
       "id": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
@@ -596,15 +713,6 @@
       "snippet": ""
     },
     {
-      "id": "https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases",
-      "title": "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases",
-      "link": "https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796370900000,
-      "snippet": "Chinese AI developer DeepSeek announced a new safety risk management policy that lays out specific conditions for releasing its future models with open weights. In a policy summary released Thursday, DeepSeek introduced a three-tier system for evaluating risks around cyber offens"
-    },
-    {
       "id": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
       "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
       "link": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
@@ -623,60 +731,6 @@
       "snippet": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab."
     },
     {
-      "id": "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral",
-      "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral",
-      "link": "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796350189000,
-      "snippet": "Senator Elizabeth Warren on Thursday told MSNOW that she would start the process of referring Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee to the Department of Justice for a perjury investigation. She said Huang “demonstrably lied to Congress,” without "
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "link": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1796348196000,
-      "snippet": "Article URL: https://www.youtube.com/watch?v=-1AajkwngqM Comments URL: https://news.ycombinator.com/item?id=50755200 Points: 139 # Comments: 39"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796344736000,
-      "snippet": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1796344552000,
-      "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says",
-      "title": "Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says",
-      "link": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796344505000,
-      "snippet": "OpenAI and Anthropic made new discoveries in encryption systems currently in use, triggering the National Security Agency’s advisory to urge an immediate switch to updated encryption methods, the Financial Times reported Thursday citing the UK National Cyber Security Centre and m"
-    },
-    {
-      "id": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
-      "title": "Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
-      "link": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796342559000,
-      "snippet": "Greetings! No matter how rotten your Thursday was, take solace in the fact that it probably wasn’t as bad as Jensen Huang’s. There have been a lot of public spankings of tech CEOs in Congressional hearings in recent years, but none of those people had to deal with questions about"
-    },
-    {
       "id": "https://huggingface.co/blog/qwen4",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "link": "https://huggingface.co/blog/qwen4",
@@ -686,24 +740,6 @@
       "snippet": ""
     },
     {
-      "id": "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation",
-      "title": "Cognition Raises Over $3 Billion at a $78 Billion Valuation",
-      "link": "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796341626000,
-      "snippet": "AI coding startup Cognition raised over $3 billion at a $78 billion valuation after the investment, the company announced Thursday. Existing investors Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures and growth investment firm Avenir led the financing"
-    },
-    {
-      "id": "https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt",
-      "title": "Jensen Huang’s Shifting Answers Leave Nvidia’s Export Compliance in Doubt",
-      "link": "https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796338029000,
-      "snippet": "Nvidia CEO Jensen Huang on Thursday faced hours of Congressional grilling over how his company operates, his extramarital affair with a woman some U.S. authorities reportedly suspect is a Chinese spy, and how banned Nvidia chips ended up in the hands of Chinese companies, includi"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
       "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
       "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
@@ -711,15 +747,6 @@
       "category": "usages",
       "ts": 1796337813000,
       "snippet": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning."
-    },
-    {
-      "id": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "Ars Technica",
-      "category": "capab",
-      "ts": 1796333910000,
-      "snippet": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
     },
     {
       "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
@@ -965,15 +992,6 @@
       "snippet": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model."
     },
     {
-      "id": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "source": "MIT Technology Review",
-      "category": "monde",
-      "ts": 1796205600000,
-      "snippet": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI "
-    },
-    {
       "id": "https://sifted.eu/articles/devotion-labs-founding-team/",
       "title": "Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab",
       "link": "https://sifted.eu/articles/devotion-labs-founding-team/",
@@ -1028,15 +1046,6 @@
       "snippet": "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du code source sur GitHub, peut-être avec l'aide d'agents d'IA. L'incident porte en interne le nom de Project Granite. D'après"
     },
     {
-      "id": "https://siecledigital.fr/2026/12/01/google-sapprete-a-repondre-a-lune-des-plus-grandes-attentes-des-professionnels-du-seo/",
-      "title": "Google répond enfin à l’une des plus grandes attentes des professionnels du SEO",
-      "link": "https://siecledigital.fr/2026/12/01/google-sapprete-a-repondre-a-lune-des-plus-grandes-attentes-des-professionnels-du-seo/",
-      "source": "Siècle Digital",
-      "category": "france",
-      "ts": 1796144814000,
-      "snippet": "Une étude de SE Ranking a montré que le CTR a chuté pour les trois premières positions sur Google, notamment depuis l’arrivée des AI Overviews. Beaucoup de professionnels s’intéressent aux citations dans les IA afin d’accroître leur visibilité. Il n’est pas surprenant que Google "
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
       "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
       "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
@@ -1073,15 +1082,6 @@
       "snippet": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it."
     },
     {
-      "id": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
-      "title": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
-      "link": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
-      "source": "Sifted",
-      "category": "capital",
-      "ts": 1796101306000,
-      "snippet": ""
-    },
-    {
       "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -1089,15 +1089,6 @@
       "category": "capab",
       "ts": 1796076902000,
       "snippet": ""
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
-      "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
-      "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
-      "source": "The New York Times",
-      "category": "usages",
-      "ts": 1796054928000,
-      "snippet": "The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology."
     },
     {
       "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -1341,15 +1332,6 @@
       "category": "capab",
       "ts": 1795392000000,
       "snippet": ""
-    },
-    {
-      "id": "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/",
-      "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo",
-      "link": "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/",
-      "source": "Stratechery",
-      "category": "radar",
-      "ts": 1795172400000,
-      "snippet": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery"
     },
     {
       "id": "https://huggingface.co/blog/inkling2mini",
@@ -1622,15 +1604,6 @@
       "snippet": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now LLMs are very bad at low-latency tasks:…Realtime-Bench says it’ll be a while till AI systems can p"
     },
     {
-      "id": "https://restofworld.org/2026/western-startups-realigning-chinese-ai-models/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "title": "Startups recalibrate Chinese AI for the West",
-      "link": "https://restofworld.org/2026/western-startups-realigning-chinese-ai-models/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "source": "Rest of World",
-      "category": "monde",
-      "ts": 1793617200000,
-      "snippet": "A growing number of startups are editing powerful Chinese open-weight models for Western businesses that are concerned about censorship and security."
-    },
-    {
       "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
       "title": "Granite Switch 4.1.1 — Update models like you update software",
       "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
@@ -1683,24 +1656,6 @@
       "category": "radar",
       "ts": 1793017912000,
       "snippet": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now How math could help alignment:…What the “industrialization of mathematics” means for safety…AI saf"
-    },
-    {
-      "id": "https://huggingface.co/blog/torch-neuronx-model-support",
-      "title": "Does Your Model Run on AWS Trainium? Look It Up",
-      "link": "https://huggingface.co/blog/torch-neuronx-model-support",
-      "source": "Hugging Face",
-      "category": "capab",
-      "ts": 1792713600000,
-      "snippet": ""
-    },
-    {
-      "id": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-      "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "source": "Hugging Face",
-      "category": "capab",
-      "ts": 1792707874000,
-      "snippet": ""
     }
   ],
   "syntheses": {}
