@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="theme-color" content="#0B0B0C" />
 <title>À propos — Stratosphérique</title>
-<meta name="description" content="À propos de Stratosphérique et de Nathalie Beugé : la vision, la méthode, l'usage de l'IA, le framework Stratégie Ikigai et le livre." />
+<meta name="description" content="Nathalie Beugé, co-fondatrice de Stratosphérique : quinze ans de stratégie, produit et innovation, ses réalisations sur Behance, ses articles sur Substack et sa méthode de conseil." />
 <link rel="canonical" href="https://www.stratospherique.com/manifeste.html" />
 
 <script type="application/ld+json">
@@ -165,6 +165,28 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 .reveal{animation:rise .6s ease both}
 @media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+/* Alignement éditorial avec la nouvelle page d'accueil */
+:root{--accent:#C9232D}
+.accent{color:var(--accent)}
+.mhero h1{font-size:clamp(2.6rem,6.1vw,5.5rem);max-width:19ch;letter-spacing:-.05em}
+.profile-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.profile-actions .btn:first-child,.menu .btn{background:var(--accent);border-color:var(--accent);color:white}
+.profile-actions .btn:first-child:hover,.menu .btn:hover{background:white;color:var(--accent)}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:36px}
+.resource{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.resource>img,.article-cover{width:100%;aspect-ratio:16/9;object-fit:cover}
+.resource-body{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;align-items:flex-start;gap:16px;flex:1}
+.resource-body h3{font-size:clamp(1.7rem,3.4vw,2.7rem)}
+.resource-body p{color:var(--slate);max-width:45ch}
+.resource-body .arrow-link{margin-top:auto}
+.article-cover{padding:clamp(22px,4vw,48px);background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between}
+.article-cover span,.article-cover small{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;color:rgba(255,255,255,.7)}
+.article-cover strong{font-family:var(--display);font-size:clamp(2.5rem,5.8vw,5rem);letter-spacing:-.055em;line-height:1}
+.resource:hover .arrow-link{color:var(--accent);border-color:var(--accent)}
+.credo .n,.mstep .mn{color:var(--accent)}
+section[id]{scroll-margin-top:78px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:700px){.resource-grid{grid-template-columns:1fr}.profile-actions .btn{justify-content:center}}
 </style>
 </head>
 
@@ -181,7 +203,7 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
     <nav class="menu" id="menu" aria-label="Navigation">
       <a href="./">Accueil</a>
       <a href="./manifeste.html" class="current" aria-current="page">À propos</a>
-      <a href="./inner-self.html">Inner Self</a>
+      <a href="./inner-self.html">Childhood in the Wood</a>
       <a href="./observatoire.html">Observatoire</a>
       <a class="btn" href="./#contact">Prendre contact</a>
     </nav>
@@ -194,8 +216,39 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 <section class="mhero" id="top">
   <div class="wrap">
     <span class="label eyebrow reveal">À propos</span>
-    <h1 class="reveal">La stratégie ne s'imite pas. Elle se clarifie.</h1>
-    <p class="sub reveal">Ce que je crois, comment je travaille, et d'où ça vient.</p>
+    <h1 class="reveal">Prendre de la hauteur.<br><span class="accent">Rester ancrée dans le réel.</span></h1>
+    <p class="sub reveal">Je suis Nathalie Beugé, co-fondatrice de Stratosphérique. Depuis quinze ans, je travaille à l'intersection de la stratégie, du produit, de l'innovation et de la transformation des organisations.</p>
+    <div class="profile-actions reveal"><a class="btn" href="https://www.behance.net/natbeuge" target="_blank" rel="noopener">Mon portfolio · Behance ↗</a><a class="btn btn-ghost" href="https://nathaliebeuge.substack.com/" target="_blank" rel="noopener">Mes articles · Substack ↗</a></div>
+  </div>
+</section>
+
+<!-- QUI -->
+<section id="qui">
+  <div class="wrap">
+    <div class="lead reveal"><span class="label eyebrow">Le parcours</span><h2>Nathalie Beugé</h2><p>Une pratique de la stratégie nourrie par l'expérience du terrain, la transmission et l'exploration.</p></div>
+    <div class="who reveal">
+      <div>
+        <h3>Construire et transformer.</h3>
+        <p>Quinze ans chez Decathlon, du développement digital à la stratégie produit et à l'innovation : des expériences clients en réalité virtuelle aux écosystèmes d'applications, en passant par les transformations d'organisation.</p>
+        <p>En 2025, Head of Design chez Pennylane, au cœur de la structuration des équipes et des pratiques produit dans un environnement en forte croissance.</p>
+      </div>
+      <div>
+        <h3>Transmettre et explorer.</h3>
+        <p>MBA EM Lyon, certifiée THIGA en Product Management et Product Marketing. Intervenante à l'ESSEC, j'écris sur la stratégie, la technologie et les transformations du travail.</p>
+        <p>Alpiniste, installée dans la vallée de Chamonix, je retrouve en montagne la même exigence qu'en entreprise : la qualité des décisions, la lecture du terrain et la force du collectif.</p>
+        <a class="arrow-link" href="https://www.linkedin.com/in/nathaliebeuge/" target="_blank" rel="noopener">Mon parcours sur LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- PORTFOLIO ET PUBLICATIONS -->
+<section class="wash" id="explorer">
+  <div class="wrap">
+    <div class="lead reveal"><span class="label eyebrow">Travaux &amp; publications</span><h2>Ce que je fais. Ce que j'explore.</h2></div>
+    <div class="resource-grid reveal">
+      <a class="resource" href="https://www.behance.net/natbeuge" target="_blank" rel="noopener"><img src="./assets/photos/case-one-app.webp" alt="Projet Decathlon One App" loading="lazy" decoding="async" width="800" height="500"><div class="resource-body"><span class="label">01 / BEHANCE</span><h3>Le portfolio.</h3><p>Études de cas, stratégies produit, projets d'innovation et expériences digitales. Les décisions et les méthodes derrière les réalisations.</p><span class="arrow-link">Explorer les projets ↗</span></div></a>
+      <a class="resource article-resource" href="https://nathaliebeuge.substack.com/" target="_blank" rel="noopener"><div class="article-cover" aria-hidden="true"><span>ALTITUDE NOTES</span><strong>Human × AI.</strong><small>Strategy · Technology · Transformation</small></div><div class="resource-body"><span class="label">02 / SUBSTACK</span><h3>Les articles.</h3><p>Analyses et réflexions sur la stratégie à l'ère de l'IA, l'adoption technologique et l'évolution de nos façons de travailler.</p><span class="arrow-link">Lire et s'abonner ↗</span></div></a>
+    </div>
   </div>
 </section>
 
@@ -243,13 +296,13 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
     <div class="lead reveal">
       <span class="label eyebrow">La méthode</span>
       <h2>Comprendre. Cibler. Déployer. Ancrer.</h2>
-      <p>Du terrain à l'usage. Je lis l'entreprise telle qu'elle est, je cible où la tech aide vraiment, je déploie, puis je veille à ce que l'usage s'installe.</p>
+      <p>Du terrain à l'impact. Comprendre l'entreprise telle qu'elle est, choisir les leviers de valeur, accompagner l'exécution et mesurer ce qui change réellement.</p>
     </div>
     <div class="method-grid reveal">
       <div class="mstep"><div class="mn">01</div><h3>Comprendre</h3><p>Systèmes, équipes, écosystème, valeurs.</p></div>
-      <div class="mstep"><div class="mn">02</div><h3>Cibler</h3><p>Où la tech est un vrai levier, et où non.</p></div>
+      <div class="mstep"><div class="mn">02</div><h3>Cibler</h3><p>Prioriser les leviers de valeur, technologiques ou non.</p></div>
       <div class="mstep"><div class="mn">03</div><h3>Déployer</h3><p>Mise en œuvre, intégration, accompagnement.</p></div>
-      <div class="mstep"><div class="mn">04</div><h3>Ancrer</h3><p>Mesurer l'usage et l'adoption.</p></div>
+      <div class="mstep"><div class="mn">04</div><h3>Ancrer</h3><p>Mesurer les résultats, l'usage et l'adoption.</p></div>
     </div>
     <p class="method-foot reveal">Une méthode que je transmets à l'ESSEC.</p>
   </div>
@@ -270,24 +323,6 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
     </div>
     <p class="ia-rule reveal">Formuler sa position avant de demander à l'IA. Elle renforce le jugement, elle ne le remplace pas.</p>
     <p class="ia-obs reveal"><a class="arrow-link" href="./observatoire.html" style="color:var(--paper);border-color:rgba(255,255,255,.4)">Ma veille, chaque matin : l'Observatoire</a></p>
-  </div>
-</section>
-
-<!-- QUI -->
-<section id="qui">
-  <div class="wrap">
-    <div class="lead reveal"><span class="label eyebrow">Qui je suis</span><h2>Nathalie Beugé</h2></div>
-    <div class="who reveal">
-      <div>
-        <h3>Le parcours</h3>
-        <p><b>Head of Product, 15 ans à relier les décisions produit aux résultats business.</b> Decathlon, du e-commerce à la direction de l'innovation digitale, puis Head of Design chez Pennylane.</p>
-        <p>MBA EM Lyon, certifiée THIGA en Product Management et Product Marketing. Intervenante à l'ESSEC. Alpiniste, basée aux Houches.</p>
-      </div>
-      <div>
-        <h3>Comment je travaille</h3>
-        <p>Je reste <b>hands-on</b> : je cadre, je fais, je vais au bout. Selon le périmètre, j'active un collectif de spécialistes, tout en restant votre interlocuteur unique.</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -314,7 +349,7 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
     <h2 class="reveal">Une stratégie à clarifier ?</h2>
     <div class="actions reveal">
       <a class="btn" href="https://calendar.app.google/BK3kgHikuWsr1CEn7" target="_blank" rel="noopener">Réserver un échange</a>
-      <a class="btn btn-ghost" href="./#offre">Voir l'offre</a>
+      <a class="btn btn-ghost" href="./#offre">Découvrir les missions</a>
     </div>
   </div>
 </section>
@@ -328,7 +363,9 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
       <a href="./">Accueil</a> ·
       <a href="./observatoire.html">Observatoire</a> ·
       <a href="./mentions-legales.html">Mentions légales</a> ·
-      <a href="https://www.linkedin.com/company/stratospherique/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.linkedin.com/company/stratospherique/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://www.behance.net/natbeuge" target="_blank" rel="noopener">Behance</a> ·
+      <a href="https://nathaliebeuge.substack.com/" target="_blank" rel="noopener">Substack</a>
     </div>
   </div>
 </footer>
