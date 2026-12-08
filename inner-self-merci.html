@@ -24,15 +24,66 @@ p{color:var(--muted);font-size:1.05rem;margin-bottom:14px}
 .sign{color:var(--ink);font-family:var(--serif);font-style:italic;font-weight:500;margin-top:26px}
 a{color:var(--ink);text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* Navigation commune Stratosphérique */
+header.site{position:fixed;inset:0 0 auto;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid #E7E7E4;color:#0B0B0C}
+header.site .bar{max-width:1320px;margin:0 auto;padding:16px clamp(20px,5vw,72px);display:flex;align-items:center;justify-content:space-between;gap:20px}
+header.site .brand{display:flex;align-items:center;gap:12px;color:#0B0B0C;text-decoration:none;flex-shrink:0}
+header.site .brand .mark{display:block;width:32px;height:32px}
+header.site .brand .word{font-family:Archivo,system-ui,sans-serif;font-size:1.32rem;font-weight:700;letter-spacing:-.02em}
+header.site .menu{display:flex;align-items:center;gap:clamp(15px,2vw,26px)}
+header.site .menu a{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:#626268;text-decoration:none;white-space:nowrap}
+header.site .menu a:hover,header.site .menu a.current{color:#C9232D}
+header.site .menu a.current{text-decoration:underline;text-underline-offset:5px}
+header.site .menu a.nav-contact{display:inline-flex;align-items:center;background:#C9232D;border:1px solid #C9232D;color:white;padding:10px 17px}
+header.site .menu a.nav-contact:hover{background:white;color:#C9232D}
+header.site .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;padding:8px;cursor:pointer}
+header.site .burger span{display:block;width:24px;height:2px;background:#0B0B0C}
+@media(max-width:1120px){header.site .burger{display:flex}header.site .menu{position:absolute;top:100%;right:clamp(20px,5vw,72px);display:none;flex-direction:column;align-items:flex-start;gap:18px;padding:24px;background:white;border:1px solid #E7E7E4;max-width:calc(100vw - 40px);opacity:1;transform:none;pointer-events:auto}header.site .menu.open{display:flex}}
+@media(min-width:1121px){header.site .menu{position:static;opacity:1;transform:none;pointer-events:auto}}
+footer.common-footer{background:#111113;color:#b8b8bd;padding:44px 0;margin-top:0;font:400 .82rem/1.6 Inter,system-ui,sans-serif}
+footer.common-footer .footer-inner{max-width:1320px;margin:auto;padding:0 clamp(20px,5vw,72px)}
+footer.common-footer .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:26px}
+footer.common-footer .footer-title{display:block;font:600 .69rem/1.5 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.1em;color:#b8b8bd;margin-bottom:12px}
+footer.common-footer .footer-name{font:700 1.3rem/1.2 Archivo,system-ui,sans-serif;color:white;margin-bottom:10px}
+footer.common-footer a{display:block;width:fit-content;color:white;text-decoration:none;margin:5px 0}
+footer.common-footer a:hover,footer.common-footer a[aria-current=page]{color:#FF777D}
+footer.common-footer .footer-bottom{border-top:1px solid #343438;margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer.common-footer .footer-bottom a{margin:0}
+header.site a:focus-visible,header.site button:focus-visible,footer.common-footer a:focus-visible{outline:2px solid #E35C60;outline-offset:3px}
+@media(max-width:760px){footer.common-footer .footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:390px){footer.common-footer .footer-grid{grid-template-columns:1fr}}
+
+body{display:block}main{min-height:70vh;padding-top:140px}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<header class="site" id="site">
+<div class="bar"><a class="brand" href="./" aria-label="Stratosphérique, accueil"><img class="mark" src="./assets/logo_black.svg" alt="" width="32" height="32"><span class="word">Stratosphérique</span></a>
+<button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
+<nav class="menu" id="menu" aria-label="Navigation principale">
+<a href="./#terrains">Expertises</a>
+<a href="./#offre">Missions</a>
+<a href="./#travaux">Réalisations</a>
+<a href="./observatoire.html">Observatoire</a>
+<a href="./manifeste.html">À propos</a>
+<a class="nav-contact" href="./#contact">Prendre contact</a>
+</nav></div></header>
 <main>
   <p class="rn"><b>I</b> · II · III · IV · V</p>
   <h1>Presque fait.</h1>
   <p class="lead">Un email de confirmation vient de partir vers ta boîte.</p>
   <p>Ouvre-le et clique sur le lien. Ton Jour 0 arrive juste après ce clic.</p>
-  <p class="note">Rien reçu d'ici quelques minutes ? Regarde dans les courriers indésirables ou l'onglet Promotions. L'expéditeur est « Nathalie · Inner Self ».<br><a href="/inner-self.html">Revenir à Inner Self</a></p>
+  <p class="note">Rien reçu d'ici quelques minutes ? Regarde dans les courriers indésirables ou l'onglet Promotions. L'expéditeur est « Nathalie · Inner Self ».<br><a href="/inner-self.html">Découvrir Childhood in the Wood</a></p>
 </main>
+<footer class="common-footer"><div class="footer-inner">
+<div class="footer-grid"><div><div class="footer-name">Stratosphérique</div><div>Clarity from altitude.<br>Strategy into execution.</div><a href="./#contact">Prendre contact</a></div>
+<div><span class="footer-title">Conseil</span><a href="./#terrains">Expertises</a><a href="./#offre">Missions</a><a href="./#travaux">Réalisations</a><a href="./manifeste.html">À propos</a></div>
+<div><span class="footer-title">Intelligence &amp; travaux</span><a href="./observatoire.html">Observatoire</a><a href="https://nathaliebeuge.substack.com/" target="_blank" rel="noopener noreferrer">Altitude Notes · Substack ↗</a><a href="https://www.behance.net/natbeuge" target="_blank" rel="noopener noreferrer">Portfolio · Behance ↗</a><a href="https://www.linkedin.com/company/stratospherique/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+<div><span class="footer-title">Projets indépendants</span><a href="./inner-self.html">Childhood in the Wood</a><a href="https://www.instagram.com/childhoodinthewood/" target="_blank" rel="noopener noreferrer">Instagram du projet ↗</a></div></div>
+<div class="footer-bottom"><span>© <span id="year"></span> Stratosphérique · Vallée de Chamonix · France</span><a href="./mentions-legales.html">Mentions légales &amp; confidentialité</a></div>
+</div></footer>
+<script>(function(){var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();var b=document.querySelector('header.site .burger'),m=document.getElementById('menu');if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');});});}})();</script>
 </body>
 </html>
