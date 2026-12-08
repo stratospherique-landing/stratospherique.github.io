@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<meta name="theme-color" content="#FAF6EE" />
-<title>Inner Self · Une méthode pour reprendre de l'altitude · Livret offert et retraite à Chamonix</title>
-<meta name="description" content="Inner Self, la méthode de Nathalie Beugé pour reprendre de l'altitude sur ta vie. Le jour où j'ai fait de la place, j'ai trouvé la mienne. Fais-toi de la place, tu y trouveras la tienne. Tes émotions t'appartiennent, tes choix aussi. Trois semaines pour ancrer, trois jours pour projeter, chez toi ou en retraite à Chamonix, trois mois pour cranter. Jour 0 offert, trois livrets pour la suite." />
+<meta name="theme-color" content="#F5F5F3" />
+<title>Childhood in the Wood — Faire de la place</title>
+<meta name="description" content="Childhood in the Wood, la méthode des cinq portes imaginée par Nathalie Beugé. Quatre carnets pour faire de la place, retrouver ce qui compte et choisir son chemin." />
 <link rel="canonical" href="https://www.stratospherique.com/inner-self.html" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -169,6 +169,27 @@ footer{background:var(--ink);color:rgba(250,246,238,.6);padding:44px 0;font-size
 @media(prefers-reduced-motion:reduce){.ihero .reveal{animation:none}}
 #livret{background:var(--warm)}
 .cinq{background:var(--cream)}
+/* Childhood in the Wood · calm editorial identity */
+:root{--cream:#F5F5F3;--ink:#1C1C1B;--muted:#626363;--line:rgba(28,28,27,.18);--line-soft:rgba(28,28,27,.08);--warm:#E9EAE7;--night:#1D1E1E;--accent:#BC292F}
+header.site{background:rgba(245,245,243,.94)}
+.childhood-word{font-family:var(--serif);font-weight:800;font-size:clamp(2.7rem,8vw,6.6rem);line-height:.86;letter-spacing:-.055em;margin:28px auto 42px}
+.childhood-word span{color:var(--accent)}
+.ihero h1{font-size:clamp(2rem,4vw,3.8rem)}
+.ihero .glyphs{margin-bottom:24px;color:var(--accent)}
+.ihero .glyphs svg{opacity:.9}
+.signature{font-style:italic}
+.rythme .n{color:var(--accent)}
+.rythme{margin-bottom:0}
+.collection{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:none}
+.collection .book{min-height:290px;padding:24px 20px}
+.collection .book h3{font-size:clamp(1.6rem,2.4vw,2.2rem)}
+.book-symbol{width:26px;height:26px;color:#E25D61;margin:12px 0}
+.collection-note{text-align:center;margin-top:30px;color:rgba(245,245,243,.75)}
+.suite .act .btn{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.suite .act .btn:hover{background:transparent;color:var(--cream)}
+section[id]{scroll-margin-top:80px}
+@media(max-width:940px){.collection{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.collection{grid-template-columns:1fr}.collection .book{min-height:0}.childhood-word{font-size:clamp(2.55rem,12vw,4.4rem)}}
 </style>
 </head>
 <body>
@@ -192,7 +213,7 @@ footer{background:var(--ink);color:rgba(250,246,238,.6);padding:44px 0;font-size
     <nav class="menu" id="menu" aria-label="Navigation">
       <a href="./">Accueil</a>
       <a href="./manifeste.html">À propos</a>
-      <a href="./inner-self.html" class="current" aria-current="page">Inner Self</a>
+      <a href="./inner-self.html" class="current" aria-current="page">Childhood in the Wood</a>
       <a href="./observatoire.html">Observatoire</a>
       <a class="btn" href="#contact">Prendre contact</a>
     </nav>
@@ -207,103 +228,45 @@ footer{background:var(--ink);color:rgba(250,246,238,.6);padding:44px 0;font-size
     <div class="glyphs reveal" aria-hidden="true">
       <svg><use href="#s1"/></svg><svg><use href="#s2"/></svg><svg><use href="#s3"/></svg><svg><use href="#s4"/></svg><svg><use href="#s5"/></svg>
     </div>
-    <span class="label eyebrow reveal">Inner Self · Une méthode pour reprendre de l'altitude</span>
-    <p class="hook reveal">Est-ce que je monte vers la vie que je désire, ou vers le sommet qu'on a choisi pour moi ?</p>
-    <h1 class="reveal">Tes émotions t'appartiennent. Tes choix aussi.</h1>
-    <p class="sign reveal">Tu vas les porter de toute façon. Alors autant qu'ils soient les tiens.</p>
-    <p class="sub reveal">Tes réponses sont déjà en toi. Elles t'attendent, à l'endroit où tu les avais laissées. Inner Self t'offre le temps, le rythme et la lenteur pour aller les cueillir : trois semaines pour ancrer, trois jours pour projeter, trois mois pour cranter.</p>
-    <div class="cta reveal">
-      <a href="#livret" class="btn">Je commence ce soir, c'est offert</a>
-      <a href="#retraite" class="btn btn-ghost">Les retraites à Chamonix</a>
-    </div>
+    <span class="label eyebrow reveal">Un projet de Nathalie Beugé</span>
+    <div class="childhood-word reveal">CHILDHOOD<br />IN THE WOOD<span>.</span></div>
+    <h1 class="reveal">Faire de la place.</h1>
+    <p class="sign reveal">Pour écouter les décisions qui font sens.</p>
+    <p class="sub reveal">Les décisions que tu prends construisent ton chemin. Quatre carnets, une méthode et du temps pour retrouver ce qui compte, imaginer la vie que tu désires et commencer à la construire.</p>
+    <div class="cta reveal"><a href="#livrets" class="btn">Découvrir les quatre carnets</a><a href="#methode" class="btn btn-ghost">La méthode</a></div>
   </div>
 </section>
 
-<!-- POUR QUI -->
+<!-- MANIFESTE -->
 <section class="coach" id="pour-qui">
   <div class="wrap inner">
-    <span class="label">Pour qui</span>
-    <p class="who">Si tu te reconnais ici, cette méthode est pour toi.</p>
-    <p>Pour toi qui es accompli·e. Le travail, le lieu, la vie que tu t'étais dessinée. Et certains soirs, quand tout le monde est couché, la question revient quand même.</p>
-    <p>Pour toi qui refais la liste tous les soirs. Demain je m'y mets. L'envie est entière, et tu n'arrives pas à démarrer.</p>
-    <p>Pour toi qui t'es déjà beaucoup cherché·e. Psy, coaching, lectures, retraites. Tu sais des choses sur toi. Et quelque chose, en dedans, attend encore d'être aligné.</p>
-    <p>Pour toi qui sais que la suite ne se trouvera pas dans un livre de plus. Mais dans le silence, dans la lenteur, et dans le courage de te regarder vraiment.</p>
-    <a class="arrow-link" href="#livret">Je commence ce soir</a>
+    <span class="label">Pourquoi ce projet ?</span>
+    <p class="who">« Le jour où j'ai fait de la place, j'ai trouvé la mienne. »</p>
+    <p>J'ai imaginé cette méthode à partir de ma propre expérience : apprendre à faire de la place, à me projeter dans une vie qui avait du sens pour moi et à transformer mes décisions en actions.</p>
+    <p>Childhood in the Wood est né de cette conviction : nous avons parfois besoin de retrouver notre curiosité, notre imagination et cette liberté de penser qui nous permet de voir autrement ce que nous croyions figé.</p>
+    <p class="signature">Nathalie Beugé</p>
   </div>
 </section>
 
 <!-- LA MÉTHODE -->
-<section class="methode" id="methode">
-  <div class="wrap">
-    <div class="head">
-      <span class="label">La méthode</span>
-      <h2>Ta vie a ses saisons.</h2>
-      <p>Chaque année, le même cycle revient : une période où tu travailles intensément, un temps où tu vis pleinement, puis le moment où tes efforts portent leurs fruits. Chaque saison t'emmène un peu plus haut. La méthode t'aide à vérifier que tu montes vers la vie que tu désires.</p>
-    </div>
-
-    <div class="rythme">
-      <div><div class="n">3</div><div class="u">semaines pour ancrer</div><p>Chez toi : une page d'écriture libre le matin, trois petits bonheurs et une intention pour demain le soir. Peu à peu, le bruit retombe et tu t'entends enfin.</p></div>
-      <div><div class="n">3</div><div class="u">jours pour projeter</div><p>Rien qu'à toi, chez toi ou en petit groupe à <a class="arrow-link" href="#retraite">Chamonix</a>. Une cérémonie du cacao, le dîner de ta vie, une pleine lune, et tes cinq questions.</p></div>
-      <div><div class="n">3</div><div class="u">mois pour cranter</div><p>Ce qui tient, c'est ce que tu répètes. Trois mois pour que tes choix prennent racine dans tes journées.</p></div>
-    </div>
-
+<section class="methode" id="methode"><div class="wrap">
+  <div class="head"><span class="label">La méthode des cinq portes</span><h2>Trois temps pour construire la suite.</h2><p>Un point de départ, puis trois rythmes complémentaires. Faire de la place, se projeter et inscrire ses choix dans le quotidien.</p></div>
+  <div class="rythme">
+    <div><div class="n">3</div><div class="u">semaines pour ancrer</div><p>Écrire, observer, retrouver ce qui compte.</p></div>
+    <div><div class="n">3</div><div class="u">jours pour projeter</div><p>Imaginer une vie qui te ressemble et lui donner une forme concrète.</p></div>
+    <div><div class="n">3</div><div class="u">mois pour cranter</div><p>Faire de tes choix des actes qui s'inscrivent dans le temps.</p></div>
   </div>
-</section>
+</div></section>
 
-<!-- LE LIVRET OFFERT -->
-<section id="livret">
-  <div class="wrap livret">
-    <div class="booklet" aria-hidden="true">
-      <div class="bt">Jour 0 · Offert</div>
-      <div class="bttl">Le point<br>zéro</div>
-      <div class="bsym">
-        <svg><use href="#s1"/></svg><svg><use href="#s2"/></svg><svg><use href="#s3"/></svg><svg><use href="#s4"/></svg><svg><use href="#s5"/></svg>
-      </div>
-    </div>
-    <div class="lbody">
-      <span class="label">Le livret offert</span>
-      <h2>Ton point zéro. Ce soir, tu commences.</h2>
-      <p>Le Jour 0, c'est le premier pas de la méthode, et il est offert. Ce soir, vingt minutes avant d'aller dormir : tu signes ton pacte avec toi-même, puis tu remplis tes quatre premières pages.</p>
-      <ul>
-        <li>Où j'en suis, ce soir.</li>
-        <li>Ce que je n'arrive pas à commencer.</li>
-        <li>Mes trois valeurs, classées.</li>
-        <li>La lettre à moi dans trois semaines, cachetée ce soir, ouverte à la fin d'Ancrer.</li>
-      </ul>
-      <p>Tu poses ton point de départ, noir sur blanc. Tout ce qui suit s'appuie dessus.</p>
-
-      <form class="optin" method="POST" action="https://618cb27d.sibforms.com/serve/MUIFAP8GPl0Jeo_6OHHj4MGgtVUWY3lhh_VIbCuUzG3fIW1AiMPOJrjXhwB2nChIkdYIIh5TRHa-XISFYNnBMF7ZoHTbrEXRx9QxaAtmDHoqiUoaMU8lbRMMCrYQqnhvlHCkK1x_-BWFcWfKmrdG-tH3YY0-aIIci2ftsfVSN7WdvYMPVnhNSRvWHY94sK7sG8bfsvTK7lHWIP2jVA==">
-        <div class="row">
-          <div>
-            <label class="f" for="f-prenom">Prénom</label>
-            <input type="text" id="f-prenom" name="PRENOM" autocomplete="given-name" required>
-          </div>
-          <div>
-            <label class="f" for="f-email">Email</label>
-            <input type="email" id="f-email" name="EMAIL" autocomplete="email" required>
-          </div>
-        </div>
-        <input type="hidden" name="locale" value="fr">
-        <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="new-password" aria-hidden="true">
-        <label class="consent">
-          <input type="checkbox" name="OPT_IN" value="1" required>
-          <span>J'accepte de recevoir les emails d'Inner Self et j'ai pris connaissance de la <a href="/mentions-legales.html#donnees" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:2px">politique de confidentialité</a>. Désinscription en un clic, à tout moment.</span>
-        </label>
-        <button type="submit" class="btn">Je reçois mon Jour 0</button>
-        <p class="after">Confirme ton email, ton Jour 0 arrive dans la foulée.</p>
-        <p class="after">Un espace de travail sur soi, à côté d'un médecin ou d'un thérapeute, jamais à leur place. Si ça ne va pas, le 3114 répond, gratuit, jour et nuit.</p>
-      </form>
-    </div>
-  </div>
-</section>
+<!-- Le Point zéro est présenté dans la collection ; distribution à confirmer avant lancement. -->
 
 <!-- LES CINQ ÉTAPES -->
 <section class="cinq" id="cinq-etapes">
   <div class="wrap">
     <div class="entry">
-      <div class="k">Les cinq étapes</div>
-      <h3>Cinq questions, une ascension.</h3>
-      <p>Tu les franchis pendant tes trois jours, dans l'ordre. Chaque étape a besoin de la précédente.</p>
+      <div class="k">Les cinq portes</div>
+      <h3>Cinq portes pour avancer.</h3>
+      <p>Cinq questions pour passer de ce que tu es à ce que tu veux construire.</p>
     </div>
     <ol class="etapes">
       <li class="etape"><svg aria-hidden="true"><use href="#s1"/></svg><span class="rn">I</span><h4>Qui es-tu ?</h4><p>Tu pars de ce qui est là, aujourd'hui.</p></li>
@@ -316,52 +279,23 @@ footer{background:var(--ink);color:rgba(250,246,238,.6);padding:44px 0;font-size
   </div>
 </section>
 
-<!-- LA SUITE · LIVRETS PAYANTS -->
-<section class="suite" id="livrets">
-  <div class="wrap">
-    <div class="head">
-      <span class="label">La suite</span>
-      <h2>Trois livrets, trois temps.</h2>
-      <p>Le Jour 0 te met en route. Ancrer te fait de la place. Projeter te fait franchir les cinq étapes. Cranter fait tenir ce que tu as choisi.</p>
-    </div>
-    <ol class="books">
-      <li class="book"><span class="bt">Livret 1</span><h3>Ancrer</h3><span class="tp">Trois semaines</span><p>Une page le matin, trois petits bonheurs le soir. Le bruit s'apaise, tu t'entends enfin.</p><a class="buy" href="https://beugenathalie.gumroad.com/l/ancrer" target="_blank" rel="noopener">Je commence · 19 €</a></li>
-      <li class="book"><span class="bt">Livret 2</span><h3>Projeter</h3><span class="tp">Trois jours</span><p>Trois jours rien qu'à toi : une cérémonie du cacao, le dîner de ta vie, une pleine lune, et tes cinq questions.</p><a class="buy" href="https://beugenathalie.gumroad.com/l/projeter" target="_blank" rel="noopener">Je pars · 39 €</a></li>
-      <li class="book"><span class="bt">Livret 3</span><h3>Cranter</h3><span class="tp">Trois mois</span><p>Ce qui tient, c'est ce que tu répètes, jour après jour.</p><span class="soon">Bientôt</span></li>
-    </ol>
-    <p style="text-align:center;color:var(--muted);font-size:.92rem;margin-top:28px">Les livrets se vivent dans l'ordre : le Jour 0, puis Ancrer, Projeter et Cranter.</p>
-  </div>
-</section>
+<!-- COLLECTION -->
+<section class="suite" id="livrets"><div class="wrap">
+<div class="head"><span class="label">La collection</span><h2>Quatre carnets. Un chemin.</h2><p>À imprimer, à annoter, à vivre. Un espace pour écrire, dessiner et donner une forme à tes décisions.</p></div>
+<ol class="books collection">
+<li class="book"><span class="bt">00 / POINT DE DÉPART</span><svg class="book-symbol" aria-hidden="true"><use href="#s1"/></svg><h3>Le point zéro</h3><span class="tp">Le premier pas · livret offert</span><p>Poser ce qui est là, aujourd'hui. Identifier ce qui compte et ce que tu souhaites mettre en mouvement.</p></li>
+<li class="book"><span class="bt">01 / TROIS SEMAINES</span><svg class="book-symbol" aria-hidden="true"><use href="#s2"/></svg><h3>Ancrer</h3><span class="tp">Faire de la place</span><p>Des rendez-vous d'écriture pour observer, écouter et retrouver ton propre rythme.</p></li>
+<li class="book"><span class="bt">02 / TROIS JOURS</span><svg class="book-symbol" aria-hidden="true"><use href="#s3"/></svg><h3>Projeter</h3><span class="tp">Imaginer la suite</span><p>Traverser les cinq portes, donner forme à tes aspirations et choisir une direction.</p></li>
+<li class="book"><span class="bt">03 / TROIS MOIS</span><svg class="book-symbol" aria-hidden="true"><use href="#s5"/></svg><h3>Cranter</h3><span class="tp">Mettre en mouvement</span><p>Transformer tes décisions en actions, observer tes avancées et ajuster ton chemin.</p></li>
+</ol>
+<p class="collection-note">La collection est en préparation. Suis le projet pour découvrir son lancement.</p>
+<div class="act"><a class="btn" href="https://www.instagram.com/childhoodinthewood/" target="_blank" rel="noopener">Suivre Childhood in the Wood</a></div>
+</div></section>
 
-<!-- LA RETRAITE -->
-<section class="retraite" id="retraite">
-  <div class="wrap grid">
-    <div>
-      <span class="label">Inner Altitude · Chamonix</span>
-      <h2>Tes trois jours, confiés à la montagne.</h2>
-      <p class="intro">Tes trois jours pour projeter, tu peux les vivre chez toi. Ou te laisser porter, en petit groupe, au pied du Mont-Blanc. Chaque session suit la pleine lune : on arrive quand elle croît, on repart quand elle culmine.</p>
-      <p class="intro"><strong>Toutes les dates sont ouvertes : réserve la lune qui te va.</strong> Une session part dès 6 inscrits. Les inscriptions ferment un mois avant, et la date se confirme à ce moment-là. Si le groupe n'est pas complet, ta place glisse simplement à la pleine lune suivante.</p>
-      <div class="act">
-        <a class="btn" id="cta-session" href="mailto:nathalie@stratospherique.com?subject=Inner%20Altitude%20%C2%B7%20inscription">Je réserve ma place</a>
-        <a class="arrow-link ig" href="https://www.instagram.com/inner_altitude_chamonix/" target="_blank" rel="noopener">Suivre @Inner_Altitude_Chamonix</a>
-      </div>
-    </div>
-    <ul class="sessions" id="sessions" aria-live="polite"></ul>
-  </div>
-</section>
+<!-- Les anciennes réservations de retraite ne sont plus proposées sur cette vitrine. -->
 
 <!-- CTA -->
-<section class="icta" id="contact">
-  <div class="wrap">
-    <span class="label eyebrow">Faire un pas</span>
-    <h2>Ton Jour 0 t'attend.</h2>
-    <p class="note">Le jour où j'ai fait de la place, j'ai trouvé la mienne.</p>
-    <div class="actions">
-      <a class="btn" href="#livret">Je commence ce soir</a>
-      <a class="btn btn-ghost" href="mailto:nathalie@stratospherique.com?subject=Inner%20Self%20%C2%B7%20%C3%A9change">Écrire à Nathalie</a>
-    </div>
-  </div>
-</section>
+<section class="icta" id="contact"><div class="wrap"><span class="label eyebrow">La suite s'écrit.</span><h2>Et si tu faisais de la place ?</h2><p class="note">Childhood in the Wood · Un projet indépendant de Nathalie Beugé.</p><div class="actions"><a class="btn" href="https://www.instagram.com/childhoodinthewood/" target="_blank" rel="noopener">Suivre le projet</a><a class="btn btn-ghost" href="mailto:nathalie@stratospherique.com?subject=Childhood%20in%20the%20Wood">Écrire à Nathalie</a></div></div></section>
 
 </main>
 
@@ -371,8 +305,8 @@ footer{background:var(--ink);color:rgba(250,246,238,.6);padding:44px 0;font-size
     <div>
       <a href="./">Accueil</a> ·
       <a href="./manifeste.html">À propos</a> ·
-      <a href="https://www.instagram.com/inner_altitude_chamonix/" target="_blank" rel="noopener">Instagram</a> ·
-      <a href="https://www.hpitalents.com/fr/pages/5-reseau-international/" target="_blank" rel="noopener">HPI Talents</a> ·
+      <a href="https://www.instagram.com/childhoodinthewood/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="./mentions-legales.html">Mentions légales</a> ·
       <a href="#top">Haut</a>
     </div>
   </div>
@@ -380,65 +314,9 @@ footer{background:var(--ink);color:rgba(250,246,238,.6);padding:44px 0;font-size
 
 <script>
 (function(){
-  /* SESSIONS INNER ALTITUDE
-     Règle : une session disparaît du site un mois avant son départ (clôture des inscriptions).
-     Ajouter les dates validées ici, au format AAAA-MM-JJ.
-     À VÉRIFIER : pleines lunes (IMCCE) avant d'ajouter une date. */
-  var SESSIONS=[
-    {start:'2026-11-20',end:'2026-11-22',lune:'mardi 24 novembre'},
-    {start:'2027-01-22',end:'2027-01-24',lune:'vendredi 22 janvier'},
-    {start:'2027-02-19',end:'2027-02-21',lune:'dimanche 21 février'},
-    {start:'2027-03-19',end:'2027-03-21',lune:'lundi 22 mars'}
-  ];
-  var MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
-  function d(x){var p=x.split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
-  var today=new Date(); today.setHours(0,0,0,0);
-  var list=SESSIONS.filter(function(v){var c=d(v.start); c.setMonth(c.getMonth()-1); return today<c;});
-  var ul=document.getElementById('sessions');
-  if(ul){
-    list.forEach(function(v){
-      var a=d(v.start), b=d(v.end);
-      var label=a.getDate()+' au '+b.getDate()+' '+MOIS[b.getMonth()]+' '+b.getFullYear();
-      if(a.getMonth()!==b.getMonth()) label=a.getDate()+' '+MOIS[a.getMonth()]+' au '+b.getDate()+' '+MOIS[b.getMonth()]+' '+b.getFullYear();
-      var li=document.createElement('li'); li.className='session open';
-      li.innerHTML='<div class="moon" aria-hidden="true"></div><div><div class="d">'+label+'</div><div class="m">Pleine lune le '+v.lune+'</div><a class="st" href="mailto:nathalie@stratospherique.com?subject='+encodeURIComponent('Inner Altitude · session du '+label)+'">Je réserve cette lune</a></div>';
-      ul.appendChild(li);
-    });
-    if(list.length<1){
-      var li=document.createElement('li'); li.className='session next';
-      li.innerHTML='<div class="moon" aria-hidden="true"></div><div><div class="d">Prochaine lune</div><div class="m">La date est annoncée sur Instagram en premier.</div></div>';
-      ul.appendChild(li);
-    }
-  }
-
-  var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
-  var burger=document.querySelector('.burger'), menu=document.getElementById('menu');
-  if(burger&&menu){
-    burger.addEventListener('click',function(){ var o=menu.classList.toggle('open'); burger.setAttribute('aria-expanded',o?'true':'false'); });
-    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }); });
-  }
-})();
-</script>
-<script>
-/* Jour 0 : envoi à Brevo en arrière-plan, puis redirection vers la page « Vérifie ta boîte ».
-   Brevo répond {"success":true} en JSON et n'applique pas sa redirection pour un envoi HTML classique. */
-(function(){
-  var f=document.querySelector('form.optin');
-  if(!f||!window.fetch)return;
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    /* Le remplissage automatique du navigateur peut remplir le champ piège anti-robots :
-       Brevo répond alors "success" mais n'envoie rien. On le vide avant l'envoi. */
-    var hp=f.querySelector('[name=email_address_check]'); if(hp) hp.value='';
-    var b=f.querySelector('button[type=submit]');
-    if(b){b.disabled=true;b.textContent='Envoi…';}
-    fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),mode:'no-cors'})
-      .then(function(){window.location.href='/inner-self-merci.html';})
-      .catch(function(){
-        if(b){b.disabled=false;b.textContent="Je reçois mon Jour 0";}
-        alert("L'inscription n'est pas passée. Réessaie dans un instant.");
-      });
-  });
+var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
+var burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+if(burger&&menu){burger.addEventListener('click',function(){var open=menu.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));});menu.querySelectorAll('a').forEach(function(link){link.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');});});}
 })();
 </script>
 </body>
