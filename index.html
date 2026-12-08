@@ -4,14 +4,14 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="theme-color" content="#0B0B0C" />
-<title>Stratosphérique — De la technologie déployée à la technologie adoptée</title>
-<meta name="description" content="De la technologie déployée à la technologie adoptée. VR dans 100 magasins de 20 pays, agents IA en production, une organisation portée de 22 à 50 personnes. Diagnostic, déploiement et suivi, par Nathalie Beugé." />
+<title>Stratosphérique — Conseil en stratégie, produit &amp; IA</title>
+<meta name="description" content="Conseil en stratégie, produit et IA. Stratosphérique accompagne les dirigeants et leurs équipes pour choisir les bons investissements, structurer leur organisation et mesurer les résultats." />
 <link rel="canonical" href="https://www.stratospherique.com/" />
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.stratospherique.com/" />
-<meta property="og:title" content="Stratosphérique — De la technologie déployée à la technologie adoptée" />
-<meta property="og:description" content="La technologie est la partie facile. Ce qui fait la différence se joue en dessous, dans la donnée, la mesure et la discipline." />
+<meta property="og:title" content="Stratosphérique — Conseil en stratégie, produit &amp; IA" />
+<meta property="og:description" content="Clarifier les choix stratégiques, aligner les équipes et transformer les investissements produit et IA en résultats mesurables." />
 <meta property="og:image" content="https://www.stratospherique.com/assets/og-cover.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 
@@ -24,7 +24,7 @@
       "@id": "https://www.stratospherique.com/#org",
       "name": "Stratosphérique",
       "alternateName": "Stratospherique",
-      "description": "La technologie est la partie facile. J'installe la donnée, la mesure et la discipline qui font décoller un déploiement.",
+      "description": "Conseil en stratégie, produit et intelligence artificielle : priorisation, organisation, adoption et mesure des résultats.",
       "url": "https://www.stratospherique.com/",
       "email": "nathalie@stratospherique.com",
       "identifier": "SIRET 97899900100016",
@@ -44,7 +44,7 @@
       "@type": "Person",
       "@id": "https://www.stratospherique.com/#nathalie",
       "name": "Nathalie Beugé",
-      "jobTitle": "Head of Product",
+      "jobTitle": "Co-fondatrice et consultante en stratégie produit",
       "worksFor": { "@id": "https://www.stratospherique.com/#org" },
       "alumniOf": ["Decathlon", "Pennylane", "EM Lyon"],
       "sameAs": ["https://www.linkedin.com/in/nathaliebeuge/", "https://www.behance.net/natbeuge", "https://www.malt.fr/profile/nathaliebeuge"]
@@ -253,6 +253,24 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 #egg.on{opacity:1;transform:translateX(-50%) translateY(0)}
 .hero .topo.pulse{animation:topopulse 2.6s ease}
 @keyframes topopulse{0%{opacity:.09}30%{opacity:.32}100%{opacity:.09}}
+/* Accent signature · commercial refresh */
+:root{--accent:#C9232D}
+.accent{color:var(--accent)}
+.hero h1{font-size:clamp(2.8rem,6.6vw,6.1rem);max-width:16ch;letter-spacing:-.055em;line-height:.99}
+.hero .topo{color:var(--accent);opacity:.12;transform:translate(-35%,-36%)}
+.hero .sub{max-width:62ch;color:var(--ink)}
+.hero .byline{margin-top:24px}
+.hero .cta .btn:first-child,.menu .btn{background:var(--accent);border-color:var(--accent);color:white}
+.hero .cta .btn:first-child:hover,.menu .btn:hover{background:white;color:var(--accent)}
+.terr .card{border-top-color:var(--accent)}
+.terr .tk{display:inline-block;color:var(--accent);margin-bottom:12px}
+.offer{border-top:3px solid var(--ink)}
+.offer:nth-child(2){border-top-color:var(--accent)}
+.offer:nth-child(2) .tag{color:var(--accent)}
+.offer-wide{border-top:0}
+section[id]{scroll-margin-top:78px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:600px){.hero h1{font-size:clamp(2.65rem,11vw,4rem)}.hero .byline{line-height:1.55}.hero .cta{margin-top:28px}.hero .topo{opacity:.08}.offer{padding:24px}}
 </style>
 </head>
 
@@ -267,10 +285,10 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
     </a>
     <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
     <nav class="menu" id="menu" aria-label="Navigation">
-      <a href="#top">Accueil</a>
-      <a href="#offre">Offre</a>
+      <a href="#terrains">Expertises</a>
+      <a href="#offre">Missions</a>
       <a href="./manifeste.html">À propos</a>
-      <a href="./inner-self.html">Inner Self</a>
+      <a href="#travaux">Réalisations</a>
       <a href="./observatoire.html">Observatoire</a>
       <a class="btn" href="#contact">Prendre contact</a>
     </nav>
@@ -300,23 +318,93 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 
   <div class="wrap">
     <div class="inner">
-      <span class="label eyebrow reveal">Adoption &amp; passage à l'échelle</span>
-      <h1 class="reveal d1">De la technologie déployée à la technologie adoptée.</h1>
-      <div class="byline reveal d2">Nathalie Beugé · Head of Product</div>
-      <p class="sub reveal d2">La technologie est la partie facile. Ce qui fait la différence se joue en dessous, dans la donnée, la mesure et la discipline. Quinze ans passés sur ce terrain, de la VR en magasin aux agents IA en production.</p>
+      <span class="label eyebrow reveal">Conseil en stratégie · Produit · IA</span>
+      <h1 class="reveal d1">Les bons choix.<br /><span class="accent">Leur impact réel.</span></h1>
+      <div class="byline reveal d2">Stratosphérique · Conseil aux dirigeants et aux équipes produit</div>
+      <p class="sub reveal d2">Nous accompagnons les entreprises qui doivent choisir où investir, structurer leur organisation et transformer leurs ambitions produit et IA en résultats mesurables.</p>
       <div class="cta reveal d3">
         <a href="https://calendar.app.google/BK3kgHikuWsr1CEn7" target="_blank" rel="noopener" class="btn">Réserver un échange</a>
-        <a href="#offre" class="btn btn-ghost">Voir l'offre</a>
+        <a href="#offre" class="btn btn-ghost">Découvrir nos missions</a>
       </div>
     </div>
     <div class="proof reveal">
-      <span class="pl">Track record</span>
+      <span class="pl">Expériences &amp; interventions</span>
       <div class="pitems">
-        <div><span class="n">Decathlon</span><span class="d">15+ ans</span></div>
-        <div><span class="n">Pennylane</span><span class="d">1 an</span></div>
-        <div><span class="n">ESSEC</span><span class="d">3 ans</span></div>
-        <div><span class="n">OSV</span><span class="d">3 ans</span></div>
+        <div><span class="n">Decathlon</span><span class="d">2009–2024</span></div>
+        <div><span class="n">Pennylane</span><span class="d">2025</span></div>
+        <div><span class="n">ESSEC</span><span class="d">Interventions</span></div>
+        <div><span class="n">OSV</span><span class="d">Interventions</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISES -->
+<section id="terrains" class="wash"><div class="wrap">
+<div class="reveal" style="max-width:64ch"><span class="label eyebrow">Vos enjeux</span><h2 style="font-size:clamp(1.9rem,4vw,3rem)">À quel moment avons-nous le plus de valeur pour vous ?</h2></div>
+<div class="terr reveal">
+<div class="card"><div><span class="tk">01 / STRATÉGIE</span><h3>Choisir où investir.</h3></div><p>Les opportunités se multiplient, les priorités aussi. Nous clarifions votre vision, hiérarchisons les paris produit et identifions les investissements qui méritent vos ressources.</p></div>
+<div class="card"><div><span class="tk">02 / ORGANISATION</span><h3>Retrouver de la vitesse.</h3></div><p>Vos équipes grandissent, les décisions ralentissent. Nous clarifions les responsabilités, les modes de décision et la manière dont la stratégie devient action.</p></div>
+<div class="card"><div><span class="tk">03 / INTELLIGENCE ARTIFICIELLE</span><h3>Passer du test à la valeur.</h3></div><p>Vos expérimentations IA ne changent pas encore le quotidien. Nous identifions les usages pertinents, les conditions d'adoption et les indicateurs qui permettront de mesurer leur impact.</p></div>
+</div></div></section>
+
+<!-- OFFRE -->
+<section id="offre">
+  <div class="wrap">
+    <div class="reveal" style="max-width:64ch">
+      <span class="label eyebrow">L'offre</span>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.6rem)">Trois façons de travailler ensemble.</h2>
+      <p class="mission-text">Un enjeu à clarifier, une transformation à structurer ou des décisions à accompagner dans la durée. Chaque mission commence par un résultat attendu et un périmètre défini ensemble.</p>
+      <p class="offer-anchor">Premier échange de 30 minutes, <b>offert</b> et sans engagement.</p>
+    </div>
+
+    <div class="offers reveal">
+
+      <article class="offer">
+        <span class="tag">01 · Diagnostic stratégique</span>
+        <h3>Savoir quoi faire en priorité.</h3>
+        <div class="dur">5 jours · 2 500 €</div>
+        <ul>
+          <li>Six entretiens et analyse de vos usages, données disponibles et contraintes</li>
+          <li>Cartographie des freins et des opportunités de création de valeur</li>
+          <li>Trois chantiers prioritaires, hypothèses de gains et conditions de réussite</li>
+        </ul>
+        <div class="res">Livrable : une note de décision de dix pages pour votre comité.<a class="btn offer-btn" href="#contact">Réserver le diagnostic</a></div>
+      </article>
+
+      <article class="offer">
+        <span class="tag">02 · Transformation</span>
+        <h3>Mettre la stratégie en mouvement.</h3>
+        <div class="dur">6 semaines · 18 000 €</div>
+        <ul>
+          <li>Cartographie des responsabilités et des circuits de décision</li>
+          <li>Modèle opérationnel : rituels, processus et montée en compétence</li>
+          <li>Feuille de route à 90 jours et indicateurs de résultat et d'adoption</li>
+        </ul>
+        <div class="res">Livrable : une organisation outillée et une trajectoire à 90 jours.<a class="btn offer-btn" href="#contact">En parler</a></div>
+      </article>
+
+      <article class="offer">
+        <span class="tag">03 · Advisory</span>
+        <h3>Garder le cap dans la durée.</h3>
+        <div class="dur">Une demi-journée par semaine · 2 400 € / mois</div>
+        <ul>
+          <li>Une demi-journée par semaine, chez vous ou à distance</li>
+          <li>Appui aux arbitrages de stratégie, produit et organisation</li>
+          <li>Revue des résultats, des risques et ajustement des priorités</li>
+        </ul>
+        <div class="res">Un regard senior et indépendant au moment de décider.<a class="btn offer-btn" href="#contact">En parler</a><span class="price">Engagement 3 mois minimum</span></div>
+      </article>
+
+      <article class="offer offer-wide">
+        <div>
+          <span class="tag">Le périmètre</span>
+          <h3>Un périmètre clair, avant chaque mission.</h3>
+          <p>Le recrutement, l'exécution des chantiers identifiés et l'accompagnement au-delà des 90 jours font l'objet de modules complémentaires, à périmètre et prix fixes. Nous les définissons ensemble selon vos besoins.</p>
+        </div>
+        <a href="#contact" class="btn">Poser une question</a>
+      </article>
+
     </div>
   </div>
 </section>
@@ -324,25 +412,25 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 <!-- PREUVE : mes chiffres -->
 <section class="dark">
   <div class="wrap">
-    <span class="label label--inv eyebrow reveal">Déploiements menés</span>
-    <h2 class="reveal d1" style="color:var(--paper);font-size:clamp(1.7rem,3.4vw,2.8rem);max-width:24ch;line-height:1.1">Une technologie ne vaut que par l'usage qu'on en fait.</h2>
+    <span class="label label--inv eyebrow reveal">Expérience de terrain</span>
+    <h2 class="reveal d1" style="color:var(--paper);font-size:clamp(1.7rem,3.4vw,2.8rem);max-width:24ch;line-height:1.1">Des résultats, pas seulement des recommandations.</h2>
     <div class="evid reveal d2">
       <div><span class="v">100</span><span class="kk">magasins équipés en VR, AR et XR dans 20 pays, avec HTC. Formation des équipes terrain incluse</span><span class="src">Decathlon · 2016-2018</span></div>
       <div><span class="v">22 → 50</span><span class="kk">une organisation portée à l'échelle européenne en huit mois, en remote written-first, conduite du changement comprise</span><span class="src">Pennylane · 2025</span></div>
       <div><span class="v">×8</span><span class="kk">de 100K à 800K utilisateurs actifs mensuels en un an sur l'écosystème d'applications grand public</span><span class="src">Decathlon Digital · 2023-2024</span></div>
     </div>
-    <p class="reveal d3" style="margin-top:36px;color:rgba(255,255,255,.66);max-width:58ch;font-size:1.06rem">Huit pour cent des entreprises ont réellement passé l'échelle sur l'IA. Quinze ans de terrain ont suffi à comprendre ce qui les distingue des autres, et à en tirer une méthode.</p>
-    <a class="arrow-link reveal d3" href="https://nathaliebeuge.substack.com/p/in-innovation-projects-the-technology" target="_blank" rel="noopener" style="margin-top:24px;display:inline-block;color:var(--paper);border-color:rgba(255,255,255,.5)">Lire mon analyse</a>
+    <p class="reveal d3" style="margin-top:36px;color:rgba(255,255,255,.66);max-width:58ch;font-size:1.06rem">Ces résultats ont été obtenus dans les fonctions précédemment exercées par Nathalie Beugé. Ils nourrissent la méthode de Stratosphérique : relier stratégie, organisation, exécution et mesure.</p>
+    <a class="arrow-link reveal d3" href="https://nathaliebeuge.substack.com/p/in-innovation-projects-the-technology" target="_blank" rel="noopener" style="margin-top:24px;display:inline-block;color:var(--paper);border-color:rgba(255,255,255,.5)">Lire notre point de vue</a>
   </div>
 </section>
 
 <!-- STATEMENT -->
 <section class="statement">
   <div class="wrap">
-    <span class="label eyebrow reveal">Ma mission</span>
-    <h2 class="reveal">Une technologie n'existe qu'à partir du moment où les équipes s'en emparent.</h2>
-    <p class="mission-lead reveal">Toute ambition devient un plan chiffré, puis une mesure.</p>
-    <p class="mission-text reveal">Avant que rien ne démarre, le point de départ est fixé et le succès défini, en chiffres et en mots. Le pari est chiffré avant l'engagement du budget. L'incertitude est mesurée plutôt que contournée. Et la démarche demeure reproductible, afin que le projet suivant s'appuie sur le précédent. Une règle : fail fast, kill cheap.</p>
+    <span class="label eyebrow reveal">Notre conviction</span>
+    <h2 class="reveal">Accélérer n'a de sens que si l'on sait où aller.</h2>
+    <p class="mission-lead reveal">Clarity from altitude. Strategy into execution.</p>
+    <p class="mission-text reveal">Nous partons du terrain : vos clients, vos équipes, vos données et vos contraintes. Nous formulons les paris stratégiques, définissons les critères de succès et construisons une trajectoire que vos équipes peuvent réellement exécuter. L'IA est un levier de cette trajectoire, jamais une fin en soi.</p>
 
     <div class="band reveal">
       <figure class="shot shot-16x9">
@@ -357,96 +445,11 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
   </div>
 </section>
 
-<!-- OU J'INTERVIENS -->
-<section id="terrains" class="wash">
-  <div class="wrap">
-    <div class="reveal" style="max-width:60ch">
-      <span class="label eyebrow">Où j'interviens</span>
-      <h2 style="font-size:clamp(1.6rem,3vw,2.6rem)">La tech au service de ceux qui l'utilisent.</h2>
-    </div>
-    <div class="terr reveal">
-      <div class="card">
-        <div><span class="tk">01</span><h3>Efficience interne</h3></div>
-        <p>Conduite du changement, modèles opératoires, conception VR dans la chaîne produit. Deux mois gagnés sur le time-to-market chez Decathlon.</p>
-      </div>
-      <div class="card">
-        <div><span class="tk">02</span><h3>Expérience client</h3></div>
-        <p>VR, AR et écrans en magasin, événements réparabilité, dispositifs de terrain. Déployé dans 100 magasins de 20 pays avec HTC.</p>
-      </div>
-      <div class="card">
-        <div><span class="tk">03</span><h3>Agents IA en production</h3></div>
-        <p>RH, recherche, workflows internes. Des agents qui tournent en production, dans les mains des équipes, avec des indicateurs d'usage réel.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- OFFRE -->
-<section id="offre">
-  <div class="wrap">
-    <div class="reveal" style="max-width:64ch">
-      <span class="label eyebrow">L'offre</span>
-      <h2 style="font-size:clamp(1.6rem,3vw,2.6rem)">De la démo au quotidien de vos équipes.</h2>
-      <p class="mission-text">La VR et l'AR déployées dans 100 magasins de 20 pays. Des agents IA mis en production. Une organisation portée de 22 à 50 personnes en huit mois. À chaque fois, la même mécanique : une ambition chiffrée, une mesure branchée sur l'usage réel, et des équipes qui s'emparent de l'outil.</p>
-      <p class="offer-anchor">Premier échange, 30 minutes, <b>offert</b>. Le cadrage, lui, c'est le diagnostic.</p>
-    </div>
-
-    <div class="offers reveal">
-
-      <article class="offer">
-        <span class="tag">01 · Diagnostic</span>
-        <h3>Voir précisément où se joue l'adoption</h3>
-        <div class="dur">5 jours · 2 500 €</div>
-        <ul>
-          <li>Six entretiens dans vos équipes, et la lecture de vos usages réels sur le terrain</li>
-          <li>La carte de vos leviers d'adoption, nommés, localisés et hiérarchisés</li>
-          <li>Les trois chantiers à ouvrir, dans l'ordre, avec le gain attendu de chacun</li>
-        </ul>
-        <div class="res">Dix pages que votre comité s'approprie dès la lecture.<a class="btn offer-btn" href="#contact">Réserver le diagnostic</a></div>
-      </article>
-
-      <article class="offer">
-        <span class="tag">02 · Déploiement</span>
-        <h3>L'adoption installée dans le quotidien</h3>
-        <div class="dur">6 semaines · 18 000 €</div>
-        <ul>
-          <li>Rôles et zones de décision cartographiés. Chacun sait ce qu'il tranche</li>
-          <li>Le modèle opératoire écrit : rituels, artefacts, circuits de décision, montée en compétence des équipes</li>
-          <li>Un plan à 90 jours, avec ses points de bascule et ses indicateurs d'usage réel</li>
-        </ul>
-        <div class="res">L'outil entre dans le quotidien, et l'organisation tient d'elle-même.<a class="btn offer-btn" href="#contact">En parler</a></div>
-      </article>
-
-      <article class="offer">
-        <span class="tag">03 · Suivi</span>
-        <h3>Présente quand les arbitrages se prennent</h3>
-        <div class="dur">Une demi-journée par semaine · 2 400 € / mois</div>
-        <ul>
-          <li>Une demi-journée par semaine, chez vous ou à distance</li>
-          <li>Présence sur les arbitrages, au moment précis où ils se prennent</li>
-          <li>Le modèle ajusté à mesure qu'il rencontre le terrain</li>
-        </ul>
-        <div class="res">Trois clients en simultané. C'est ce qui rend cette présence réellement utile.<a class="btn offer-btn" href="#contact">En parler</a><span class="price">Engagement 3 mois minimum</span></div>
-      </article>
-
-      <article class="offer offer-wide">
-        <div>
-          <span class="tag">Le périmètre</span>
-          <h3>Tout est écrit avant de démarrer</h3>
-          <p>Le recrutement, l'exécution des chantiers identifiés et l'accompagnement au-delà des 90 jours font l'objet de modules complémentaires, à périmètre et prix fixes. On les décide ensemble, au moment où vous en avez besoin.</p>
-        </div>
-        <a href="#contact" class="btn">Poser une question</a>
-      </article>
-
-    </div>
-  </div>
-</section>
-
 <!-- TRAVAUX -->
 <section class="wash" id="travaux">
   <div class="wrap">
     <div class="cases-head reveal">
-      <div><span class="label eyebrow">Réalisations</span><h2>Projets sélectionnés.</h2></div>
+      <div><span class="label eyebrow">Réalisations</span><h2>Ce que quinze ans de terrain nous ont appris.</h2></div>
       <a class="arrow-link" href="https://www.behance.net/natbeuge" target="_blank" rel="noopener">Tout voir sur Behance</a>
     </div>
     <div class="cases reveal">
@@ -482,7 +485,7 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 <section id="idees">
   <div class="wrap">
     <div class="cases-head reveal">
-      <div><span class="label eyebrow">Publications</span><h2>Analyses &amp; points de vue.</h2></div>
+      <div><span class="label eyebrow">Publications</span><h2>Penser les transformations autrement.</h2></div>
       <a class="arrow-link" href="https://nathaliebeuge.substack.com/" target="_blank" rel="noopener">Tout lire sur Substack</a>
     </div>
     <div class="cases reveal">
@@ -511,44 +514,15 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
   </div>
 </section>
 
-<!-- MINI-AUDIT IA -->
-<section class="wash" id="analyse">
-  <div class="wrap">
-    <div class="reveal" style="max-width:60ch">
-      <span class="label eyebrow">Mini-audit IA</span>
-      <h2 style="font-size:clamp(1.6rem,3vw,2.6rem)">Votre entreprise au crible de ma méthode, en deux minutes.</h2>
-      <p style="color:var(--slate);margin-top:18px">Trois infos, et vous repartez avec un mini-audit IA structuré sur ma méthode, prêt à coller dans ChatGPT ou Claude.</p>
-    </div>
-    <div class="az-form reveal">
-      <div class="az-field"><label for="az-name">Votre entreprise</label><input id="az-name" type="text" placeholder="Nom de l'entreprise" /></div>
-      <div class="az-field"><label for="az-sector">Secteur</label><input id="az-sector" type="text" placeholder="ex. équipement sport, SaaS RH..." /></div>
-      <div class="az-field full"><label for="az-goal">Votre enjeu du moment (optionnel)</label><textarea id="az-goal" placeholder="ex. activation trop faible"></textarea></div>
-      <div class="az-field full"><label for="az-email">Votre email</label><input id="az-email" type="email" placeholder="vous@entreprise.com" required /></div>
-      <div class="az-field full az-consent"><label><input id="az-ok" type="checkbox" /> <span>J'accepte de recevoir mon analyse et, occasionnellement, les notes de Stratosphérique. Désinscription en un clic. <a href="./mentions-legales.html">Vos données</a>.</span></label></div>
-    </div>
-    <div class="az-actions reveal">
-      <button class="btn" id="az-gen" type="button">Recevoir mon analyse</button>
-      <span class="az-err" id="az-err" role="alert"></span>
-    </div>
-    <div class="az-result" id="az-result">
-      <textarea class="az-out" id="az-out" readonly aria-label="Analyse générée"></textarea>
-      <div class="az-actions">
-        <a class="btn" id="az-gpt" href="https://chatgpt.com/" target="_blank" rel="noopener">Ouvrir dans ChatGPT</a>
-        <a class="btn btn-ghost" id="az-claude" href="https://claude.ai/new" target="_blank" rel="noopener">Ouvrir dans Claude</a>
-        <button class="btn btn-ghost" id="az-copy" type="button">Copier</button>
-      </div>
-      <p class="az-note">L'analyse est aussi copiée dans votre presse-papiers.</p>
-    </div>
-  </div>
-</section>
+<!-- Mini-audit retiré de la page commerciale : le formulaire Brevo n'est pas configuré. -->
 
 <!-- METHODE -->
 <section id="methode-teaser">
   <div class="wrap">
     <div class="reveal" style="max-width:58ch">
       <span class="label eyebrow">La méthode</span>
-      <h2 style="font-size:clamp(1.7rem,3.4vw,2.8rem);max-width:22ch;line-height:1.1">La même méthode, déroulée sur chaque mission.</h2>
-      <p style="color:var(--slate);margin-top:18px;font-size:1.08rem">Un cadre en quatre temps, du terrain à l'usage. Le point de départ y est fixé, le succès défini en chiffres, et la mesure branchée dès le premier jour.</p>
+      <h2 style="font-size:clamp(1.7rem,3.4vw,2.8rem);max-width:22ch;line-height:1.1">De la clarté stratégique à l'exécution.</h2>
+      <p style="color:var(--slate);margin-top:18px;font-size:1.08rem">Comprendre, cibler, déployer, ancrer. Un cadre en quatre temps pour transformer une ambition en décisions, en usages et en résultats mesurables.</p>
       <a class="arrow-link" href="./manifeste.html" style="margin-top:24px;display:inline-block">Voir la méthode</a>
     </div>
   </div>
@@ -558,8 +532,8 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 <section class="dark contact" id="contact">
   <div class="wrap">
     <span class="label label--inv eyebrow reveal">Contact</span>
-    <h2 class="reveal d1" style="color:var(--paper)">Dites-moi ce que vous voulez déployer.</h2>
-    <div class="signame reveal d2">Nathalie Beugé · Head of Product</div>
+    <h2 class="reveal d1" style="color:var(--paper)">Quel est le prochain pari de votre entreprise ?</h2>
+    <div class="signame reveal d2">Nathalie Beugé · Co-fondatrice &amp; consultante</div>
     <div class="em reveal d2">nathalie@stratospherique.com</div>
     <div class="meta reveal d2">Premier échange, 30 minutes, sans engagement.</div>
     <div class="actions reveal d3">
@@ -576,6 +550,7 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
     <div>© <span id="year"></span> Stratosphérique · Chamonix · Grenoble · Lyon · Paris</div>
     <div>
       <a href="./manifeste.html">À propos</a> ·
+      <a href="./inner-self.html">Inner Self</a> ·
       <a href="./observatoire.html">Observatoire</a> ·
       <a href="./mentions-legales.html">Mentions légales</a> ·
       <a href="https://www.linkedin.com/company/stratospherique/" target="_blank" rel="noopener">LinkedIn</a> ·
@@ -596,45 +571,7 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
     menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }); });
   }
 
-  var LEAD_ENDPOINT = "COLLER_ICI_URL_FORMULAIRE_BREVO";
-  var gen=document.getElementById('az-gen');
-  if(gen){
-    gen.addEventListener('click',function(){
-      var err=document.getElementById('az-err');
-      var email=(document.getElementById('az-email').value||'').trim();
-      var ok=document.getElementById('az-ok').checked;
-      var valid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-      err.textContent='';
-      if(!valid){ err.textContent='Indiquez un email valide.'; return; }
-      if(!ok){ err.textContent='Cochez la case pour recevoir votre analyse.'; return; }
-      var n=(document.getElementById('az-name').value||'votre entreprise').trim();
-      var s=(document.getElementById('az-sector').value||'secteur non precise').trim();
-      var g=(document.getElementById('az-goal').value||'').trim();
-      var goalLine = g ? ('Enjeu du moment : '+g+'.') : "Pas d'enjeu declare : identifie l'enjeu le plus probable pour ce secteur et annonce-le en une phrase avant l'audit.";
-      var p="Tu es le mini-audit Stratospherique.\n"
-        +"Tu appliques la methode de Nathalie Beuge, stratege produit (Decathlon, Pennylane, ESSEC), auteure de Strategie Ikigai (Editions Inverse).\n"
-        +"Sa these : la technologie est la partie facile. Le difficile est en dessous, dans la donnee, la mesure et la discipline.\n"
-        +"Style : direct, affirmatif, phrases courtes, zero jargon, aucun tiret long.\n\n"
-        +"Entreprise : "+n+" ("+s+").\n"+goalLine+"\n\n"
-        +"Deroule le mini-audit en 4 temps :\n\n"
-        +"1. COMPRENDRE, au filtre ikigai. Quatre reponses d'une ligne : ce que cette entreprise sait vraiment faire, ce que le monde attend d'elle, ce pour quoi ses clients paient, ce qui sert le vivant. Puis une phrase : sa singularite, celle qu'aucun concurrent ne peut copier. Ferme ce temps par le signal faible a surveiller en priorite, celui qui annonce l'accident lie a l'enjeu.\n\n"
-        +"2. CIBLER. Trois endroits ou l'IA devient velocite parce que la clarte existe deja : gagner du temps, derisquer, rendre l'avancement visible. Et un endroit ou l'IA amplifierait le flou : a clarifier avant d'outiller.\n\n"
-        +"3. DEPLOYER. 10 % strategie, 90 % execution. La premiere action du mois : effort minimal, impact maximal. Puis les trois cles de son execution : le recit (la phrase que toute l'equipe repetera a l'identique), la cordee (le role qui porte l'action, nomme), le rythme (le rituel hebdomadaire qui garde le contact avec les utilisateurs). Ajoute un quick win : executable en 7 jours, sans budget, par une seule personne.\n\n"
-        +"4. ANCRER. Deux indicateurs a croiser : un financier, un vivant (usage reel, engagement, apprentissage). Outcome, pas output. Donne le seuil qui prouve que ca decolle.\n\n"
-        +"Ferme l'audit par une ligne d'altitude : une metaphore d'alpinisme, une seule phrase, qui donne le cap. Signe : \u25b3\n"
-        +"Si on te repond \u00ab sommet \u00bb, livre le bonus : les trois questions que le dirigeant doit poser a sa cordee cette semaine.";
-      if(/^https:\/\/[a-z0-9]+\.sibforms\.com\//.test(LEAD_ENDPOINT)){ try{ var fd=new URLSearchParams();fd.append('EMAIL',email);fd.append('ENTREPRISE',(document.getElementById('az-name').value||'').trim());fd.append('SECTEUR',(document.getElementById('az-sector').value||'').trim());fd.append('ENJEU',g);fd.append('SOURCE','mini-audit');fd.append('OPT_IN','1');fd.append('email_address_check','');fd.append('locale','fr');fetch(LEAD_ENDPOINT,{method:'POST',body:fd,mode:'no-cors'}).catch(function(){}); }catch(e){} }
-      var out=document.getElementById('az-out'); out.value=p;
-      try{ if(navigator.clipboard){ navigator.clipboard.writeText(p); } }catch(e){}
-      var enc=encodeURIComponent(p);
-      var gpt=document.getElementById('az-gpt'); if(gpt){ gpt.href='https://chatgpt.com/?q='+enc; }
-      var cla=document.getElementById('az-claude'); if(cla){ cla.href='https://claude.ai/new?q='+enc; }
-      document.getElementById('az-result').style.display='block';
-      document.getElementById('az-result').scrollIntoView({behavior:'smooth',block:'nearest'});
-    });
-  }
-  var copy=document.getElementById('az-copy');
-  if(copy){ copy.addEventListener('click',function(){ var out=document.getElementById('az-out'); out.select(); if(navigator.clipboard){navigator.clipboard.writeText(out.value);}else{document.execCommand('copy');} copy.textContent='Copie'; setTimeout(function(){copy.textContent='Copier';},1800); }); }
+
 })();
 </script>
 
