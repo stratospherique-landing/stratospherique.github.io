@@ -1,0 +1,15 @@
+/* Stratos_logo_A, planche Color System. Les tons éclaircis servent à la lecture sur fond nuit. */
+:root {
+  --stratos-black:#0e0e0c;
+  --stratos-night:#0e0045;
+  --stratos-electric:#2d00e3;
+  --stratos-yellow:#e3cb00;
+  --stratos-light:#c2b5ff;
+  --stratos-border:#3c315e;
+  --stratos-grad:linear-gradient(115deg,var(--stratos-black),var(--stratos-night));
+}
+footer.common-footer {background:var(--stratos-grad)}
+footer.common-footer a:hover,footer.common-footer a[aria-current=page] {color:var(--stratos-light)}
+footer.common-footer .footer-bottom {border-color:var(--stratos-border)}
+header.site a:focus-visible,header.site button:focus-visible {outline-color:var(--stratos-electric)}
+footer.common-footer a:focus-visible {outline-color:var(--stratos-yellow)}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<meta name="theme-color" content="#0B0B0C" />
+<meta name="theme-color" content="#0e0045" />
 <title>Stratosphérique — Conseil en stratégie, produit &amp; IA</title>
 <meta name="description" content="Conseil en stratégie, produit et IA. Stratosphérique accompagne les dirigeants et leurs équipes pour choisir les bons investissements, structurer leur organisation et mesurer les résultats." />
 <link rel="canonical" href="https://www.stratospherique.com/" />
@@ -66,7 +66,7 @@
 <link rel="icon" href="./assets/logo_black.svg" type="image/svg+xml" />
 <style>
 :root{
-  --paper:#FFFFFF;--ink:#0B0B0C;--slate:#6B6E76;--line:#E7E7E4;--wash:#F4F4F2;--carbon:#111113;
+  --paper:#FFFFFF;--ink:var(--stratos-black);--slate:#6B6E76;--line:#E7E7E4;--wash:#F4F4F2;--carbon:#111113;
   --display:'Archivo',system-ui,sans-serif;
   --sans:'Inter',system-ui,sans-serif;
   --mono:'JetBrains Mono',ui-monospace,monospace;
@@ -254,7 +254,7 @@ footer{background:var(--carbon);color:rgba(255,255,255,.6);padding:44px 0;font-s
 .hero .topo.pulse{animation:topopulse 2.6s ease}
 @keyframes topopulse{0%{opacity:.09}30%{opacity:.32}100%{opacity:.09}}
 /* Accent signature · commercial refresh */
-:root{--accent:#C9232D}
+:root{--accent:var(--stratos-electric)}
 .accent{color:var(--accent)}
 .hero h1{font-size:clamp(2.8rem,6.6vw,6.1rem);max-width:16ch;letter-spacing:-.055em;line-height:.99}
 .hero .topo{color:var(--accent);opacity:.12;transform:translate(-35%,-36%)}
@@ -272,20 +272,22 @@ section[id]{scroll-margin-top:78px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media(max-width:600px){.hero h1{font-size:clamp(2.65rem,11vw,4rem)}.hero .byline{line-height:1.55}.hero .cta{margin-top:28px}.hero .topo{opacity:.08}.offer{padding:24px}}
 
+.dark {background:var(--stratos-grad)}
+.hero .label {color:var(--stratos-electric)}
 /* Navigation commune Stratosphérique */
-header.site{position:fixed;inset:0 0 auto;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid #E7E7E4;color:#0B0B0C}
+header.site{position:fixed;inset:0 0 auto;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid #E7E7E4;color:var(--stratos-black)}
 header.site .bar{max-width:1320px;margin:0 auto;padding:16px clamp(20px,5vw,72px);display:flex;align-items:center;justify-content:space-between;gap:20px}
-header.site .brand{display:flex;align-items:center;gap:12px;color:#0B0B0C;text-decoration:none;flex-shrink:0}
+header.site .brand{display:flex;align-items:center;gap:12px;color:var(--stratos-black);text-decoration:none;flex-shrink:0}
 header.site .brand .mark{display:block;width:32px;height:32px}
 header.site .brand .word{font-family:Archivo,system-ui,sans-serif;font-size:1.32rem;font-weight:700;letter-spacing:-.02em}
 header.site .menu{display:flex;align-items:center;gap:clamp(15px,2vw,26px)}
 header.site .menu a{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:#626268;text-decoration:none;white-space:nowrap}
-header.site .menu a:hover,header.site .menu a.current{color:#C9232D}
+header.site .menu a:hover,header.site .menu a.current{color:var(--stratos-electric)}
 header.site .menu a.current{text-decoration:underline;text-underline-offset:5px}
-header.site .menu a.nav-contact{display:inline-flex;align-items:center;background:#C9232D;border:1px solid #C9232D;color:white;padding:10px 17px}
-header.site .menu a.nav-contact:hover{background:white;color:#C9232D}
+header.site .menu a.nav-contact{display:inline-flex;align-items:center;background:var(--stratos-electric);border:1px solid var(--stratos-electric);color:white;padding:10px 17px}
+header.site .menu a.nav-contact:hover{background:white;color:var(--stratos-electric)}
 header.site .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;padding:8px;cursor:pointer}
-header.site .burger span{display:block;width:24px;height:2px;background:#0B0B0C}
+header.site .burger span{display:block;width:24px;height:2px;background:var(--stratos-black)}
 @media(max-width:1120px){header.site .burger{display:flex}header.site .menu{position:absolute;top:100%;right:clamp(20px,5vw,72px);display:none;flex-direction:column;align-items:flex-start;gap:18px;padding:24px;background:white;border:1px solid #E7E7E4;max-width:calc(100vw - 40px);opacity:1;transform:none;pointer-events:auto}header.site .menu.open{display:flex}}
 @media(min-width:1121px){header.site .menu{position:static;opacity:1;transform:none;pointer-events:auto}}
 footer.common-footer{background:#111113;color:#b8b8bd;padding:44px 0;margin-top:0;font:400 .82rem/1.6 Inter,system-ui,sans-serif}
@@ -294,21 +296,22 @@ footer.common-footer .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1
 footer.common-footer .footer-title{display:block;font:600 .69rem/1.5 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.1em;color:#b8b8bd;margin-bottom:12px}
 footer.common-footer .footer-name{font:700 1.3rem/1.2 Archivo,system-ui,sans-serif;color:white;margin-bottom:10px}
 footer.common-footer a{display:block;width:fit-content;color:white;text-decoration:none;margin:5px 0}
-footer.common-footer a:hover,footer.common-footer a[aria-current=page]{color:#FF777D}
+footer.common-footer a:hover,footer.common-footer a[aria-current=page]{color:var(--stratos-light)}
 footer.common-footer .footer-bottom{border-top:1px solid #343438;margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer.common-footer .footer-bottom a{margin:0}
-header.site a:focus-visible,header.site button:focus-visible,footer.common-footer a:focus-visible{outline:2px solid #E35C60;outline-offset:3px}
+header.site a:focus-visible,header.site button:focus-visible,footer.common-footer a:focus-visible{outline:2px solid var(--stratos-electric);outline-offset:3px}
 @media(max-width:760px){footer.common-footer .footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:390px){footer.common-footer .footer-grid{grid-template-columns:1fr}}
 
 </style>
+<link rel="stylesheet" href="./assets/palette-stratos.css">
 </head>
 
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
 
 <header class="site" id="site">
-<div class="bar"><a class="brand" href="./" aria-label="Stratosphérique, accueil" aria-current="page"><img class="mark" src="./assets/logo_black.svg" alt="" width="32" height="32"><span class="word">Stratosphérique</span></a>
+<div class="bar"><a class="brand" href="./" aria-label="Stratosphérique, accueil" aria-current="page"><img class="mark" src="./assets/logo-stratos.svg" alt="" width="32" height="32"><span class="word">Stratosphérique</span></a>
 <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
 <nav class="menu" id="menu" aria-label="Navigation principale">
 <a href="./#terrains">Expertises</a>
