@@ -1,0 +1,60 @@
+/* Hiérarchie de la planche Illustrator : JetBrains Mono 800, 600 et 400. */
+:root {--stratos-font:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace}
+
+header.site .brand .word,
+footer.common-footer .footer-name {
+  font-family:var(--stratos-font);
+  font-weight:800;
+  letter-spacing:.075em;
+  text-transform:uppercase;
+}
+header.site .brand .word {font-size:clamp(.8rem,2.4vw,1.08rem)}
+header.site .menu a,footer.common-footer .footer-title {
+  font-family:var(--stratos-font);
+  font-weight:600;
+  letter-spacing:.075em;
+}
+footer.common-footer {font-family:var(--stratos-font);letter-spacing:0;font-weight:400}
+footer.common-footer .footer-name {font-size:1.04rem}
+
+.stratos-type {
+  --mono:var(--stratos-font);
+  --display:var(--stratos-font);
+  --sans:var(--stratos-font);
+}
+.stratos-type body {font-family:var(--stratos-font);font-weight:400;line-height:1.65;letter-spacing:0}
+.stratos-type h1,.stratos-type .hero h1,.stratos-type .mhero h1,.stratos-type .obs-hero .hero-t {
+  font-family:var(--stratos-font);
+  font-weight:800;
+  letter-spacing:.015em;
+  line-height:1.08;
+  overflow-wrap:normal;
+}
+.stratos-type .hero h1 {font-size:clamp(2rem,5.7vw,5.1rem);max-width:22ch}
+.stratos-type .mhero h1 {font-size:clamp(2rem,5.1vw,4.7rem);max-width:23ch}
+.stratos-type .obs-hero .hero-t {font-size:clamp(2rem,7.2vw,6.65rem)}
+.stratos-type h2,.stratos-type h3,.stratos-type h4,.stratos-type .hero-line,.stratos-type .syn-body .s-title {
+  font-family:var(--stratos-font);
+  font-weight:600;
+  letter-spacing:.015em;
+  line-height:1.16;
+}
+.stratos-type :is(.label,.section-kicker,.hero-kick,.tag,.tk) {font-weight:600;letter-spacing:.075em}
+.stratos-type :is(.hero .sub,.obs-hero .hero-sub,.section-intro,.mhero .sub) {max-width:62ch;line-height:1.65;letter-spacing:0}
+.stratos-type :is(.hero .sub,.obs-hero .hero-sub,.mhero .sub) {font-size:clamp(1rem,1.25vw,1.1rem)}
+.stratos-type :is(button,input,textarea,select,.btn) {font-family:var(--stratos-font)}
+@media (max-width:420px) {
+  header.site .brand .word {letter-spacing:.055em}
+  .stratos-type .hero h1,.stratos-type .mhero h1 {font-size:clamp(1.75rem,8vw,2.125rem)}
+  .stratos-type .obs-hero .hero-t {font-size:clamp(1.68rem,8vw,2.05rem)}
+  .stratos-type h2,.stratos-type h3 {overflow-wrap:anywhere}
+}
+
+/* Le contraste « clarté / audace » du deck : une sérif sur quelques phrases éditoriales. */
+.stratos-type .statement h2,
+.stratos-type .obs-hero .hero-line {
+  font-family:"Fraunces",Georgia,serif;
+  font-weight:400;
+  letter-spacing:0;
+  line-height:1.13;
+}
