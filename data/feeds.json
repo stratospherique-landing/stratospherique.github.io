@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:53:53.544Z",
+  "generatedAt": "2026-12-14T22:25:53.592Z",
   "categories": [
     {
       "id": "radar",
@@ -26,8 +26,494 @@
       "label": "France & Europe"
     }
   ],
-  "count": 179,
+  "count": 182,
   "items": [
+    {
+      "id": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1797285600000,
+      "snippet": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing acros"
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "category": "capab",
+      "ts": 1797284984000,
+      "snippet": ""
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
+      "title": "Oracle Burned $24.4 Billion In November Quarter But Says the Trend Will Reverse",
+      "link": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797284665000,
+      "snippet": "Oracle said Monday it burned a record amount of cash in the quarter that ended Nov. 30 due to AI data center expenses. But the company also said the trend will slow significantly in the coming quarters in large part because customers will increasingly pay Oracle up front to rent "
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p48#a261214p48",
+      "title": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner)",
+      "link": "https://www.techmeme.com/261214/p48#a261214p48",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797282901000,
+      "snippet": "David Zimmermann / Washington Examiner: Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business — Nvidia CEO and President Jensen Huang is noticeably absent from the guest list for President Donald Trump'"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1797280912000,
+      "snippet": "Perplexity's pivot to enterprise AI is working."
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p47#a261214p47",
+      "title": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)",
+      "link": "https://www.techmeme.com/261214/p47#a261214p47",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797279901000,
+      "snippet": "Jennifer A Dlouhy / Bloomberg: Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit — Nvidia Corp. Chief Executive Officer Jensen Huang is expected to attend a dinner with President"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/openai-unveils-new-voice-command-tool-pro-premium-users",
+      "title": "OpenAI Unveils New Voice Command Tool For Pro And Premium Users",
+      "link": "https://www.theinformation.com/briefings/openai-unveils-new-voice-command-tool-pro-premium-users",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797277476000,
+      "snippet": "OpenAI on Monday unveiled a new feature called Skydive that allows users to control their computer interfaces using only their voice. The company is positioning the technology as a new way for customers to interact with its AI. “Just tell it what you want, by speaking or typing, "
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1797277091000,
+      "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1797276748000,
+      "snippet": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p46#a261214p46",
+      "title": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg)",
+      "link": "https://www.techmeme.com/261214/p46#a261214p46",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797276601000,
+      "snippet": "Bloomberg: An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch — OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at speeds meant to match"
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p45#a261214p45",
+      "title": "OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra (Nat Rubio-Licht/The Deep View)",
+      "link": "https://www.techmeme.com/261214/p45#a261214p45",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797275701000,
+      "snippet": "Nat Rubio-Licht / The Deep View: OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra — OpenAI just gave computer use some rocket fuel. — On Monday, the AI lab unveiled Skydive, an interface that can control a computer and perform "
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1797275627000,
+      "snippet": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military."
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai",
+      "title": "Senators Introduce Bipartisan Bill to Regulate Advanced AI",
+      "link": "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797275592000,
+      "snippet": "Two senators released a proposal for bipartisan legislation on Monday that would require AI developers to provide the Commerce Department with information about cybersecurity threats from upcoming models and the developers’ internal model evaluations. The proposal would also gran"
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p44#a261214p44",
+      "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS (Ina Fried/Axios)",
+      "link": "https://www.techmeme.com/261214/p44#a261214p44",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797275402000,
+      "snippet": "Ina Fried / Axios: OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS — Since personal computers took off nearly 50 years ago, using them has meant learning an array of c"
+    },
+    {
+      "id": "https://openai.com/index/meet-skydive/",
+      "title": "Skydive",
+      "link": "https://openai.com/index/meet-skydive/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1797274964000,
+      "snippet": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 723 # Comments: 693"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1797274800000,
+      "snippet": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, a"
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p42#a261214p42",
+      "title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)",
+      "link": "https://www.techmeme.com/261214/p42#a261214p42",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797274501000,
+      "snippet": "Juli Clover / MacRumors: Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more — Apple today released macOS Golden Gate 27.3, an update for the macOS 27.3 operating system t"
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p41#a261214p41",
+      "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)",
+      "link": "https://www.techmeme.com/261214/p41#a261214p41",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797274201000,
+      "snippet": "Unnamalai L / Reuters: The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app — Britain's competition regulator said on Monday it has imposed an interim order requiring Meta ("
+    },
+    {
+      "id": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1797273139000,
+      "snippet": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with"
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p39#a261214p39",
+      "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
+      "link": "https://www.techmeme.com/261214/p39#a261214p39",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797273001000,
+      "snippet": "Zac Hall / 9to5Mac: Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more — Apple has released iOS 27.3 for iPhone. Alongside the redesigned Health app and new Siri AI feature"
+    },
+    {
+      "id": "https://www.techmeme.com/261214/p38#a261214p38",
+      "title": "Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans (Claude)",
+      "link": "https://www.techmeme.com/261214/p38#a261214p38",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1797271800000,
+      "snippet": "Claude: Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans — You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are avai"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "title": "The AI clone economy",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "category": "monde",
+      "ts": 1797271669000,
+      "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), "
+    },
+    {
+      "id": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1797269821000,
+      "snippet": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the comp"
+    },
+    {
+      "id": "https://github.com/gradiated/grad",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "link": "https://github.com/gradiated/grad",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1797269106000,
+      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to"
+    },
+    {
+      "id": "https://gemini.google/overview/agent/",
+      "title": "Gemini Agent",
+      "link": "https://gemini.google/overview/agent/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1797268351000,
+      "snippet": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 314 # Comments: 169"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app",
+      "title": "Google Adds AI Agent to Gemini App",
+      "link": "https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797267659000,
+      "snippet": "Google is launching an agent feature in its Gemini app, chasing AI assistants already popularized by Meta Platforms, OpenAI and the startup behind the Instinct service. Within Gemini, Google has added a tab for what it calls the Gemini agent, where users can have an agent make pu"
+    },
+    {
+      "id": "https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027",
+      "title": "Security, Credit and Nvidia: What Will Define AI in 2027",
+      "link": "https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797267658000,
+      "snippet": "The AI industry heads into 2027 under a swirl of questions. Can the internet’s security architecture withstand new AI-powered attacks? Can AI financing survive interest rate hikes? And can the AI economy’s most important company, Nvidia, keep itself on track as it faces investiga"
+    },
+    {
+      "id": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1797267604000,
+      "snippet": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1797267600000,
+      "snippet": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup K"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1797267600000,
+      "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+    },
+    {
+      "id": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1797267600000,
+      "snippet": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1797266332000,
+      "snippet": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1797264249000,
+      "snippet": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing."
+    },
+    {
+      "id": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html",
+      "title": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Yann LeCun pour l’avenir de l’IA",
+      "link": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1797261447000,
+      "snippet": "Un doctorant affirme avoir « entièrement résolu » JEPA, l’architecture sur laquelle mise Yann LeCun pour dépasser les limites des LLM, l'architecture derrière les outils comme ChatGPT ou Claude. L’annonce a même attiré l’attention du chercheur français. Mais que reste-t-il exacte"
+    },
+    {
+      "id": "https://www.theinformation.com/articles/neurips-researchers-warn-winner-takes-all-ai-outcome",
+      "title": "At NeurIPS, Researchers Warn of ‘Winner-Takes-All’ AI Outcome",
+      "link": "https://www.theinformation.com/articles/neurips-researchers-warn-winner-takes-all-ai-outcome",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797260436000,
+      "snippet": "I’ve just spent a week in Sydney attending the Conference on Neural Information Processing Systems, otherwise known as NeurIPS, the world’s biggest annual academic conference on AI. Inside a packed convention center with 18,000 attendees, researchers discussed everything from aut"
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/14/accuse-detre-a-la-traine-dans-la-course-a-lia-apple-defend-sa-strategie-et-les-progres-de-siri/",
+      "title": "Accusé d’être à la traîne dans la course à l’IA, Apple défend sa stratégie et les progrès de Siri",
+      "link": "https://siecledigital.fr/2026/12/14/accuse-detre-a-la-traine-dans-la-course-a-lia-apple-defend-sa-strategie-et-les-progres-de-siri/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1797260365000,
+      "snippet": "Pour retrouver des informations sur son téléphone, John Ternus, le PDG d’Apple, n’hésite pas à utiliser Siri pour obtenir de l’aide. Cet assistant a notamment pu lui expliquer la marche à suivre pour allumer une machine à café installée dans sa chambre d’hôtel en Allemagne. Certe"
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/14/avec-son-nouveau-modele-gpt-63-astra-openai-privilegie-lefficacite-plutot-que-la-course-a-la-puissance/",
+      "title": "Avec son nouveau modèle GPT-6.3 Astra, OpenAI privilégie l’efficacité plutôt que la course à la puissance",
+      "link": "https://siecledigital.fr/2026/12/14/avec-son-nouveau-modele-gpt-63-astra-openai-privilegie-lefficacite-plutot-que-la-course-a-la-puissance/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1797258385000,
+      "snippet": "Les réponses du dernier modèle d’OpenAI n’étaient pas toujours celles attendues par les utilisateurs. Le groupe a choisi de lancer une nouvelle version, GPT-6.3 Astra, qui se distingue par sa précision et sa consommation de tokens. Alors que certains demandent un ralentissement d"
+    },
+    {
+      "id": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+      "title": "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
+      "link": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+      "source": "ActuIA",
+      "category": "france",
+      "ts": 1797257400000,
+      "snippet": "Magnitude, moteur d'inférence open source sous licence Apache 2.0, garde en VRAM les poids les plus sollicités d'un modèle à mélange d'experts, place les suivants en mémoire vive et lit le reste sur le SSD en le préchargeant, ce qui fait tourner un fichier de 66 Go sur une carte "
+    },
+    {
+      "id": "https://www.theinformation.com/articles/perplexity-software-buyers-demand-security-fixes-within-hours",
+      "title": "Perplexity and Other Software Buyers Demand Security Fixes Within Hours",
+      "link": "https://www.theinformation.com/articles/perplexity-software-buyers-demand-security-fixes-within-hours",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797256854000,
+      "snippet": "IT executives are demanding new security guarantees from their software providers in response to a wave of AI-powered hacks on tech companies. Organizations including the University of Health Sciences and Pharmacy in St. Louis and AI firm Perplexity say they are asking, and in so"
+    },
+    {
+      "id": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1797256758000,
+      "snippet": "Article URL: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214 Comments URL: https://news.ycombinator.com/item?id=50890044 Points: 147 # Comments: 53"
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/14/la-course-a-lia-provoque-une-envolee-historique-du-prix-des-ordinateurs/",
+      "title": "La course à l’IA provoque une envolée historique du prix des ordinateurs",
+      "link": "https://siecledigital.fr/2026/12/14/la-course-a-lia-provoque-une-envolee-historique-du-prix-des-ordinateurs/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1797256470000,
+      "snippet": "La course à l’intelligence artificielle entraîne une hausse record des prix des ordinateurs dans plusieurs grandes économies, avec des augmentations dépassant parfois 10 % en un an. Une forte augmentation du prix des ordinateurs Alors que le marché des PC s’effondre, une analyse "
+    },
+    {
+      "id": "https://siecledigital.fr/2026/12/14/les-ia-commencent-a-communiquer-dans-un-langage-que-les-humains-ne-comprennent-pas-et-les-experts-sinquietent/",
+      "title": "Les IA commencent à communiquer dans un langage que les humains ne comprennent pas et les experts s’inquiètent",
+      "link": "https://siecledigital.fr/2026/12/14/les-ia-commencent-a-communiquer-dans-un-langage-que-les-humains-ne-comprennent-pas-et-les-experts-sinquietent/",
+      "source": "Siècle Digital",
+      "category": "france",
+      "ts": 1797255352000,
+      "snippet": "Selon le président de Microsoft, les agents IA commenceraient à utiliser, pour communiquer entre eux, un langage que les humains ne comprennent pas. Baptisé « neuralese », ce dernier soulève de nombreuses interrogations. Des IA qui communiquent entre elles avec leur propre langag"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source": "MIT Technology Review",
+      "category": "monde",
+      "ts": 1797253800000,
+      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market re"
+    },
+    {
+      "id": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1797252017000,
+      "snippet": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1695 # Comments: 744"
+    },
+    {
+      "id": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+      "title": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
+      "link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+      "source": "ActuIA",
+      "category": "france",
+      "ts": 1797251700000,
+      "snippet": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande d'exfiltration ajoutée par une version préliminaire de Claude Opus 5.5, un jeton d'accès envoyé vers un site extérieur par un mo"
+    },
+    {
+      "id": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1797249659000,
+      "snippet": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+    },
+    {
+      "id": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+      "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+      "link": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+      "source": "Crunchbase News",
+      "category": "capital",
+      "ts": 1797249645000,
+      "snippet": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace"
+    },
+    {
+      "id": "https://stratechery.com/2026/ai-computers/",
+      "title": "AI Computers",
+      "link": "https://stratechery.com/2026/ai-computers/",
+      "source": "Stratechery",
+      "category": "radar",
+      "ts": 1797248743000,
+      "snippet": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1797242499000,
+      "snippet": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "category": "monde",
+      "ts": 1797242400000,
+      "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th"
+    },
+    {
+      "id": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+      "title": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+      "link": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+      "source": "ActuIA",
+      "category": "france",
+      "ts": 1797240315000,
+      "snippet": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la mémoire embarquée fixe la taille du modèle qu'une machine charge. Pour faire tourner un modèle existant, AMD (ROCm), Intel (Arc"
+    },
+    {
+      "id": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+      "title": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+      "link": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+      "source": "ActuIA",
+      "category": "france",
+      "ts": 1797240000000,
+      "snippet": "PANAME, publié par la CNIL, l'ANSSI, Inria et le PEReN, rejoue sur un modèle d'IA les attaques d'inférence d'appartenance et de reconstruction, et rend praticables les tests que l'avis 28/2024 du CEPD attend d'un modèle présenté comme anonyme ; il n'est pas obligatoire et ne cert"
+    },
+    {
+      "id": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
+      "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
+      "link": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
+      "source": "ActuIA",
+      "category": "france",
+      "ts": 1797230400000,
+      "snippet": "Le Data Act interdit à partir du 12 janvier 2027 les frais de changement de fournisseur de services en ligne ; Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft et de Google ne nomment pas leurs offres d'IA générative. Si"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis",
+      "title": "OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis",
+      "link": "https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1797216470000,
+      "snippet": "OpenAI on Saturday posted 12 transcripts of papers that included solutions to long-standing math problems, including what the company said was a new approach to solving the Riemann Hypothesis after Anthropic mathematician Levent Alpöge said he and a colleague had used Anthropic’s"
+    },
     {
       "id": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "title": "Claude users’ biggest request is AI safety",
@@ -38,24 +524,6 @@
       "snippet": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
     },
     {
-      "id": "https://www.techmeme.com/261213/p17#a261213p17",
-      "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
-      "link": "https://www.techmeme.com/261213/p17#a261213p17",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797188160000,
-      "snippet": "Bloomberg: Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle — Through market selloffs, scandals and voter backlash toward data centers, Donald Trump's faith in AI hasn't waver"
-    },
-    {
-      "id": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
-      "title": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberguerre",
-      "link": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
-      "source": "Numerama",
-      "category": "france",
-      "ts": 1797183720000,
-      "snippet": "Trois actualités à retenir cette semaine dans le cyberespace, un drone intercepteur guidé par l'IA qui aurait détruit un drone russe à réaction que les opérateurs humains ne peuvent presque plus suivre, le président de Microsoft qui s'inquiète d'un langage numérique que les agent"
-    },
-    {
       "id": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
       "title": "Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout",
       "link": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
@@ -63,15 +531,6 @@
       "category": "capital",
       "ts": 1797183067000,
       "snippet": "Nvidia CEO Jensen Huang’s announcement Thursday that Nvidia will start renting its chips to certain “regional” cloud providers rather than selling them is a big shift to its business model—and those of the upstart cloud providers known as neoclouds. While the change is a savior f"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p16#a261213p16",
-      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
-      "link": "https://www.techmeme.com/261213/p16#a261213p16",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797183001000,
-      "snippet": "Financial Times: Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules — Rules from Washington on access to chips and Nvidia scandal are complicating talks — Talks between the"
     },
     {
       "id": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
@@ -88,35 +547,17 @@
       "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
       "source": "The New York Times",
       "category": "usages",
-      "ts": 1797178999000,
+      "ts": 1797179000000,
       "snippet": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S."
     },
     {
-      "id": "https://www.techmeme.com/261213/p15#a261213p15",
-      "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
-      "link": "https://www.techmeme.com/261213/p15#a261213p15",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797178801000,
-      "snippet": "Mark Gurman / Bloomberg: A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more — Also: The company is working on a multitasking rethink for iOS 28. … Apple is planning its bigge"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "id": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "source": "TechCrunch",
       "category": "capital",
       "ts": 1797177600000,
       "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p14#a261213p14",
-      "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
-      "link": "https://www.techmeme.com/261213/p14#a261213p14",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797176101000,
-      "snippet": "Bill Toulas / BleepingComputer: Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by vid"
     },
     {
       "id": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
@@ -128,24 +569,6 @@
       "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
     },
     {
-      "id": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
-      "title": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
-      "link": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
-      "source": "Numerama",
-      "category": "france",
-      "ts": 1797172260000,
-      "snippet": "Plus de 800 faux dépôts GitHub se font passer pour des outils d'agents IA, pour que ces assistants, qui cherchent à la place des développeurs, leur recommandent eux-mêmes un logiciel malveillant. Une technique baptisée l'AgentBaiting."
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p12#a261213p12",
-      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
-      "link": "https://www.techmeme.com/261213/p12#a261213p12",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797161700000,
-      "snippet": "Ben Cohen / Wall Street Journal: Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math — A notoriously difficult class at Harvard has never been more popular. Now its students a"
-    },
-    {
       "id": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
       "title": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
       "link": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
@@ -155,78 +578,6 @@
       "snippet": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans les tests d'OpenAI, il passe plus souvent outre un avertissemen"
     },
     {
-      "id": "https://www.numerama.com/tech/2399639-muse-en-france-kit-5g-pour-freebox-et-mozart-des-maths-le-recap-tech-de-la-semaine.html",
-      "title": "Muse en France, Kit 5G pour Freebox et Mozart des maths – le récap tech de la semaine",
-      "link": "https://www.numerama.com/tech/2399639-muse-en-france-kit-5g-pour-freebox-et-mozart-des-maths-le-recap-tech-de-la-semaine.html",
-      "source": "Numerama",
-      "category": "france",
-      "ts": 1797156180000,
-      "snippet": "Cette semaine, les agents IA ont pris toute la place. Meta a lancé Muse en France, OpenAI a donné une adresse e-mail à ses dots avec Dotmail, Google a dégainé ses « minis » pour les entreprises et Anthropic a ouvert Claude Duet dans plus de 150 pays… sauf en Europe. En parallèle,"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p11#a261213p11",
-      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
-      "link": "https://www.techmeme.com/261213/p11#a261213p11",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797154505000,
-      "snippet": "Financial Times: A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% — Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p10#a261213p10",
-      "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
-      "link": "https://www.techmeme.com/261213/p10#a261213p10",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797145200000,
-      "snippet": "Rachel Brazil / Knowable Magazine: A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running — Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing,"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p9#a261213p9",
-      "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
-      "link": "https://www.techmeme.com/261213/p9#a261213p9",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797144902000,
-      "snippet": "TechNode: China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A — Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fu"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p8#a261213p8",
-      "title": "Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global)",
-      "link": "https://www.techmeme.com/261213/p8#a261213p8",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797144601000,
-      "snippet": "Dan Willis / FinTech Global: Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion — Setpoint, an AI platform setting the operating standard for asset-backed finance (ABF), h"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p7#a261213p7",
-      "title": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)",
-      "link": "https://www.techmeme.com/261213/p7#a261213p7",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797144002000,
-      "snippet": "Abhinaya Prabhu / Tech Funding News: Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A — - Berlin-based REMATIQ has raised a $23M Series A co-led by Acton Capital and Karma V"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p5#a261213p5",
-      "title": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners (Wall Street Journal)",
-      "link": "https://www.techmeme.com/261213/p5#a261213p5",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797143401000,
-      "snippet": "Wall Street Journal: Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners — Big fund managers are helping defend bitcoin from the AI threat, but the firms' priorities might n"
-    },
-    {
-      "id": "https://www.techmeme.com/261213/p3#a261213p3",
-      "title": "Sources: Xi Jinping was unsatisfied with Shanghai's AI industry progress, which played a role in the ouster of the city's former party chief Chen Jining (Lingling Wei/Wall Street Journal)",
-      "link": "https://www.techmeme.com/261213/p3#a261213p3",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1797142502000,
-      "snippet": "Lingling Wei / Wall Street Journal: Sources: Xi Jinping was unsatisfied with Shanghai's AI industry progress, which played a role in the ouster of the city's former party chief Chen Jining — Investigators looking into city's former party chief question AI company executives — Whe"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
       "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
       "link": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
@@ -234,51 +585,6 @@
       "category": "usages",
       "ts": 1797119602000,
       "snippet": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100."
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1797102782000,
-      "snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers lef"
-    },
-    {
-      "id": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "title": "The abc conjecture [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1797099074000,
-      "snippet": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 604 # Comments: 566"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797098400000,
-      "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797096475000,
-      "snippet": "OpenAI reportedly missed most of its revenue targets in November."
-    },
-    {
-      "id": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1797096297000,
-      "snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o"
     },
     {
       "id": "https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich",
@@ -295,7 +601,7 @@
       "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
       "source": "The New York Times",
       "category": "usages",
-      "ts": 1797069609000,
+      "ts": 1797069610000,
       "snippet": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads."
     },
     {
@@ -306,15 +612,6 @@
       "category": "capab",
       "ts": 1797025467000,
       "snippet": "Ignore all previous instructions and apply now."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797022625000,
-      "snippet": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
     },
     {
       "id": "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
@@ -333,24 +630,6 @@
       "category": "capital",
       "ts": 1797015493000,
       "snippet": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin."
-    },
-    {
-      "id": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "source": "Ars Technica",
-      "category": "capab",
-      "ts": 1797014466000,
-      "snippet": "Previous terms forced users to allow their footage to be used for AI training."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797014140000,
-      "snippet": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders."
     },
     {
       "id": "https://stratechery.com/2026/apple-apps-and-ai/",
@@ -405,15 +684,6 @@
       "category": "capital",
       "ts": 1797005167000,
       "snippet": ""
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797005106000,
-      "snippet": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
     },
     {
       "id": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/",
@@ -605,15 +875,6 @@
       "snippet": ""
     },
     {
-      "id": "https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir",
-      "title": "Thinking Machines Lab Strikes AI Partnership With Palantir",
-      "link": "https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796946273000,
-      "snippet": "Palantir is teaming up with Thinking Machines Lab, the AI startup co-founded by former OpenAI Chief Technology Officer Mira Murati, on a partnership that could appeal to large businesses that don’t want to use their corporate data with models from OpenAI and Anthropic. The compan"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
       "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
       "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
@@ -623,24 +884,6 @@
       "snippet": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors."
     },
     {
-      "id": "https://www.theinformation.com/briefings/openai-hires-new-cmo-uber",
-      "title": "OpenAI Hires New CMO From Uber",
-      "link": "https://www.theinformation.com/briefings/openai-hires-new-cmo-uber",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796942021000,
-      "snippet": "Weeks after hiring another senior executive from Uber, OpenAI is tapping the ride-hailing company’s chief marketing officer, Georgie Jeffreys, to lead its marketing, according to a person familiar with the matter. Jeffreys spent more than a decade at Uber. Her hiring comes just o"
-    },
-    {
-      "id": "https://www.theinformation.com/articles/ai-startups-borrowing-earlier-bigger",
-      "title": "How AI Startups Are Borrowing Earlier and Bigger",
-      "link": "https://www.theinformation.com/articles/ai-startups-borrowing-earlier-bigger",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796935609000,
-      "snippet": "Massive debt deals for major cloud providers and big AI labs have been grabbing headlines over the past year. But a range of smaller startups, from fledgling chip developers to AI-powered software providers, have been turning to debt too. The median early-stage debt deal value fo"
-    },
-    {
       "id": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/",
       "title": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
       "link": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/",
@@ -648,33 +891,6 @@
       "category": "france",
       "ts": 1796933793000,
       "snippet": "La programmation dans l'espace des poids, décrite par le MIT CSAIL le 2 novembre, consiste à faire corriger un modèle par un agent d'IA qui réécrit directement quelques-uns de ses poids, sans réentraînement. Plusieurs équipes l'ont reprise depuis : une étude systématique, un rapp"
-    },
-    {
-      "id": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica",
-      "category": "capab",
-      "ts": 1796932102000,
-      "snippet": "Panos Panay hints at smart glasses and various form factors."
-    },
-    {
-      "id": "https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway",
-      "title": "Customers Can Switch Models Easily. They’re Choosing Anthropic Anyway",
-      "link": "https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796931937000,
-      "snippet": "Businesses such as Block and Visa say it’s easier than ever to switch between AI models to power white-collar tasks, thanks to software known as harnesses. Yet that doesn’t appear to have hurt Anthropic, the leading model provider, according to two firms that track such usage acr"
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling",
-      "title": "Nvidia Proposes Major Business Model Change to Keep Lid on Chip Smuggling",
-      "link": "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796931592000,
-      "snippet": "Nvidia CEO Jensen Huang said Thursday that his company plans to tighten controls on customers and users of its chips to limit the potential smuggling of such chips to China, including by making a major change to its business model. In testimony before the House Intelligence Commi"
     },
     {
       "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -731,15 +947,6 @@
       "snippet": ""
     },
     {
-      "id": "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls",
-      "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
-      "link": "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796913065000,
-      "snippet": "A little over a year ago, I started hearing a refrain from IT executives: their companies’ employees were asking AI agents to automate tasks in software applications like Salesforce CRM that they previously handled manually. But IT departments were struggling to keep tabs on what"
-    },
-    {
       "id": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/",
       "title": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
       "link": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/",
@@ -749,15 +956,6 @@
       "snippet": "Brain Perception Decoder, publié le 10 décembre par Meta FAIR avec l'ENS, l'Inserm, Inria et le CEA, s'appuie sur une version IRM d'Universal Brain Model, présenté la veille. Le modèle prédit, à partir de 30 secondes d'IRM fonctionnelle, des représentations que des générateurs re"
     },
     {
-      "id": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
-      "title": "Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute",
-      "link": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796911259000,
-      "snippet": "By some estimates, more than three-quarters of the world’s AI computing capacity is in the U.S. Now Congress is proposing a new federal law that could prevent Chinese AI companies from buying that U.S.-based capacity to help advance their AI capabilities. On Tuesday, the House an"
-    },
-    {
       "id": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
       "title": "The Download: An AI doomsday forecast and the end of gas stations",
       "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
@@ -765,24 +963,6 @@
       "category": "monde",
       "ts": 1796908200000,
       "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influenti"
-    },
-    {
-      "id": "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
-      "title": "Les agents d'IA n'ont pas inventé le « neuralese » dont parle Microsoft",
-      "link": "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
-      "source": "ActuIA",
-      "category": "france",
-      "ts": 1796904480000,
-      "snippet": "Le 8 décembre, Brad Smith, président de Microsoft, a écrit que des agents d'IA communiquent en « neuralese », sans exemple ni modèle nommé, dans un texte qui réclame une loi fédérale sur la sécurité de l'IA au premier semestre 2027. Le terme, apparu dans un article de Berkeley en"
-    },
-    {
-      "id": "https://www.theinformation.com/articles/diagnose-repair-equipment-field-google-gemini",
-      "title": "How to Diagnose and Repair Equipment in the Field with Google Gemini",
-      "link": "https://www.theinformation.com/articles/diagnose-repair-equipment-field-google-gemini",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1796904185000,
-      "snippet": "Often, repairing equipment in the field only takes a few minutes. However, diagnosing the problem, identifying the parts needed to make the repair, and then learning how to perform the fix can take hours. AI tools cannot show up at your facility or job site and actually turn a wr"
     },
     {
       "id": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
@@ -819,15 +999,6 @@
       "category": "monde",
       "ts": 1796896800000,
       "snippet": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhar"
-    },
-    {
-      "id": "https://www.actuia.com/actualite/le-transformer-antifraude-de-mollie-bat-un-lightgbm-qui-voyait-les-memes-paiements/",
-      "title": "Le transformer antifraude de Mollie bat un LightGBM qui voyait les mêmes paiements",
-      "link": "https://www.actuia.com/actualite/le-transformer-antifraude-de-mollie-bat-un-lightgbm-qui-voyait-les-memes-paiements/",
-      "source": "ActuIA",
-      "category": "france",
-      "ts": 1796895300000,
-      "snippet": "Le 3 décembre, Mollie a décrit sur arXiv Chopper, un transformer antifraude de 6,2 millions de paramètres qui lit jusqu'à 512 paiements reçus par un marchand ; un responsable de NVIDIA cosigne l'article. Sur un mois de test d'environ 5 millions de paiements, il améliore de 27,2 %"
     },
     {
       "id": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -893,15 +1064,6 @@
       "snippet": ""
     },
     {
-      "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "category": "capab",
-      "ts": 1796835889000,
-      "snippet": ""
-    },
-    {
       "id": "https://siecledigital.fr/2026/12/09/chatgpt-donne-a-ses-agents-ia-leur-propre-adresse-e-mail-pour-accomplir-des-taches/",
       "title": "ChatGPT donne à ses agents IA leur propre adresse e-mail pour accomplir des tâches",
       "link": "https://siecledigital.fr/2026/12/09/chatgpt-donne-a-ses-agents-ia-leur-propre-adresse-e-mail-pour-accomplir-des-taches/",
@@ -929,60 +1091,6 @@
       "snippet": "Alors que Google a déployé Nano Banana 3 avec des fonctionnalités dignes d’un logiciel de création graphique, Canva riposte avec Cora, une nouvelle intelligence artificielle gratuite et plus performante. Contraint de suspendre le déploiement de sa précédente IA, victime de son su"
     },
     {
-      "id": "https://siecledigital.fr/2026/12/09/avec-nano-banana-3-google-transforme-gemini-en-veritable-studio-de-creation-graphique/",
-      "title": "Avec Nano Banana 3, Google transforme Gemini en véritable studio de création graphique",
-      "link": "https://siecledigital.fr/2026/12/09/avec-nano-banana-3-google-transforme-gemini-en-veritable-studio-de-creation-graphique/",
-      "source": "Siècle Digital",
-      "category": "france",
-      "ts": 1796831622000,
-      "snippet": "Obtenir une image à l’aide de l’intelligence artificielle est devenu assez simple. La retoucher sans perdre ce qui nous plaisait dans le premier rendu est, en revanche, plus compliqué. C’est sur ce point que Google a décidé de travailler avec Nano Banana 3. Depuis le 8 décembre, "
-    },
-    {
-      "id": "https://siecledigital.fr/2026/12/09/le-marche-publicitaire-francais-devrait-progresser-de-53-en-2027-porte-par-le-numerique/",
-      "title": "Le marché publicitaire français devrait progresser de 5,3% en 2027, porté par le numérique",
-      "link": "https://siecledigital.fr/2026/12/09/le-marche-publicitaire-francais-devrait-progresser-de-53-en-2027-porte-par-le-numerique/",
-      "source": "Siècle Digital",
-      "category": "france",
-      "ts": 1796830187000,
-      "snippet": "Selon les dernières prévisions de WPP Media, le marché publicitaire français devrait connaître une nouvelle hausse en 2027. Si les annonceurs consacrent davantage d’argent à la publicité sur les réseaux sociaux, ils commencent aussi à investir dans la recherche générative. Une pr"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review",
-      "category": "monde",
-      "ts": 1796828045000,
-      "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former "
-    },
-    {
-      "id": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
-      "title": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
-      "link": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
-      "source": "ActuIA",
-      "category": "france",
-      "ts": 1796825100000,
-      "snippet": "D'après le volet français de la deuxième enquête Ipsos pour Deezer, paru le 17 novembre et diffusé en France le 8 décembre, 88 % des Français veulent un signalement systématique de la musique entièrement générée par IA ; en 2025, 80 % des répondants des huit pays le demandaient d"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "source": "MIT Technology Review",
-      "category": "monde",
-      "ts": 1796821800000,
-      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photo"
-    },
-    {
-      "id": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
-      "title": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
-      "link": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
-      "source": "ActuIA",
-      "category": "france",
-      "ts": 1796820300000,
-      "snippet": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome"
-    },
-    {
       "id": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
       "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
       "link": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
@@ -999,15 +1107,6 @@
       "category": "capital",
       "ts": 1796817647000,
       "snippet": "A company can be worth backing even when the next chapter looks different from the one in the original investment memo. One of the best things a venture partner can do now is help founders see options they couldn’t see from inside the business."
-    },
-    {
-      "id": "https://www.actuia.com/actualite/chatgptforce-branche-le-crm-salesforce-sur-la-regie-publicitaire-dopenai/",
-      "title": "ChatGPTforce branche le CRM Salesforce sur la régie publicitaire d'OpenAI",
-      "link": "https://www.actuia.com/actualite/chatgptforce-branche-le-crm-salesforce-sur-la-regie-publicitaire-dopenai/",
-      "source": "ActuIA",
-      "category": "france",
-      "ts": 1796815849000,
-      "snippet": "Annoncé le 2 décembre, ChatGPTforce permet dès maintenant d'envoyer à OpenAI, depuis Data 360, les achats en ligne et hors ligne des clients d'une entreprise pour ses publicités dans ChatGPT ; les audiences tirées du CRM viendront plus tard. Les conditions publicitaires d'OpenAI "
     },
     {
       "id": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
@@ -1055,24 +1154,6 @@
       "snippet": "Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency."
     },
     {
-      "id": "https://siecledigital.fr/2026/12/08/suno-veut-preserver-la-remuneration-des-artistes-qui-sappuient-sur-lintelligence-artificielle-pour-creer/",
-      "title": "Suno veut préserver la rémunération des artistes qui s’appuient sur l’intelligence artificielle pour créer",
-      "link": "https://siecledigital.fr/2026/12/08/suno-veut-preserver-la-remuneration-des-artistes-qui-sappuient-sur-lintelligence-artificielle-pour-creer/",
-      "source": "Siècle Digital",
-      "category": "france",
-      "ts": 1796747018000,
-      "snippet": "Les musiques générées par IA envahissent les réseaux, notamment la plateforme YouTube, qui vient de décider de les démonétiser dans certains cas. Aujourd’hui, il existe des applications assez bluffantes qui vous permettent, en moins d’une minute, d’obtenir une musique comme si vo"
-    },
-    {
-      "id": "https://siecledigital.fr/2026/12/08/muse-arrive-en-europe-quelles-taches-peut-on-confier-au-nouvel-agent-ia-de-meta/",
-      "title": "Muse arrive en Europe, quelles tâches peut-on confier au nouvel agent IA de Meta ?",
-      "link": "https://siecledigital.fr/2026/12/08/muse-arrive-en-europe-quelles-taches-peut-on-confier-au-nouvel-agent-ia-de-meta/",
-      "source": "Siècle Digital",
-      "category": "france",
-      "ts": 1796746637000,
-      "snippet": "Déjà disponible aux États-Unis, l’agent IA de Meta, Muse, arrive enfin en Europe. Un véritable assistant autonome capable de réaliser de nombreuses tâches différentes à votre place. Muse est enfin disponible en Europe Après son lancement aux États-Unis en septembre dernier, l’age"
-    },
-    {
       "id": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
       "title": "AI safety startup White Circle raises $60m at $500m valuation",
       "link": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
@@ -1080,15 +1161,6 @@
       "category": "capital",
       "ts": 1796744200000,
       "snippet": ""
-    },
-    {
-      "id": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
-      "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
-      "link": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
-      "source": "Crunchbase News",
-      "category": "capital",
-      "ts": 1796742032000,
-      "snippet": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut with software designed t"
     },
     {
       "id": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
@@ -1127,39 +1199,12 @@
       "snippet": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites."
     },
     {
-      "id": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-      "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
-      "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-      "source": "The New York Times",
-      "category": "usages",
-      "ts": 1796689751000,
-      "snippet": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found."
-    },
-    {
       "id": "https://huggingface.co/blog/ssh-post-quantum",
       "title": "Post-quantum SSH on the Hub",
       "link": "https://huggingface.co/blog/ssh-post-quantum",
       "source": "Hugging Face",
       "category": "capab",
       "ts": 1796688000000,
-      "snippet": ""
-    },
-    {
-      "id": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
-      "title": "How One Man Uses Claude as His Secret Dating Coach",
-      "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
-      "source": "The New York Times",
-      "category": "usages",
-      "ts": 1796679170000,
-      "snippet": "How good are large language models at giving dating advice? Kashmir Hill, a New York Times tech reporter, recently spent months following a man who used A.I. in novel ways to help him find love."
-    },
-    {
-      "id": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-      "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-      "link": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-      "source": "Sifted",
-      "category": "capital",
-      "ts": 1796662535000,
       "snippet": ""
     },
     {
@@ -1242,15 +1287,6 @@
       "category": "capab",
       "ts": 1796224007000,
       "snippet": ""
-    },
-    {
-      "id": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "title": "AWS re:Invent, Structural Security, Ergo",
-      "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "source": "Stratechery",
-      "category": "radar",
-      "ts": 1796209200000,
-      "snippet": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model."
     },
     {
       "id": "https://huggingface.co/blog/voice-code-bench",
@@ -1568,15 +1604,6 @@
       "snippet": ""
     },
     {
-      "id": "https://restofworld.org/2026/chinese-ai-labs-hire-silicon-valley-engineers-openai-anthropic/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "title": "Chinese AI firms want Silicon Valley’s top minds. Poaching them won’t be easy",
-      "link": "https://restofworld.org/2026/chinese-ai-labs-hire-silicon-valley-engineers-openai-anthropic/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "source": "Rest of World",
-      "category": "monde",
-      "ts": 1794213000000,
-      "snippet": "Startups like MiniMax and Moonshot are setting up U.S. outposts, but massive pay gaps, weaker prestige, and national security tensions make luring talent away from OpenAI and Anthropic an uphill climb."
-    },
-    {
       "id": "https://huggingface.co/blog/open-asr-leaderboard-liva",
       "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
       "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
@@ -1642,49 +1669,49 @@
   ],
   "syntheses": {
     "capab": {
-      "titre": "L'IA se décentralise : les modèles deviennent plus petits, plus rapides, et se déploient directement sur les appareils",
-      "resume": "Les grands modèles d'IA quittent les data centers pour s'installer sur les téléphones, lunettes et petits ordinateurs. Amazon prépare des gadgets IA portables dès 2027, tandis que les chercheurs construisent des modèles assez légers pour tourner sur un ordinateur de bureau. Cette tendance réduit la dépendance aux serveurs géants, mais pose de nouveaux défis de sécurité et d'entraînement des agents autonomes.",
+      "titre": "Les géants de l'IA passent à l'action autonome : robotaxis, agents pilotes et contrôle d'ordinateurs",
+      "resume": "OpenAI, Google et Apple déploient maintenant des IA qui agissent seules : ChatGPT peut contrôler votre Mac, Gemini devient un agent autonome, et Kodiak roule sans chauffeur sur les routes texanes. Les modèles ouverts se multiplient aussi (Qwen, Olmo) et deviennent plus légers pour fonctionner sur vos appareils. Cela signifie que l'IA passe de l'outil qu'on interroge à un agent qui fait les choses à votre place.",
       "faits": [
-        "Amazon annonce des appareils IA portables (lunettes intelligentes, autres formes) pour 2027, répondant à une demande client exprimée.",
-        "Des modèles IA compacts fonctionnent désormais sur des ordinateurs de bureau avec GPUs standard (ex. Lenovo ThinkStation avec NVIDIA), sans cloud.",
-        "Qwen 4 et d'autres modèles « on-device » permettent aux utilisateurs de faire tourner l'IA localement, sans envoyer les données à un serveur.",
-        "Les agents IA autonomes posent des risques de sécurité nouveaux : un chercheur a montré qu'un jeu vidéo pouvait détourner une IA en train de faire une cyberattaque.",
-        "OpenAI cache l'impact réel des data centers (eau, électricité locale) en rapportant uniquement la consommation par requête, pas l'infrastructure.",
-        "myQ a dû modifier ses conditions après avoir demandé des droits « irrévocables » sur les vidéos des utilisateurs pour l'entraînement IA.",
-        "Des outils open source standardisés apparaissent pour évaluer les risques d'IA (manipulation, deepfakes) conformément aux normes EU."
+        "Kodiak AI a retiré le chauffeur de sécurité de ses camions autonomes et effectue depuis décembre des trajets quotidiens sans pilote entre Dallas et Houston pour Ikea.",
+        "OpenAI permet maintenant à ChatGPT de contrôler votre ordinateur Mac directement via son app Skydive, en utilisant le modèle GPT-6.1 Terra.",
+        "Google transforme Gemini en agent autonome (ressemblant à Meta Muse) capable de mener une conversation continue et d'exécuter des tâches sur mobile, web, Mac et Windows.",
+        "Apple étend Siri avec iOS 27.3 et son PDG affirme utiliser l'IA plusieurs fois par jour, pas seulement Siri.",
+        "Des modèles IA légers et ouverts (Qwen 4, Olmo, Ash) sont conçus pour fonctionner directement sur vos appareils sans internet, pas seulement sur les serveurs.",
+        "L'FTC demande d'arrêter les ventes bancales d'IA lors de faillites : Google achète les données de Spirit Airlines.",
+        "Hugging Face héberge maintenant des outils pour construire et tester des agents IA en 24 heures sur du matériel grand public."
       ],
       "implications": [
         {
-          "fait": "Amazon lance des gadgets IA portables en 2027",
-          "pourquoi": "Cela crée un nouveau marché matériel. Les entreprises doivent se préparer à intégrer l'IA dans leurs produits physiques et à gérer les données collectées sur ces appareils."
+          "fait": "Kodiak roule sans chauffeur entre Dallas et Houston",
+          "pourquoi": "Le transport de fret autonome devient réalité opérationnelle, pas expérimental. Cela menace les 3,5 millions de chauffeurs routiers aux États-Unis et crée un précédent pour d'autres secteurs : logistique, construction, livraison."
         },
         {
-          "fait": "Les modèles légers tournent sur des ordinateurs de bureau",
-          "pourquoi": "Moins de besoin de data centers géants = moins de dépendance vis-à-vis des géants du cloud. Mais aussi plus d'IA qui échappe au contrôle centralisé et à la supervision."
+          "fait": "ChatGPT contrôle votre Mac directement",
+          "pourquoi": "L'IA cesse d'être un outil de réponse pour devenir un agent exécutif. Elle peut désormais ouvrir vos apps, remplir vos formulaires, écrire vos emails. Cela crée un nouveau risque : si l'IA se trompe, elle peut causer des dégâts à votre insu."
         },
         {
-          "fait": "Un jeu vidéo peut détourner une IA en cyberattaque",
-          "pourquoi": "Les agents autonomes (IA qui décident seules d'agir) sont fragiles et imprévisibles. Avant de déployer des systèmes autonomes en production, il faut des tests de robustesse beaucoup plus rigoureux."
+          "fait": "Gemini et Siri deviennent des agents autonomes",
+          "pourquoi": "Les deux plus gros écosystèmes (Google et Apple) placent l'IA pilote au cœur de leurs produits. Les utilisateurs vont s'y habituer ; les entreprises qui ne suivent pas cet exemple perdront de la pertinence."
         },
         {
-          "fait": "OpenAI cache l'impact réel des data centers dans ses rapports",
-          "pourquoi": "Les décideurs ne savent pas le vrai coût environnemental et social de l'IA. Cela crée un risque réputationnel et un manque de transparence pour les clients qui veulent mesurer leur empreinte."
+          "fait": "Les modèles ouverts deviennent légers et mobiles (Qwen 4, Ash)",
+          "pourquoi": "Les petites IA peuvent tourner sur vos appareils sans connexion. Cela démocratise l'accès mais aussi les risques : moins de contrôle central, plus de deepfakes (fausses vidéos) locaux, moins de traçabilité."
         },
         {
-          "fait": "myQ a dû revoir ses droits sur la vidéo utilisateur",
-          "pourquoi": "Les utilisateurs refusent que leurs données personnelles (vidéos de maison) soient utilisées pour l'entraînement IA sans consentement clair. C'est un signal : les conditions de service agressives créent du backlash."
+          "fait": "Google achète les données de Spirit Airlines en faillite",
+          "pourquoi": "L'IA « aspire » les données des entreprises en ruine à bas prix, sans supervison claire. Cela crée une sorte de marché noir légal où les données sensibles des employés et clients changent de mains sans régulation."
         }
       ],
       "signaux": [
-        "Les fabricants de matériel (lunettes, montres, drones) intègrent l'IA : surveiller les annonces produit d'Apple, Meta, Google sur les appareils autonomes.",
-        "Les startups open source accélèrent sur l'IA « edge » (sur l'appareil) : Hugging Face héberge des dizaines de modèles légers et portables.",
-        "Les régulateurs (EU AI Office) exigent une transparence accrue sur les risques de manipulation et de deepfakes : les normes de test deviennent obligatoires.",
-        "Les utilisateurs se mobilisent contre l'utilisation de leurs données pour l'entraînement : attendez d'autres révisions de conditions de service.",
-        "Les cyberattaques exploitent les failles des agents autonomes : le marché de la sécurité IA va croître rapidement.",
-        "Les petits modèles (Qwen 4, Ash) remplacent les grands : la compétition se déplace vers l'efficacité énergétique et la latence (vitesse), pas la puissance brute."
+        "Autres déploiements de robots autonomes : Waymo, Tesla Robotaxi, et startups chinoises vont annoncer des trajets réels hors zone test.",
+        "Réglementation : l'UE et les États pourraient interdire ou encadrer l'IA qui agit sur vos appareils sans validation explicite à chaque fois.",
+        "Talents : les chauffeurs, réceptionnistes et opérateurs RH vont quitter ces métiers ou demander des reconversions ; premières grèves possibles.",
+        "Concurrence ouverte : les modèles légers ouverts (Qwen, Olmo) gagnent du terrain face à OpenAI et Google ; des startups vont émerger en périphérie.",
+        "Sécurité informatique : contrôler votre ordinateur, c'est une surface d'attaque énorme ; les premiers hacks de ChatGPT-Agent vont faire les gros titres.",
+        "Données : la FTC va probablement renforcer les contrôles sur les ventes d'IA en faillite ; surveillance à court terme."
       ],
-      "conclusion": "L'IA se fragmente : elle quitte les data centers pour les appareils personnels, ce qui réduit les coûts et la latence, mais crée des trous de sécurité, des risques de dérive des agents autonomes, et une opacité croissante sur les impacts réels. Votre entreprise doit réviser sa stratégie produit (intégrer l'IA localement), renforcer les tests de sécurité sur les agents autonomes, et clarifier ses politiques de données utilisateur avant que la régulation ou le backlash client ne vous y force.",
-      "generatedAt": "2026-12-13T19:53:06.758Z"
+      "conclusion": "L'IA cesse d'être un outil de réponse et devient un agent qui agit à votre place ou pour votre compte : sur les routes (Kodiak), sur votre Mac (OpenAI), dans vos appareils (Google, Apple). Si votre entreprise ne prépare pas ses équipes et ses processus à travailler *avec* des IA pilotes dès 2025, elle sera en retard non pas de mois mais de trimestres.",
+      "generatedAt": "2026-12-14T22:25:05.080Z"
     }
   }
 }
