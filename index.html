@@ -142,7 +142,7 @@ section{padding:clamp(72px,11vw,140px) 0;position:relative}
 @media(max-width:760px){.smetrics{grid-template-columns:1fr;gap:26px}}
 
 /* IMAGES */
-figure.shot{margin:0;position:relative;overflow:hidden;background:var(--wash);border:1px solid var(--line)}
+figure.shot{margin:0;position:relative;overflow:hidden;background:var(--wash);border:1px solid var(--line);display:grid;grid-template-rows:minmax(0,1fr) auto}
 figure.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
 figure.shot:hover img{transform:scale(1.03)}
 figure.shot figcaption{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);padding:12px 14px;background:var(--paper);border-top:1px solid var(--line)}
