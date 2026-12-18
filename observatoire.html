@@ -1,6 +1,7 @@
 <!doctype html>
 <html class="stratos-type" lang="fr">
 <head>
+<script>if(window.self!==window.top&&new URLSearchParams(location.search).get('embed')==='signal')document.documentElement.classList.add('embed-signal');</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>L’Observatoire IA — Intelligence stratégique · Stratosphérique</title>
@@ -275,13 +276,28 @@ header.site a:focus-visible,header.site button:focus-visible,footer.common-foote
 @media(max-width:760px){footer.common-footer .footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:390px){footer.common-footer .footer-grid{grid-template-columns:1fr}}
 
+
+html.embed-signal,html.embed-signal body{margin:0;min-height:0;overflow:hidden;background:var(--stratos-night,#0e0045)}
+html.embed-signal body> :not(main),html.embed-signal main> :not(#field){display:none!important}
+html.embed-signal main{margin:0;padding:0}
+html.embed-signal .radar-stage{margin:0}
 </style>
 <link rel="stylesheet" href="./assets/palette-stratos.css">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400&amp;family=JetBrains+Mono:wght@400..800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/typographie-stratos.css">
 
 <link rel="stylesheet" href="/assets/analytics-consent.css">
-<script defer src="/assets/analytics-consent.js" data-ga4="G-GJMCCQWSE3" data-tone="formal" data-privacy-url="/mentions-legales.html#donnees" data-measure="off"></script>
+<script>
+if(!document.documentElement.classList.contains('embed-signal')){
+  window.addEventListener('DOMContentLoaded',()=>{
+    const script=document.createElement('script');
+    script.src='/assets/analytics-consent.js';
+    script.dataset.ga4='G-GJMCCQWSE3';script.dataset.tone='formal';
+    script.dataset.privacyUrl='/mentions-legales.html#donnees';script.dataset.measure='off';
+    document.head.append(script);
+  },{once:true});
+}
+</script>
 </head>
 <body id="top">
 <a class="skip" href="#field">Aller au radar</a>
