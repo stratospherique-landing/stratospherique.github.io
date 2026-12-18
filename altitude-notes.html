@@ -18,7 +18,7 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.04;mar
 h1{font-size:clamp(3.2rem,10vw,8.5rem);letter-spacing:-.06em}.standfirst{font-size:clamp(1.05rem,2.1vw,1.4rem);max-width:45ch}
 .edition{display:grid;grid-template-columns:1.45fr 1fr;border-bottom:1px solid var(--ink);margin-top:1.5rem}
 .lead{padding:clamp(1.4rem,4vw,3rem);background:var(--night);color:white}.lead .label{color:#d2c8ff}.lead h2{font-size:clamp(2.6rem,6vw,5.1rem);letter-spacing:-.045em}.lead p{max-width:38ch}.side{padding-block-end:1rem}.side section{padding:1.3rem clamp(1.2rem,3vw,2.25rem)}.side section+section{border-top:1px solid var(--line)}.side h2{font-size:clamp(1.85rem,3.8vw,3rem)}.side a,.section-head a,.more{color:var(--electric)}
-.radar{padding:2.5rem 0 3rem}.section-head{border-bottom:1px solid var(--ink)}.section-head h2{font-size:clamp(2.75rem,6vw,4.7rem);letter-spacing:-.045em}.radar-intro{max-width:63ch}
+.radar{padding:2.5rem 0 3rem}.section-head{border-bottom:1px solid var(--ink)}.section-head h2{font-size:clamp(2.75rem,6vw,4.7rem);letter-spacing:-.045em}.radar-intro{max-width:63ch}.synthesis{border-inline-start:4px solid var(--electric);padding:1rem 1.25rem;background:var(--tint);margin:1rem 0 1.6rem}.synthesis h3{font-size:clamp(1.6rem,3vw,2.4rem)}.synthesis a{color:var(--electric)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:1rem 0}.grid:empty{display:none}.grid article{background:var(--paper);padding:1.25rem;min-width:0}.grid h3{font-size:clamp(1.4rem,2.1vw,1.75rem);line-height:1.13}.grid a:hover{color:var(--electric)}.article-meta{font-size:.875rem;overflow-wrap:anywhere}
 .more{font:inherit;background:var(--tint);cursor:pointer;padding:.6rem 1rem;border:1px solid var(--electric)}.paperfoot{border-top:1px solid var(--ink);padding:1rem 0 2rem}
 @media(max-width:50rem){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -34,8 +34,10 @@ h1{font-size:clamp(3.2rem,10vw,8.5rem);letter-spacing:-.06em}.standfirst{font-si
 <div class="side"><section id="tests"><p class="label">Les tests · Retour d’expérience</p><h2><a href="https://www.behance.net/gallery/250732241/How-VR-built-Decathlons-digital-design-chain">Ce que la VR a changé dans la conception chez Decathlon</a></h2><p>Un cas de terrain, du prototype à la chaîne de design.</p></section>
 <section><p class="label">Les décisions · Cas produit</p><h2><a href="https://www.behance.net/gallery/250733705/Decathlon-One-App-one-coherent-experience">Faire d’une collection d’applications une seule expérience</a></h2><p>Le cas Decathlon One App.</p></section></div></div>
 <section class="radar" id="radar" aria-labelledby="titre-radar">
-<header class="section-head"><div><p class="label">Veille automatique · Sources externes</p><h2 id="titre-radar">Le radar</h2></div><a href="./observatoire.html">Voir l’Observatoire et ses synthèses</a></header>
-<p class="radar-intro">Les derniers articles repérés par la veille de Stratosphérique, avec leur source et leur date. Les synthèses automatiques et le détail des signaux restent dans l’Observatoire.</p>
+<header class="section-head"><div><p class="label">Veille quotidienne</p><h2 id="titre-radar">Le radar</h2></div><a href="./observatoire.html">Voir l’Observatoire et ses synthèses</a></header>
+<p class="radar-intro">La dernière note stratégique générée par l’Observatoire, quand elle est disponible. Puis les articles repérés dans les médias suivis, avec leur source et leur date.</p>
+<article class="synthesis" id="latest-synthesis" hidden><span id="synthesis-label" class="label"></span><h3 id="synthesis-title"></h3><p id="synthesis-excerpt"></p><a href="./observatoire.html#synthese">Lire les synthèses dans l’Observatoire</a></article>
+<h3>Articles des sources suivies</h3>
 <p id="radar-status" class="article-meta" role="status">Chargement des articles…</p>
 <div id="radar-grid" class="grid"></div><button id="radar-more" class="more" type="button" hidden>Afficher plus d’articles</button>
 <noscript><p>Pour lire la veille, <a href="./observatoire.html">ouvrir l’Observatoire</a>.</p></noscript></section></main>
@@ -51,6 +53,16 @@ h1{font-size:clamp(3.2rem,10vw,8.5rem);letter-spacing:-.06em}.standfirst{font-si
     const names=new Map((feed.categories||[]).map(c=>[c.id,c.label]));
     const all=(Array.isArray(feed.items)?feed.items:[]).filter(x=>x&&x.title&&webURL(x.link)).sort((a,b)=>(stamp(b.ts)||0)-(stamp(a.ts)||0));
     const updated=stamp(feed.generatedAt);
+    const notes=Object.entries(feed.syntheses||{}).filter(([,x])=>x&&typeof x.titre==='string'&&typeof x.resume==='string');
+    const chosen=notes.find(([id])=>id==='global')||notes[0];
+    if(chosen){
+      const [id,note]=chosen;
+      const label=['Synthèse générée par IA',names.get(id),Number.isFinite(updated)?date.format(updated):''].filter(Boolean).join(' · ');
+      document.getElementById('synthesis-label').textContent=label;
+      document.getElementById('synthesis-title').textContent=note.titre;
+      document.getElementById('synthesis-excerpt').textContent=note.resume;
+      document.getElementById('latest-synthesis').hidden=false;
+    }
     status.textContent=all.length?(Number.isFinite(updated)?'Dernière collecte : '+date.format(updated)+'. ':'')+all.length+' articles dans la veille.':'Aucun article dans la dernière collecte.';
     let count=0;
     function page(){
