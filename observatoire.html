@@ -281,6 +281,10 @@ html.embed-signal,html.embed-signal body{margin:0;min-height:0;overflow:hidden;b
 html.embed-signal body> :not(main),html.embed-signal main> :not(#field){display:none!important}
 html.embed-signal main{margin:0;padding:0}
 html.embed-signal .radar-stage{margin:0}
+.axis-button .axis-take{display:block;color:#ede8ff;font-family:var(--sans);font-size:.875rem;line-height:1.4;margin-top:.32rem;overflow-wrap:anywhere}
+.weekly-stamp{margin:.5rem 0 0;color:#e4dcff;font-size:.81rem;line-height:1.4}.weekly-source-note{margin-top:.7rem;font-size:.85rem;color:#ede8ff}.weekly-source-note summary{cursor:pointer}.weekly-source-note ul{padding-left:1.4em;margin:.45rem 0;display:grid;gap:.35rem}.weekly-source-note a{color:inherit;text-decoration:underline;text-underline-offset:.22em}.axis-button strong{align-self:start}
+@media(max-width:620px){.axis-buttons{grid-template-columns:1fr}.axis-button .axis-take{font-size:.92rem}}
+
 </style>
 <link rel="stylesheet" href="./assets/palette-stratos.css">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400&amp;family=JetBrains+Mono:wght@400..800&amp;display=swap" rel="stylesheet">
@@ -340,7 +344,7 @@ if(!document.documentElement.classList.contains('embed-signal')){
       </div></div>
       <div class="instrument-grid">
         <div class="radar-frame"><svg id="radar" viewBox="0 0 520 470" role="img" aria-labelledby="radarTitle"><title id="radarTitle">Radar des volumes d’articles par axe</title></svg><p id="radarLegend" class="instrument-note">Chargement du corpus.</p></div>
-        <div class="axis-panel"><div class="axis-head"><span>AXES D’OBSERVATION</span><button type="button" id="resetAxis" class="reset">Tous les axes</button></div><div id="axisButtons" class="axis-buttons"></div><p id="axisDetail" class="instrument-note" aria-live="polite"></p></div>
+        <div class="axis-panel"><div class="axis-head"><span>AXES D’OBSERVATION</span><button type="button" id="resetAxis" class="reset">Tous les axes</button></div><p id="weekly-stamp" class="weekly-stamp"></p><div id="axisButtons" class="axis-buttons"></div><p id="axisDetail" class="instrument-note" aria-live="polite"></p><details class="weekly-source-note" id="weekly-sources" hidden><summary>Sources des points clés</summary><ul id="weekly-source-list"></ul></details></div>
       </div>
       <p class="instrument-note">Ce radar mesure la couverture médiatique des sources suivies, et non l’importance stratégique, la performance ou la maturité de l’IA. L’échelle reste stable entre les périodes d’un même corpus.</p>
     </div>
@@ -501,6 +505,15 @@ const esc=v=>String(v==null?"":v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;"
 const safeUrl=v=>{try{const u=new URL(v);return ["http:","https:"].includes(u.protocol)?u.href:"";}catch(e){return "";}};
 const AXES=[{id:"capab",label:"Technologie",short:"TECHNOLOGIE"},{id:"capital",label:"Capital & marché",short:"CAPITAL"},{id:"france",label:"France & Europe",short:"EUROPE"},{id:"usages",label:"Usages & adoption",short:"USAGES"},{id:"monde",label:"Géopolitique",short:"MONDE"},{id:"radar",label:"Radar & postures",short:"POSTURES"}];
 let data=[],axes=AXES,syn={},synKey="",selected="",period="week",generated=0,loaded=false,failed=false,shown=20;
+const reviewedWeek={"from":"2026-12-14","to":"2026-12-20","label":"14–20 décembre 2026 · point au 17 décembre","items":{"capab":["Avec Diffusers.js, la génération d’images et de vidéos peut tourner directement dans le navigateur.","Hugging Face · Diffusers.js","https://huggingface.co/blog/diffusersjs"],"capital":["Anthropic prend en charge une partie des intérêts de la dette qui finance son futur centre de données.","TeraWulf · Déclaration à la SEC","https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm"],"france":["Voltalis teste en simulation des centres de calcul capables de ralentir quand le réseau électrique est sous tension.","Voltalis · Communiqué","https://group.voltalis.com/fr/type-de-contenu/communiques-de-presse/premiere-europeenne-grace-a-la-nvidia-dsx-ai-factory-platform-voltalis-connecte-les-ai-factories-pour-en-faire-des-actifs-flexibles-et-soulager-le-reseau-electrique-11548"],"usages":["Gemini Live suit l’écran partagé pendant la conversation : un pas de plus vers l’assistant qui accompagne le geste.","Google · Présentation de Gemini Live","https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"],"monde":["La souveraineté de l’IA se joue aussi dans la capacité des petits pays à auditer les modèles étrangers.","Rest of World · Analyse","https://restofworld.org/2026/ai-safety-verification-smaller-nations/"],"radar":["Amazon mise sur un assistant qui ne se contente pas de recommander un produit, mais accompagne aussi l’achat.","Stratechery · Entretien avec Andy Jassy","https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"]}};
+function currentWeekReview(){const now=dayNumber(Date.now()),start=Date.parse(reviewedWeek.from)/86400000,end=Date.parse(reviewedWeek.to)/86400000;return now>=start&&now<=end?reviewedWeek:null;}
+function showWeeklySources(review){
+ const label=$("weekly-stamp");label.textContent=review?"Points clés de la semaine · "+review.label:"Points clés de la semaine · Aucun point vérifié pour la semaine en cours.";
+ const list=$("weekly-source-list"),details=$("weekly-sources");details.hidden=!review;
+ if(!review){list.textContent="";return;}
+ if(list.children.length)return;
+ for(const a of AXES){const item=review.items[a.id];if(!item)continue;const li=document.createElement("li"),link=document.createElement("a");li.append(document.createTextNode(a.label+" : "));link.href=item[2];link.target="_blank";link.rel="noopener noreferrer";link.textContent=item[1];li.append(link);list.append(li);}
+}
 const dateFmt=new Intl.DateTimeFormat("fr-FR",{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Paris"});
 const dayFmt=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Europe/Paris"});
 function dayNumber(ts){const p=Object.fromEntries(dayFmt.formatToParts(new Date(ts)).filter(x=>x.type!=="literal").map(x=>[x.type,x.value]));return Date.UTC(+p.year,+p.month-1,+p.day)/86400000;}
@@ -511,6 +524,7 @@ function counts(items){return axes.map(a=>items.filter(x=>x.category===a.id).len
 function sourceCount(items){return new Set(items.map(x=>x.source).filter(Boolean)).size;}
 function stats(){ $("statArticles").textContent=loaded?data.length:"—";$("statSources").textContent=loaded?sourceCount(data):"—";$("statAxes").textContent=loaded?axes.length:"—";}
 function renderRadar(items){
+ const review=currentWeekReview();showWeeklySources(review);
  const nums=counts(items),all=counts(data),max=Math.max(10,Math.ceil(Math.max(0,...all)/10)*10),N=axes.length;
  const cx=260,cy=231,R=150;
  const pt=(i,r)=>[cx+Math.sin(i*2*Math.PI/N)*r,cy-Math.cos(i*2*Math.PI/N)*r];
@@ -523,7 +537,7 @@ function renderRadar(items){
  if(!items.length)svg+='<text x="260" y="426" text-anchor="middle" fill="#ccc" font-size="12">'+(failed?"Données indisponibles":loaded?"Aucun article sur cette période":"Chargement…")+'</text>';
  $("radar").innerHTML=svg;
  $("radarLegend").textContent=loaded?items.length+" articles · "+sourceCount(items)+" sources · échelle 0–"+max:"Aucune donnée affichée avant chargement.";
- $("axisButtons").innerHTML=axes.map((a,i)=>'<button type="button" class="axis-button" data-axis="'+esc(a.id)+'" aria-pressed="'+(selected===a.id)+'"><span><small>0'+(i+1)+' / AXE</small>'+esc(a.label)+'</span><strong>'+(loaded?nums[i]:"—")+'</strong><span class="axis-bar"><i style="width:'+Math.round(nums[i]/max*100)+'%"></i></span></button>').join("");
+ $("axisButtons").innerHTML=axes.map((a,i)=>'<button type="button" class="axis-button" data-axis="'+esc(a.id)+'" aria-pressed="'+(selected===a.id)+'"><span><small>0'+(i+1)+' / AXE</small>'+esc(a.label)+'<span class="axis-take">'+esc(review?.items[a.id]?.[0]||"Pas de point clé vérifié pour cette semaine.")+'</span></span><strong>'+(loaded?nums[i]:"—")+'</strong><span class="axis-bar"><i style="width:'+Math.round(nums[i]/max*100)+'%"></i></span></button>').join("");
  const idx=axes.findIndex(x=>x.id===selected);
  $("axisDetail").textContent=idx>=0?(axes[idx].label+" · "+nums[idx]+" articles sur "+items.length+(items.length?" · "+(nums[idx]/items.length*100).toFixed(1).replace(".",",")+" % de la sélection":"")):"Sélectionnez un axe pour explorer ses articles et ses signaux.";
 }
