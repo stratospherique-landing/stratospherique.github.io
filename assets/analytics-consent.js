@@ -32,7 +32,7 @@
   const start=()=>{
     if(frame || status()!=='granted')return;
     frame=document.createElement('iframe');
-    frame.hidden=true;frame.style.display='none';
+    frame.style.cssText='position:absolute;width:1px;height:1px;border:0;clip-path:inset(100%);pointer-events:none';
     frame.title='Mesure d’audience';frame.tabIndex=-1;
     frame.setAttribute('aria-hidden','true');
     frame.referrerPolicy='no-referrer';
