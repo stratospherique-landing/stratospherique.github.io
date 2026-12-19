@@ -290,16 +290,13 @@ html.embed-signal .radar-stage{margin:0}
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400&amp;family=JetBrains+Mono:wght@400..800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/typographie-stratos.css">
 
-<link rel="stylesheet" href="/assets/analytics-consent.css">
-<script>
+<link rel="stylesheet" href="/assets/analytics-consent.css?v=2"><script>
 if(!document.documentElement.classList.contains('embed-signal')){
-  window.addEventListener('DOMContentLoaded',()=>{
-    const script=document.createElement('script');
-    script.src='/assets/analytics-consent.js';
-    script.dataset.ga4='G-GJMCCQWSE3';script.dataset.tone='formal';
-    script.dataset.privacyUrl='/mentions-legales.html#donnees';script.dataset.measure='off';
-    document.head.append(script);
-  },{once:true});
+  const consent=document.createElement('script');
+  consent.src='/assets/analytics-consent.js?v=3';
+  consent.dataset.ga4='G-GJMCCQWSE3';consent.dataset.tone='formal';
+  consent.dataset.privacyUrl='/mentions-legales.html#donnees';
+  document.addEventListener('DOMContentLoaded',()=>document.head.append(consent),{once:true});
 }
 </script>
 </head>
@@ -574,11 +571,16 @@ function renderSyn(){
  $("synBody").innerHTML='<div class="s-title">'+esc(o.titre)+'</div>'+(o.resume?'<p class="s-lead">'+esc(o.resume)+'</p>':"")+(f?'<h4>Faits</h4><ul>'+f+'</ul>':"")+(g?'<h4>Signaux faibles</h4><ul>'+g+'</ul>':"")+(o.conclusion?'<p class="s-concl">'+esc(o.conclusion)+'</p>':"");
 }
 function render(){const items=view();stats();renderRadar(items);renderSignals(items);}
-$("toggles").addEventListener("click",e=>{const b=e.target.closest("button[data-f]");if(!b)return;period=b.dataset.f;shown=20;[...$("toggles").querySelectorAll("button")].forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render();});
-$("axisButtons").addEventListener("click",e=>{const b=e.target.closest("button[data-axis]");if(!b)return;selected=selected===b.dataset.axis?"":b.dataset.axis;shown=20;render();[...$("axisButtons").querySelectorAll("button")].find(x=>x.dataset.axis===b.dataset.axis)?.focus();});
-$("resetAxis").addEventListener("click",()=>{selected="";shown=20;render();});
-$("moreArticles").addEventListener("click",()=>{shown+=20;renderSignals(view());});
-$("synTabs").addEventListener("click",e=>{const b=e.target.closest("button[data-syn]");if(b){synKey=b.dataset.syn;renderSyn();[...$("synTabs").querySelectorAll("button")].find(x=>x.dataset.syn===synKey)?.focus();}});
+function radarUse(name){
+ if(document.documentElement.classList.contains('embed-signal')){
+  parent.postMessage({type:'stratos-radar',name},location.origin);
+ }else window.siteMeasure?.(name);
+}
+$("toggles").addEventListener("click",e=>{const b=e.target.closest("button[data-f]");if(!b)return;if(period!==b.dataset.f)radarUse("radar_period_change");period=b.dataset.f;shown=20;[...$("toggles").querySelectorAll("button")].forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render();});
+$("axisButtons").addEventListener("click",e=>{const b=e.target.closest("button[data-axis]");if(!b)return;radarUse("radar_axis_change");selected=selected===b.dataset.axis?"":b.dataset.axis;shown=20;render();[...$("axisButtons").querySelectorAll("button")].find(x=>x.dataset.axis===b.dataset.axis)?.focus();});
+$("resetAxis").addEventListener("click",()=>{if(selected)radarUse("radar_axis_change");selected="";shown=20;render();});
+$("moreArticles").addEventListener("click",()=>{radarUse("radar_more_signals");shown+=20;renderSignals(view());});
+$("synTabs").addEventListener("click",e=>{const b=e.target.closest("button[data-syn]");if(b){if(synKey!==b.dataset.syn)radarUse("radar_synthesis_change");synKey=b.dataset.syn;renderSyn();[...$("synTabs").querySelectorAll("button")].find(x=>x.dataset.syn===synKey)?.focus();}});
 render();renderSyn();
 fetch("data/feeds.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(j=>{
  const raw=Array.isArray(j)?j:j.items;if(!Array.isArray(raw))throw Error("invalid items");
