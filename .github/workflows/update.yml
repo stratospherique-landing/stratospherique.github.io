@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "11 5 * * *"   # 05:11 UTC = 07:11 Paris (été). Hors heure ronde = moins de runs sautées.
   workflow_dispatch:
+    inputs:
+      syntheses_only:
+        description: Réutiliser la collecte du jour et régénérer uniquement les synthèses
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,9 +25,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - run: node --test scripts/radar-synthesis.test.mjs
       - run: npm install rss-parser
-      - run: node scripts/fetch-feeds.mjs
+      - name: Mettre à jour le Radar
+        run: |
+          if [ "$SYNTHESES_ONLY" = "true" ]; then
+            node scripts/fetch-feeds.mjs --syntheses-only
+          else
+            node scripts/fetch-feeds.mjs
+          fi
         env:
+          SYNTHESES_ONLY: ${{ inputs.syntheses_only }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Commit & push
         run: |

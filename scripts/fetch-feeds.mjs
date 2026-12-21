@@ -3,7 +3,8 @@
 // + genere une synthese strategique par theme si une cle IA est presente. Ecrit data/feeds.json.
 
 import Parser from "rss-parser";
-import { writeFile, mkdir } from "node:fs/promises";
+import { synthese } from "./radar-synthesis.mjs";
+import { writeFile, mkdir, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -42,7 +43,6 @@ const CATEGORIES = [
 
 const MAX_ITEMS = 300, MAX_AGE_DAYS = 45;
 const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY;
-const MODEL = "claude-haiku-4-5";
 
 // Filtre de pertinence IA (pour les sources generalistes uniquement)
 const AI_RE = /\b(ia|intelligence artificielle|artificial intelligence|machine learning|deep learning|neural|r[ée]seaux? de neurones|llm|gpt|chatgpt|openai|anthropic|claude|gemini|mistral|llama|qwen|kimi|deepmind|hugging\s?face|copilot|midjourney|stable diffusion|nvidia|gpu|tpu|cuda|h100|h200|b200|gb200|blackwell|hopper|hbm|data ?center|tsmc|exaflop|g[ée]n[ée]ratives?|generative|genai|agentique|agentic|inf[ée]rence|inference|transformer|frontier model|foundation model|reasoning model|mod[èe]le de raisonnement|superintelligence|rlhf|fine[\s-]?tun|rag|chatbot|deepfake|deepseek|grok|perplexity|sora|dall-?e)\b/i;
@@ -66,59 +66,7 @@ function pickDate(item) {
   return Number.isFinite(t) ? t : null;
 }
 
-async function synthese(label, items) {
-  if (!ANTHROPIC_KEY || !items.length) return null;
-  const list = items.slice(0, 25)
-    .map((i, n) => `${n + 1}. [${i.source}] ${i.title}${i.snippet ? " — " + i.snippet : ""}`)
-    .join("\n");
-  const prompt = `Tu es analyste pour le cabinet de conseil Stratosphérique. À partir des actualités IA ci-dessous (couloir « ${label} »), rédige une note stratégique en français.
-Réponds UNIQUEMENT par un objet JSON valide, sans texte autour, sans balises de code, avec EXACTEMENT cette forme :
-{
-  "titre": "une phrase qui résume l'information principale, en mots simples",
-  "resume": "résumé clair en 3 à 5 phrases courtes, une idée par phrase : l'essentiel pour qui ne lit que ça",
-  "faits": ["3 à 7 faits marquants, une phrase courte chacun"],
-  "implications": [{"fait": "le fait", "pourquoi": "pourquoi c'est important / impact potentiel"}],
-  "signaux": ["signaux faibles à surveiller : nouveaux acteurs, réglementation, mouvements de talents, technos émergentes"],
-  "conclusion": "une seule phrase claire et concrète, à retenir"
-}
-
-RÈGLES DE CLARTÉ (impératif, priment sur tout le reste) :
-- Écris pour un dirigeant pressé qui n'est PAS expert en IA. Chaque phrase doit se comprendre du premier coup, sans relecture.
-- Concret avant tout : dis QUI fait QUOI et POURQUOI ça compte. Une affirmation sans exemple, acteur ou chiffre n'a pas sa place.
-- Bannis les formules abstraites de conseil ou de finance. Interdits, par exemple : « asymétrie intenable », « extraction de valeur », « la valorisation s'accélère là où les risques se concentrent », « risques systémiques sous-régulés ». Dis plutôt, en clair, ce qui se passe et ce que ça change.
-- Pas de jargon nu. Si un terme technique est indispensable, glisse une définition de 3 à 5 mots entre parenthèses juste après. Exemples : « deepfakes (fausses vidéos très réalistes) », « inférence (le coût de faire tourner un modèle) », « private equity (fonds d'investissement) ».
-- Phrases courtes, voix active, mots simples. Pas de slogan vague.
-- La conclusion n'est pas une punchline abstraite : c'est une phrase qui dit, en clair, ce qu'il faut retenir et pourquoi ça compte pour une entreprise.
-- N'invente rien. Si un chiffre, une date ou un horizon de temps (ex. « 18-36 mois ») n'est pas dans les actualités, ne l'écris pas.
-
-EXEMPLE — transforme l'abstrait en concret :
-- À NE PAS écrire : « La valorisation s'accélère là où les risques sont concentrés et sous-régulés. »
-  À écrire : « Les investisseurs financent surtout les outils qui rapportent vite (juridique, RH) et très peu ceux qui gèrent les dangers comme les deepfakes. Le risque reste à la charge de la société. »
-- À NE PAS écrire : « créant une asymétrie intenable de 18-36 mois. »
-  À écrire : rien, si aucune source ne donne ce chiffre.
-
-AVANT DE RÉPONDRE : relis chaque phrase. Si un lecteur non-expert doit la relire pour la comprendre, réécris-la plus simplement.
-
-ACTUALITÉS :
-${list}`;
-  try {
-    const r = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: { "x-api-key": ANTHROPIC_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-      body: JSON.stringify({ model: MODEL, max_tokens: 1500, messages: [{ role: "user", content: prompt }] })
-    });
-    if (!r.ok) { console.warn(`Synthese ${label} — HTTP ${r.status}`); return null; }
-    const data = await r.json();
-    let text = (data.content || []).filter(b => b.type === "text").map(b => b.text).join("").trim();
-    text = text.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/i, "").trim();
-    const obj = JSON.parse(text);
-    obj.generatedAt = new Date().toISOString();
-    console.log(`Synthese OK — ${label}`);
-    return obj;
-  } catch (e) { console.warn(`Synthese ${label} — ${e.message || e}`); return null; }
-}
-
-async function run() {
+async function collect() {
   const items = [];
   for (const cat of CATEGORIES) {
     for (const src of cat.sources) {
@@ -145,26 +93,49 @@ async function run() {
   cleaned.sort((a, b) => (b.ts || 0) - (a.ts || 0));
   cleaned = cleaned.slice(0, MAX_ITEMS);
 
-  const syntheses = {};
+  return cleaned;
+}
+
+const feedFile = join(ROOT, "data", "feeds.json");
+const parisDay = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" });
+
+async function run() {
+  const cachedMode = process.argv.includes("--syntheses-only");
+  let out;
+  if (cachedMode) {
+    if (!ANTHROPIC_KEY) throw new Error("Clé Anthropic absente.");
+    const current = JSON.parse(await readFile(feedFile, "utf8"));
+    const date = new Date(current.generatedAt);
+    if (!Array.isArray(current.items) || !current.items.length || !Number.isFinite(date.getTime()) ||
+        parisDay.format(date) !== parisDay.format(new Date())) throw new Error("Pas de collecte valide du jour à réutiliser.");
+    out = current;
+  } else {
+    const cleaned = await collect();
+    if (!cleaned.length) throw new Error("Collecte vide : le Radar existant est conservé.");
+    out = {
+      generatedAt: new Date().toISOString(),
+      categories: CATEGORIES.map(c => ({ id: c.id, label: c.label })),
+      count: cleaned.length, items: cleaned, syntheses: {}
+    };
+  }
+  const opts = { key: ANTHROPIC_KEY };
+  const previous = cachedMode && out.syntheses && typeof out.syntheses === "object" ? out.syntheses : {};
+  const syntheses = { ...previous };
+  let fresh = 0;
   if (ANTHROPIC_KEY) {
-    const g = await synthese("Tout le terrain", cleaned);
-    if (g) syntheses.global = g;
+    const g = await synthese("Tout le terrain", out.items, opts);
+    if (g) { syntheses.global = g; fresh++; }
     for (const cat of CATEGORIES) {
-      const its = cleaned.filter((i) => i.category === cat.id);
-      const s = await synthese(cat.label, its);
-      if (s) syntheses[cat.id] = s;
+      const its = out.items.filter(i => i.category === cat.id);
+      const note = await synthese(cat.label, its, opts);
+      if (note) { syntheses[cat.id] = note; fresh++; }
     }
   } else {
     console.log("Pas de cle ANTHROPIC_API_KEY — synthese ignoree.");
   }
-
-  const out = {
-    generatedAt: new Date().toISOString(),
-    categories: CATEGORIES.map((c) => ({ id: c.id, label: c.label })),
-    count: cleaned.length, items: cleaned, syntheses
-  };
+  if (cachedMode && !fresh) throw new Error("Aucune nouvelle synthèse valide : le fichier du Radar n’a pas été modifié.");
   await mkdir(join(ROOT, "data"), { recursive: true });
-  await writeFile(join(ROOT, "data", "feeds.json"), JSON.stringify(out, null, 2), "utf8");
-  console.log(`\n→ data/feeds.json — ${cleaned.length} signaux, ${Object.keys(syntheses).length} synthèses`);
+  await writeFile(feedFile, JSON.stringify({ ...out, syntheses }, null, 2), "utf8");
+  console.log("Radar : " + out.items.length + " signaux, " + fresh + " nouvelles synthèses valides.");
 }
 run().catch((e) => { console.error(e); process.exit(1); });
