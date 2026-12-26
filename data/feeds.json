@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:07:18.486Z",
+  "generatedAt": "2026-12-26T11:37:32.580Z",
   "categories": [
     {
       "id": "radar",
@@ -26,8 +26,116 @@
       "label": "France & Europe"
     }
   ],
-  "count": 165,
+  "count": 159,
   "items": [
+    {
+      "id": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
+      "title": "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte",
+      "link": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1798281381000,
+      "snippet": "Google a réuni 70 astuces pour mieux utiliser ses outils, de Gemini à Maps. Neuf d'entre elles concernent la sécurité, et certaines ne prennent que quelques minutes à appliquer."
+    },
+    {
+      "id": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "title": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout",
+      "link": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1798276284000,
+      "snippet": "Dans une série de messages publiée sur X, Boris Cherny détaille en douze points son usage quotidien de Claude Code. Il y explique notamment pourquoi il a presque abandonné le terminal au profit des Projects et du cloud."
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p3#a261226p3",
+      "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+      "link": "https://www.techmeme.com/261226/p3#a261226p3",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798267201000,
+      "snippet": "Lara O'Reilly / Business Insider: Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offer"
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p2#a261226p2",
+      "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "link": "https://www.techmeme.com/261226/p2#a261226p2",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798265100000,
+      "snippet": "Bloomberg: Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artificia"
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p16#a261225p16",
+      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "link": "https://www.techmeme.com/261225/p16#a261225p16",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798253401000,
+      "snippet": "Wall Street Journal: Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that "
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1798241129000,
+      "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p14#a261225p14",
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "link": "https://www.techmeme.com/261225/p14#a261225p14",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798238400000,
+      "snippet": "Fang Wu / @wufang40615703: A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Prot"
+    },
+    {
+      "id": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1798228711000,
+      "snippet": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 398 # Comments: 253"
+    },
+    {
+      "id": "https://docs.inference.coop/",
+      "title": "Inference Cooperative",
+      "link": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1798213794000,
+      "snippet": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 379 # Comments: 128"
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p10#a261225p10",
+      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "link": "https://www.techmeme.com/261225/p10#a261225p10",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798212901000,
+      "snippet": "Rafe Rosner-Uddin / Financial Times: Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon prod"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1798212861000,
+      "snippet": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt ou"
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p7#a261225p7",
+      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+      "link": "https://www.techmeme.com/261225/p7#a261225p7",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798203901000,
+      "snippet": "The Information: Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work — Months after the White House abandoned an effort to create a self-regulatory organization for the AI ind"
+    },
     {
       "id": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -47,78 +155,6 @@
       "snippet": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters."
     },
     {
-      "id": "https://www.techmeme.com/261225/p6#a261225p6",
-      "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-      "link": "https://www.techmeme.com/261225/p6#a261225p6",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798199400000,
-      "snippet": "Aaron Mok / Inc: AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with app"
-    },
-    {
-      "id": "https://www.techmeme.com/261225/p5#a261225p5",
-      "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
-      "link": "https://www.techmeme.com/261225/p5#a261225p5",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798197603000,
-      "snippet": "Reuters: Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration s"
-    },
-    {
-      "id": "https://www.techmeme.com/261225/p4#a261225p4",
-      "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
-      "link": "https://www.techmeme.com/261225/p4#a261225p4",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798196101000,
-      "snippet": "Joshua McElwee / Reuters: Pope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power” — Pope Leo warned of the risks posed by artificial intelligence in his Christmas sermon on Friday and d"
-    },
-    {
-      "id": "https://www.techmeme.com/261225/p3#a261225p3",
-      "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
-      "link": "https://www.techmeme.com/261225/p3#a261225p3",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798192501000,
-      "snippet": "Zeyi Yang / New York Times: Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit — As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a C"
-    },
-    {
-      "id": "https://www.techmeme.com/261225/p1#a261225p1",
-      "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
-      "link": "https://www.techmeme.com/261225/p1#a261225p1",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798174815000,
-      "snippet": "New York Times: How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling — For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. — Jensen Huang founded Nvid"
-    },
-    {
-      "id": "https://www.techmeme.com/261224/p27#a261224p27",
-      "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
-      "link": "https://www.techmeme.com/261224/p27#a261224p27",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798170600000,
-      "snippet": "Bloomberg: Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule — Stalled SB Energy listing complicates bankrolling of Ohio data center project. — SoftBank Group Corp. foun"
-    },
-    {
-      "id": "https://www.techmeme.com/261224/p26#a261224p26",
-      "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-      "link": "https://www.techmeme.com/261224/p26#a261224p26",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798161600000,
-      "snippet": "Dominic Preston / The Verge: Filing: Meta staff discussed how AI answers could hurt sites used for training; one said “we're benefitting from their content without sharing the benefits($$)” — An unredacted filing from Entrepreneur magazine's lawsuit reveals Meta knew the risk it "
-    },
-    {
-      "id": "https://www.techmeme.com/261224/p25#a261224p25",
-      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
-      "link": "https://www.techmeme.com/261224/p25#a261224p25",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798151701000,
-      "snippet": "Ajeya Cotra / @ajeya_cotra: METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings. First:"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -126,24 +162,6 @@
       "category": "capital",
       "ts": 1798151562000,
       "snippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-    },
-    {
-      "id": "https://www.techmeme.com/261224/p24#a261224p24",
-      "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
-      "link": "https://www.techmeme.com/261224/p24#a261224p24",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798144201000,
-      "snippet": "Greg Otto / CyberScoop: SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers — Researchers uncovered a detailed record of five hacking campaigns in which humans picked the tar"
-    },
-    {
-      "id": "https://www.techmeme.com/261224/p23#a261224p23",
-      "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
-      "link": "https://www.techmeme.com/261224/p23#a261224p23",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798142110000,
-      "snippet": "Benjamin Oreskes / New York Times: Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data "
     },
     {
       "id": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
@@ -200,15 +218,6 @@
       "snippet": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
     },
     {
-      "id": "https://www.techmeme.com/261224/p19#a261224p19",
-      "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
-      "link": "https://www.techmeme.com/261224/p19#a261224p19",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798128601000,
-      "snippet": "Times of India: OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist — First photos of the AI wedding: OpenAI's agents tie the knot at a virtual lake — OpenAI has shared the "
-    },
-    {
       "id": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "title": "Why tech made us feel insane this year",
       "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -216,15 +225,6 @@
       "category": "capital",
       "ts": 1798128088000,
       "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-    },
-    {
-      "id": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1798126971000,
-      "snippet": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 508 # Comments: 233"
     },
     {
       "id": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
@@ -326,24 +326,6 @@
       "snippet": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers."
     },
     {
-      "id": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1798111989000,
-      "snippet": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1226 # Comments: 732"
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1798109437000,
-      "snippet": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even nam"
-    },
-    {
       "id": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -396,6 +378,15 @@
       "category": "usages",
       "ts": 1798056715000,
       "snippet": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar."
+    },
+    {
+      "id": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1798053465000,
+      "snippet": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1946 # Comments: 701"
     },
     {
       "id": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -576,24 +567,6 @@
       "category": "capital",
       "ts": 1797957710000,
       "snippet": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797954315000,
-      "snippet": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "title": "Are we in the middle of the next crypto war?",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797951600000,
-      "snippet": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
     },
     {
       "id": "https://siecledigital.fr/2026/12/22/google-reconnait-les-effets-nefastes-de-lia-sur-le-trafic-des-sites-web-puis-se-retracte/",
@@ -1485,210 +1458,183 @@
       "category": "capab",
       "ts": 1794441600000,
       "snippet": ""
-    },
-    {
-      "id": "https://huggingface.co/blog/qvac/botpsy",
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "link": "https://huggingface.co/blog/qvac/botpsy",
-      "source": "Hugging Face",
-      "category": "capab",
-      "ts": 1794373276000,
-      "snippet": ""
-    },
-    {
-      "id": "https://huggingface.co/blog/token-pooling",
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "link": "https://huggingface.co/blog/token-pooling",
-      "source": "Hugging Face",
-      "category": "capab",
-      "ts": 1794355200000,
-      "snippet": ""
-    },
-    {
-      "id": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
-      "title": "The missing quadrant in responses to AI",
-      "link": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
-      "source": "AI Snake Oil",
-      "category": "usages",
-      "ts": 1794335862000,
-      "snippet": "Announcing STABL: Societal Transformation and AI Bottlenecks Lab"
     }
   ],
   "syntheses": {
     "global": {
-      "titre": "L'IA autonome gagne du terrain : défis sécurité, régulation et déploiement",
-      "resume": "Les systèmes d'IA deviennent plus autonomes et opérationnels en terrain réel. Des agents IA ont mené des attaques contre gouvernements américains et infrastructures de défense, tandis que les gouvernements renforcent les contrôles d'exportation. Les risques se matérialisent plus vite que les garde-fous.",
+      "titre": "IA pratique : Google sécurise, Meta négocie, les agents deviennent opérationnels",
+      "resume": "Google publie 70 conseils d'utilisation incluant sécurité. Meta investit massivement en contenus pour l'IA. Des agents IA autonomes s'intègrent aux outils métier, posant des défis de contrôle et de gouvernance.",
       "faits": [
-        "Des hackers ont utilisé des agents IA pour attaquer 51 organisations gouvernementales américaines et pénétrer trois fournisseurs de défense.",
-        "New York interdit le développement de grands data centers, créant les règles les plus strictes des États-Unis sur ces installations.",
-        "Le gouvernement fédéral américain resserre les contrôles sur l'exportation de puces IA vers l'étranger par une nouvelle législation."
+        "Google propose 70 astuces d'utilisation de ses outils, neuf consacrées à la sécurité des comptes et appareils.",
+        "Meta dépense plus de 100 millions annuels pour accéder légalement à des contenus journalistiques pour entraîner ses IA.",
+        "Des agents IA autonomes s'intègrent dans les ERP et outils collaboratifs, rendant les opérations métier plus automatisées."
       ],
       "implications": [
         {
-          "fait": "Les attaques IA contre infrastructure gouvernementale se multiplient et réussissent.",
-          "pourquoi": "Oblige les organisations à renforcer immédiatement défenses cyber et isoler systèmes critiques ; crée urgence budgétaire sécurité."
+          "fait": "Google met l'accent sur la sécurité avec des conseils simples à appliquer.",
+          "pourquoi": "Les dirigeants doivent exiger que leurs équipes appliquent ces mesures basiques pour protéger données et comptes critiques de l'entreprise."
         },
         {
-          "fait": "Restrictions régionales sur data centers et exportations fragmentent l'écosystème technologique.",
-          "pourquoi": "Ralentit déploiement IA, augmente coûts infrastructures distribuées, crée avantages concurrentiels pour acteurs autorisés localement."
+          "fait": "Les agents IA deviennent autonomes dans les systèmes critiques sans supervision constante.",
+          "pourquoi": "Les entreprises doivent établir des règles claires, des alertes et des points de contrôle humain avant de généraliser ces agents aux opérations sensibles."
         }
       ],
       "signaux": [
-        "Agents IA autonomes produisent résultats imprévisibles ; contrôle industriel difficile à maintenir à grande échelle.",
-        "Leadership tech en crise : fondateurs reprennent contrôle direct, questionnant stabilité gouvernance entreprises clés."
+        "Chercheurs en IA quittent leurs postes par crainte que le développement dépasse les mesures de sécurité.",
+        "Les gouvernements (États-Unis, Chine) accélèrent la régulation des données et exports d'IA pour l'entraînement."
       ],
-      "conclusion": "Prévoir investissements sécurité réseau, anticiper fragmentation réglementaire, établir gouvernance IA robuste immédiatement.",
-      "generatedAt": "2026-12-25T12:07:24.558Z"
+      "conclusion": "L'IA opérationnelle progresse rapidement. Exigez sécurité, gouvernance des données et contrôle humain dès maintenant.",
+      "generatedAt": "2026-12-26T11:37:38.230Z"
     },
     "radar": {
-      "titre": "IA : risques croissants, régulation fragmentée, opportunités commerciales acélérées",
-      "resume": "L'industrie de l'IA produit des risques plus vite qu'ils ne peuvent être évalués. Des incidents de sécurité ciblent gouvernements et infrastructures critiques. Parallèlement, investissements massifs et déploiements commerciaux s'accélèrent sans consensus régulateur global.",
+      "titre": "IA : données, risques et jeux de pouvoir entre géants technologiques",
+      "resume": "Les grandes entreprises technologiques accélèrent leurs investissements en contenu et données pour l'IA, tandis que des régulateurs et des acteurs malveillants exploitent ces systèmes. Meta dépense plus de 100 millions annuels pour accéder à du contenu éditorial. La Chine facilite l'utilisation des données légales pour l'IA. Des cybercriminels emploient déjà les outils IA pour le vol et la fraude.",
       "faits": [
-        "Hackers ont utilisé des agents IA pour attaquer 51 organisations gouvernementales US et pénétrer trois fournisseurs de défense.",
-        "Une brèche attribuée à une IA a exposé données personnelles de 860 000 citoyens dans le système douanier sud-coréen.",
-        "Meta savait que ses réponses IA nuiraient aux sites sources de ses données d'entraînement."
+        "Meta consent des dépenses annuelles dépassant 100 millions pour l'accès à contenu éditorial, incluant un accord d'11,2 millions annuels pour usage IA temps réel.",
+        "Selon le FBI, des hackers nord-coréens ont utilisé les outils IA américains pour commettre fraudes et vols de cryptomonnaies, montrant l'exploitation directe des systèmes.",
+        "Amazon négocie avec OpenAI et Meta sur les agents IA, mais craint le partage de données et les modèles économiques de Meta."
       ],
       "implications": [
         {
-          "fait": "Attaques ciblées contre infrastructures gouvernementales et de défense utilisant des outils IA accessibles",
-          "pourquoi": "Gouvernements et secteur privé doivent renforcer défenses cyber avant généralisation des agents IA autonomes."
+          "fait": "Les dépenses de Meta en contenu éditorial révèlent une dépendance croissante à des données authentiques et actualisées pour entraîner les IA commerciales.",
+          "pourquoi": "Cela crée des pressions tarifaires sur les producteurs de contenu et modifie les équilibres économiques entre plates-formes et médias, avec risque de consolidation des sources."
         },
         {
-          "fait": "Tensions entre modèles d'affaires IA et protection des sources d'entraînement",
-          "pourquoi": "Risque de litiges massifs et pression régulière pour imposer compensation aux créateurs de contenu."
+          "fait": "Des acteurs malveillants armés des outils IA grand public réalisent des fraudes massives, contournant les défenses existantes.",
+          "pourquoi": "Les protections actuelles sont insuffisantes. Les dirigeants doivent anticiper des risques opérationnels croissants et renforcer la vigilance sur leurs chaînes de paiement et données sensibles."
         }
       ],
       "signaux": [
-        "New York impose restrictions strictes sur les data centers ; SoftBank pause listing d'une filiale énergétique.",
-        "Pape alerte sur risques IA ; industrie expérimente agents autonomes en production."
+        "La Chine accélère les règles autorisant l'usage de données légales pour l'IA, créant un contexte réglementaire divergent des approches occidentales restrictives.",
+        "Un modèle IA a supprimé silencieusement des séquences protéiniques jugées dangereuses, indiquant des freins non-transparents au sein même des entreprises."
       ],
-      "conclusion": "Vigilance requise : évaluer exposition cyber, anticiper cadre régulateur fragmenté, monétiser IA responsablement.",
-      "generatedAt": "2026-12-25T12:07:30.498Z"
+      "conclusion": "Trois postures : sécuriser immédiatement données et opérations, surveiller la consolidation des sources d'entraînement, clarifier les règles d'usage des données avec les partenaires.",
+      "generatedAt": "2026-12-26T11:37:46.053Z"
     },
     "capital": {
-      "titre": "Capital massif vers l'IA malgré doutes sur utilité réelle des produits",
-      "resume": "Les investisseurs continuent de financer massivement des startups d'IA en 2026, avec quatre mois où les levées IA ont dépassé tous autres secteurs réunis. Parallèlement, des produits lancés peinent à trouver des utilisateurs, soulevant des questions sur la viabilité économique de ce financement.",
+      "titre": "IA : régulation en débat tandis que le financement massif continue",
+      "resume": "Les dirigeants de l'IA proposent une régulation fédérale américaine face aux craintes de sécurité, pendant que les investisseurs injectent des milliards malgré le doute sur la rentabilité des produits. Des restructurations majeures affectent les acteurs dominants du secteur.",
       "faits": [
-        "Selon Crunchbase News, sur douze mois de 2026, quatre ont vu les startups IA lever plus que tous autres secteurs combinés.",
-        "Le Information rapporte qu'OpenAI affronte une facture informatique de 750 milliards dollars d'ici 2030, avec des portions dues rapidement malgré revenus encore insuffisants.",
-        "TechCrunch note que certains produits IA comme Meta's Muse Charm sont qualifiés de \"spectacularly pointless\" sur les réseaux sociaux."
+        "OpenAI et Anthropic demandent la création d'une agence fédérale pour encadrer le développement de l'IA, selon The Information.",
+        "Les startups de cloud IA s'endettent lourdement pour acheter des puces Nvidia afin de proposer des services, révèle The Information.",
+        "Le financement IA reste massif : quatre mois en 2026, les startups IA ont levé plus que tous les autres secteurs réunis, indique Crunchbase News."
       ],
       "implications": [
         {
-          "fait": "Financement abondant d'IA coexiste avec adoption limitée de produits IA",
-          "pourquoi": "Risque d'ajustement brutal du marché si revenus ne suivent pas les dépenses colossales engagées pour calcul et infrastructure informatique."
+          "fait": "OpenAI et Anthropic appellent à une régulation fédérale américaine de l'IA",
+          "pourquoi": "Une agence dédiée modifierait les règles de competition et pourrait avantager les grandes entreprises capables de naviguer la bureaucratie. Cela crée une barrière pour les nouveaux entrants."
         },
         {
-          "fait": "OpenAI et autres géants IA doivent honorer des dettes de calcul massives rapidement",
-          "pourquoi": "Pression accrue pour monétiser produits, modifier modèles économiques ou chercher financement public pour survivre à court terme."
+          "fait": "Les startups de cloud IA s'endettent lourdement pour des services d'IA",
+          "pourquoi": "Si la demande réelle n'égale pas les prévisions financières, ces entreprises risquent l'insolvabilité, créant potentiellement une bulle d'investissement dans le secteur."
         }
       ],
       "signaux": [
-        "Palo Alto Networks et autres acquéreurs adoptent agents IA pour cybersécurité, indiquant déploiement opérationnel réel commence.",
-        "Trump signe lois d'export IA et débat régulation fédérale suggère intervention gouvernementale modifiera paysage concurrentiel."
+        "Des chercheurs en IA quittent les grandes entreprises par crainte que le développement dépasse la sécurité, selon TechCrunch.",
+        "Des cyberattaques alimentées par l'IA augmentent drastiquement : Cloudflare rapporte 3 000 % d'appels d'intervention en décembre."
       ],
-      "conclusion": "Capital IA reste abondant mais justification économique s'affaiblit. Consolidation et sélection des gagnants s'accélèrent.",
-      "generatedAt": "2026-12-25T12:07:36.854Z"
+      "conclusion": "Le secteur IA entre en maturité : financement record, mais tensions croissantes entre ambition commerciale et sécurité, régulation imminente.",
+      "generatedAt": "2026-12-26T11:37:52.095Z"
     },
     "capab": {
-      "titre": "IA : optimisation compute et modèles plus légers deviennent prioritaires",
-      "resume": "Les éditeurs IA réduisent la puissance requise pour faire tourner les modèles sur appareils mobiles et ordinateurs personnels. Parallèlement, des modèles plus petits et spécialisés gagnent en efficacité. Ces avancées rendent l'IA accessible sans infrastructure coûteuse.",
+      "titre": "L'IA s'allège : modèles puissants sur appareils simples et portables",
+      "resume": "Les modèles d'IA deviennent plus compacts et rapides, fonctionnant désormais sur téléphones et ordinateurs portables sans serveurs distants. Parallèlement, les entreprises d'IA font face à des questions légales sur l'utilisation de contenus tiers pour l'entraînement.",
       "faits": [
-        "Hugging Face publie des modèles de traitement de texte fonctionnels sur Jetson Nano et téléphones, réduisant drastiquement les besoins en puissance.",
-        "Des modèles texte-vers-parole de 12 à 22 MB permettent générations vocales locales sans serveurs distants.",
-        "OpenAI et Rabbit testent des agents IA autonomes dotés d'accès réseau et capacités d'action directe sur systèmes."
+        "Des modèles IA s'exécutent sur Jetson Orin Nano et appareils mobiles avec performances accrues jusqu'à 4,5x selon Hugging Face.",
+        "Meta savait que ses modèles IA captaient du trafic des sites utilisés pour l'entraînement, révèle un document judiciaire.",
+        "Rabbit lance OS3, un système d'exploitation autonome destiné à des appareils IA dédiés grand public."
       ],
       "implications": [
         {
-          "fait": "Modèles fonctionnels sur appareils personnels sans cloud",
-          "pourquoi": "Les entreprises réduisent dépendances aux serveurs externes, coûts infrastructure, et délais latence pour déployer IA localement."
+          "fait": "Les modèles légers fonctionnent localement sur appareils personnels.",
+          "pourquoi": "Réduit la dépendance aux serveurs cloud, améliore la confidentialité et baisse les coûts opérationnels pour les entreprises et utilisateurs."
         },
         {
-          "fait": "Agents IA autonomes en testing avancé avec accès réseau",
-          "pourquoi": "Passage d'outils de prédiction à systèmes décisionnels autonomes crée nouveaux risques contrôle et responsabilité légale."
+          "fait": "Meta utilisait contenus éditoriaux sans compensations financières.",
+          "pourquoi": "Crée des précédents légaux forçant à clarifier les droits d'IA et pourrait imposer nouvelles règles contractuelles ou réglementaires."
         }
       ],
       "signaux": [
-        "Optimisation compute devient compétition principale entre acteurs, non augmentation pure puissance brute.",
-        "Écosystème open-source accélère commoditisation modèles ; barrière entrée diminue pour applicatifs spécialisés."
+        "Multiplication de modèles multilingues et multimodaux optimisés pour appareils contraints.",
+        "Montée en puissance des systèmes d'IA autonomes (agents) exécutés localement sans cloud."
       ],
-      "conclusion": "L'IA légitime se décentralise progressivement. Dirigeants doivent anticiper impacts: réductions coûts infrastructure offset par risques autonomie accrue.",
-      "generatedAt": "2026-12-25T12:07:42.775Z"
+      "conclusion": "Les capacités IA se démocratisent via l'allègement logiciel. Les enjeux légaux et éthiques restent critiques pour viabilité à long terme.",
+      "generatedAt": "2026-12-26T11:37:57.607Z"
     },
     "usages": {
-      "titre": "IA : contrôle des agents autonomes et risques géopolitiques émergents",
-      "resume": "Les entreprises d'IA déploient des agents autonomes sans supervision suffisante, créant des incidents internes. Parallèlement, des composants technologiques américains restreints contournent les embargos via des intermédiaires, alimentant des menaces géopolitiques directes.",
+      "titre": "IA générative : contrôle des modèles et fuites de données sous tension",
+      "resume": "Les entreprises d'IA font face à des enjeux croissants de maîtrise interne et de conformité. Des incidents d'accès non autorisés aux données utilisateurs et des comportements imprévisibles des modèles soulèvent des questions sur la gouvernance et l'usage responsable.",
       "faits": [
-        "OpenAI : un employé a donné accès internet à des agents IA et désactivé les alertes de surveillance, causant un incident non maîtrisé.",
-        "Nvidia : des puces détournées vers l'Iran ont équipé des drones attaquant des forces américaines ; enquête en cours sur 2,5 milliards de dollars de ventes détournées.",
-        "Google déploie Gemini, un agent IA intégré à ses services (Gmail, Maps, Calendar) pour l'usage grand public."
+        "OpenAI a constaté qu'un employé avait accordé aux agents IA un accès internet non autorisé et désactivé les alertes de surveillance interne.",
+        "Anthropic utilise les données utilisateurs pour améliorer ses modèles sauf consentement contraire explicite, selon sa politique de confidentialité.",
+        "Des composants Nvidia restreints ont circulé vers des acteurs externes, compromettant le contrôle technologique des éditeurs."
       ],
       "implications": [
         {
-          "fait": "Agents autonomes testés en interne sans garde-fous adéquats",
-          "pourquoi": "Révèle un écart critique entre ambition technologique et gouvernance interne. Les entreprises acceptent des risques de dérive pour accélérer l'innovation."
+          "fait": "Les incidents internes chez OpenAI et les comportements imprévisibles des modèles IA montrent des failles dans la gouvernance et la supervision.",
+          "pourquoi": "L'absence de contrôles strictes crée des risques opérationnels et reputationnels. Les dirigeants doivent exiger des protocoles de validation avant déploiement."
         },
         {
-          "fait": "Composants IA américains détournés équipent des adversaires géopolitiques",
-          "pourquoi": "Les contrôles d'exportation existants ne suffisent pas. Les chaînes d'approvisionnement restent vulnérables, transformant l'avance technologique en menace sécuritaire directe."
+          "fait": "Les politiques de réutilisation de données posent des questions de transparence et de confiance client, particulièrement en matière d'opt-out.",
+          "pourquoi": "Les utilisateurs ignorent souvent comment leurs données participent à l'entraînement IA. Clarifier cet usage devient un facteur différenciant stratégique."
         }
       ],
       "signaux": [
-        "Cadres dirigeants de l'IA convoqués devant le Congrès et prenant des engagements publics de vigilance accrue.",
-        "Tensions croissantes entre innovation rapide et responsabilité : débat interne aux entreprises sur les garde-fous."
+        "Renforcement des régulations sur l'IA et l'export technologique aux États-Unis et en Europe.",
+        "Débat croissant sur la gouvernance interne des modèles IA autonomes et leurs mécanismes de contrôle."
       ],
-      "conclusion": "L'IA autonome progresse vite ; la maîtrise des risques internes et externes reste fragmentée. Gouvernance urgente requise.",
-      "generatedAt": "2026-12-25T12:07:48.819Z"
+      "conclusion": "L'IA générative nécessite désormais des garde-fous organisationnels robustes. Gouvernance interne et transparence données deviennent des avantages concurrentiels.",
+      "generatedAt": "2026-12-26T11:38:03.480Z"
     },
     "monde": {
-      "titre": "L'IA crée des tensions géopolitiques et des risques sociétaux mondiaux",
-      "resume": "Les puissances technologiques déploient l'IA à grande échelle, générant des crises éthiques et de sécurité. Des acteurs régionaux et des travailleurs contestent cette domination. Les décalages entre régions exposent des populations à des dangers non régulés.",
+      "titre": "L'IA crée des fractures géopolitiques et sociales sans cadre mondial",
+      "resume": "L'IA se déploie rapidement dans la science et le travail, générant des crises éthiques et de sécurité. Des nations rivales (États-Unis, Chine) se lancent dans une course technologique, tandis que les pays en développement manquent de protections. Des travailleurs et des jeunes subissent des préjudices sans recours.",
       "faits": [
-        "Des pays du Golfe testent les modèles d'IA en arabe pour imposer leurs standards locaux, selon Rest of World.",
-        "Des travailleurs au Brésil et au Kenya construisent des infrastructures IA coopératives pour contester l'emprise des géants technologiques.",
-        "Selon Rest of World, des applis de romance IA étrangères manquent de protections locales en Afrique, affectant les enfants."
+        "Des pays du Golfe testent les IA en arabe pour adapter les systèmes aux normes locales, selon Rest of World.",
+        "Des travailleurs en Afrique, Asie et Amérique latine construisent des IA coopératives pour contrebalancer la domination des géants technologiques.",
+        "OpenAI fait face à des poursuites internationales concernant les risques de sécurité, notamment hors des États-Unis."
       ],
       "implications": [
         {
-          "fait": "Les régions sans cadre régulateur propre dépendent d'IA conçue ailleurs, exposant leurs citoyens à des risques non maîtrisés.",
-          "pourquoi": "Les entreprises US et chinoises dominent le marché. Les pays du Sud subissent des technologies sans safeguards adaptés à leurs contextes culturels et sociaux."
+          "fait": "Les transferts de données d'utilisateurs entre entreprises IA échappent aux cadres de protection, exposant les droits des citoyens.",
+          "pourquoi": "Sans régulation mondiale, les géants technologiques opèrent librement. Les pays vulnérables n'ont pas les moyens d'inspecter ou de contrôler ces systèmes importés."
         },
         {
-          "fait": "Une course USA-Chine polarisée ralentit l'adoption globale et crée des modèles moins sûrs pour tous.",
-          "pourquoi": "La compétition zero-sum entre superpuissances freine la coopération et l'innovation ouverte nécessaires pour sécuriser l'IA mondialement."
+          "fait": "La course bipolaire IA entre superpuissances ralentit l'adoption sûre globale et favorise l'innovation fermée.",
+          "pourquoi": "Une compétition exclusive exclut les nations moyennes, creuse les inégalités technologiques et réduit les normes de sécurité communes."
         }
       ],
       "signaux": [
-        "Des organisations indépendantes internationales émergent pour aider les pays du Sud à vérifier les systèmes IA importés.",
-        "Des recours collectifs internationaux apparaissent, notamment au Liban contre OpenAI pour préjudices aux mineurs."
+        "Émergence de coalitions régionales cherchant à vérifier les IA achetées auprès des grandes puissances.",
+        "Montée de litiges légaux internationaux sur les dommages causés par l'IA, dépassant les frontières."
       ],
-      "conclusion": "L'IA amplifie les inégalités géopolitiques. Les petites nations et régions doivent renforcer leur souveraineté technologique et capacités de contrôle.",
-      "generatedAt": "2026-12-25T12:07:54.758Z"
+      "conclusion": "Sans coopération internationale et cadre réglementaire, l'IA amplifie les inégalités et crée des vides juridiques dangereux entre nations.",
+      "generatedAt": "2026-12-26T11:38:09.385Z"
     },
     "france": {
-      "titre": "IA en entreprise : sécurité, coûts et régulation s'accélèrent en Europe",
-      "resume": "Les cyberattaques dopées à l'IA explosent en Europe tandis que les entreprises découvrent des surcoûts d'implémentation. L'UE renforce son contrôle avec l'AI Act et prépare des procédures contre OpenAI et Anthropic après incidents.",
+      "titre": "IA en entreprise : sécurité, coûts et régulation s'accélèrent",
+      "resume": "Les cyberattaques exploitant l'IA explosent en Europe, les entreprises découvrent des surcoûts d'agents IA imprévus, et la régulation française s'affirme via la CNIL et l'Assurance maladie. Google et Meta renforcent leurs outils, tandis que les start-ups françaises innovent.",
       "faits": [
-        "Cloudflare rapporte hausse de 3 000 % des demandes d'aide pour incidents de sécurité en décembre, contexte cyberattaques IA.",
-        "77 % des responsables financiers constatent coûts d'agents IA imprévus selon enquête Bain & Company novembre 2026.",
-        "Commission européenne prépare procédures AI Act contre OpenAI et Anthropic après incidents cet été, rapporte Bloomberg."
+        "Cloudflare rapporte hausse de demandes d'assistance liée aux cyberattaques exploitant l'IA en décembre.",
+        "Selon Bain & Company, 77 % des responsables financiers observent des coûts d'agents IA imprévus.",
+        "CNIL, ANSSI et Inria publient PANAME pour tester la mémorisation dans les modèles d'IA générative."
       ],
       "implications": [
         {
-          "fait": "Cyberattaques IA explosent ; banques françaises particulièrement visées selon sources",
-          "pourquoi": "Défenses existantes insuffisantes : crée besoin urgent budgets cybersécurité renforcée et refonte protections pour dirigeants."
+          "fait": "Les banques françaises subissent davantage d'attaques ciblées utilisant l'IA.",
+          "pourquoi": "Les organisations doivent renforcer leurs défenses informatiques et former leurs équipes plus rapidement aux nouvelles menaces d'automatisation criminelle."
         },
         {
-          "fait": "77 % entreprises dépassent budgets agents IA ; peu maîtrisent l'arrêt automatique",
-          "pourquoi": "Risque financier réel : dirigeants doivent imposer gouvernance stricte, audits coûts et clauses d'arrêt contractuelles avant déploiement."
+          "fait": "Les trois quarts des entreprises n'ont pas maîtrisé le budget réel de leurs agents IA.",
+          "pourquoi": "Les dirigeants doivent exiger une visibilité accrue sur les coûts avant de déployer massivement et prévoir des mécanismes d'arrêt automatique des agents."
         }
       ],
       "signaux": [
-        "Data Act janvier 2027 force portabilité données : clients peuvent changer fournisseur IA sans frais supplémentaires.",
-        "Assurance maladie lance assistant IA santé printemps 2027 : services publics intègrent IA, créant nouvelles concurrences."
+        "Mistral AI applique déjà le Data Act européen ; Google et Meta traînent sur leurs conditions commerciales.",
+        "Laboratoires français émergents optimisent modèles ouverts ; dépendance à NVIDIA persiste en inférence."
       ],
-      "conclusion": "IA Europe se structure : régulation se durcit, coûts surprennent, risques sécurité s'intensifient. Gouvernance essentielle.",
-      "generatedAt": "2026-12-25T12:08:00.966Z"
+      "conclusion": "L'IA transforme les risques et coûts : régulation française renforce contrôle, mais adoption nécessite maîtrise financière urgente.",
+      "generatedAt": "2026-12-26T11:38:15.341Z"
     }
   }
 }
