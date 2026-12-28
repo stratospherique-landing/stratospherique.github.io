@@ -222,6 +222,89 @@ header.site a:focus-visible,header.site button:focus-visible,footer.common-foote
 <link rel="stylesheet" href="./assets/palette-stratos.css">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/typographie-stratos.css">
+<style id="manifesto-reading-rhythm">
+/* Manifeste : rythme de lecture, sans modifier la charte ni le contenu. */
+main#content{--reading-space:clamp(44px,6vw,80px);--cluster:clamp(20px,3vw,34px);--copy-size:clamp(1rem,1.15vw,1.1rem);--slate:#555861}
+main#content section{padding-block:var(--reading-space)}
+main#content .wrap{padding-inline:clamp(22px,5vw,68px)}
+main#content .mhero{padding-top:clamp(112px,11vw,158px);padding-bottom:clamp(42px,5vw,64px)}
+main#content .mhero h1{font-size:clamp(2rem,4.5vw,4.4rem);max-width:29ch;line-height:1.13;text-wrap:pretty}
+main#content .mhero .sub{font-size:clamp(1.02rem,1.4vw,1.2rem);line-height:1.65;max-width:64ch;margin-top:22px}
+main#content .eyebrow{display:block;width:fit-content;margin-bottom:12px}
+main#content .lead{max-width:76ch}
+main#content .lead h2{font-size:clamp(1.65rem,3.2vw,2.7rem);line-height:1.2;text-wrap:pretty}
+main#content .lead p{margin-top:14px;max-width:64ch;font-size:var(--copy-size);line-height:1.65}
+main#content .profile-actions{margin-top:24px;gap:12px}
+main#content .btn{min-height:44px;padding:12px 20px;line-height:1.45}
+main#content .who{margin-top:var(--cluster);grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(30px,5vw,64px)}
+main#content .who h3{margin:0 0 16px;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.3;text-wrap:pretty}
+main#content .who p{font-size:var(--copy-size);line-height:1.7;max-width:63ch;margin:0 0 18px}
+main#content .who p:last-of-type{margin-bottom:20px}
+main#content .resource-grid{margin-top:var(--cluster);gap:20px}
+main#content .resource>img,main#content .article-cover{aspect-ratio:2.25;min-height:150px;max-height:250px}
+main#content .article-cover{padding:clamp(20px,3vw,32px)}
+main#content .article-cover strong{font-size:clamp(2rem,4.3vw,4rem)}
+main#content .resource-body{padding:clamp(20px,2.6vw,30px);gap:10px}
+main#content .resource-body h3{font-size:clamp(1.45rem,2.35vw,2rem);line-height:1.2}
+main#content .resource-body p{font-size:var(--copy-size);line-height:1.6;max-width:57ch}
+main#content .resource-body .arrow-link{margin-top:auto;padding-top:12px}
+main#content #convictions{background:var(--paper)}
+main#content .credo{margin-top:10px}
+main#content .credo .item{grid-template-columns:42px minmax(0,1fr);gap:clamp(14px,2vw,26px);padding:clamp(20px,2.5vw,30px) 0}
+main#content .credo .item>div:last-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:start;gap:clamp(20px,4vw,50px)}
+main#content .credo .n{padding-top:4px}
+main#content .credo h3{font-size:clamp(1.2rem,2.05vw,1.65rem);max-width:none;line-height:1.3;text-wrap:pretty}
+main#content .credo p{margin-top:0;font-size:var(--copy-size);line-height:1.65;max-width:57ch}
+main#content .ik{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;gap:clamp(24px,5vw,64px);margin-top:var(--cluster)}
+main#content .ik .qs li{font-size:clamp(1.12rem,1.8vw,1.45rem);line-height:1.45;padding:13px 0}
+main#content .ik .qs li:first-child{padding-top:0}
+main#content .ik .synth{padding:24px;background:var(--wash);max-width:none;font-size:clamp(1.24rem,2.2vw,1.85rem);line-height:1.35}
+main#content .ik .synth .mk{margin-bottom:14px}
+main#content .method-grid{margin-top:var(--cluster);grid-template-columns:repeat(4,minmax(0,1fr))}
+main#content .mstep{padding:22px clamp(14px,2vw,26px) 24px;min-width:0}
+main#content .mstep:first-child{padding-left:0}
+main#content .mstep h3{font-size:clamp(1.12rem,1.8vw,1.5rem);line-height:1.25;margin:10px 0 8px;text-wrap:pretty}
+main#content .mstep p{font-size:var(--copy-size);line-height:1.6}
+main#content .method-foot{margin-top:16px}
+main#content .ia-grid{margin-top:var(--cluster);gap:clamp(18px,3vw,36px);grid-template-columns:repeat(4,minmax(0,1fr))}
+main#content .ia-c{border-top:1px solid rgba(255,255,255,.28);padding-top:16px}
+main#content .ia-c .un{color:var(--stratos-light)}
+main#content .ia-c h3{font-size:clamp(1.12rem,1.6vw,1.4rem);line-height:1.3}
+main#content .ia-c p{font-size:var(--copy-size);line-height:1.65;color:rgba(255,255,255,.85)}
+main#content .ia-rule{margin-top:var(--cluster);max-width:64ch;line-height:1.45;font-size:clamp(1.2rem,2vw,1.6rem)}
+main#content .ia-obs{margin-top:18px}
+main#content .book{gap:clamp(22px,4vw,48px);grid-template-columns:minmax(160px,220px) minmax(0,1fr);align-items:start;margin-top:16px}
+main#content .book h3{margin:0 0 14px;line-height:1.25}
+main#content .book p{font-size:var(--copy-size);line-height:1.65;max-width:60ch;margin-bottom:14px}
+main#content .book .q{font-size:clamp(1.15rem,1.85vw,1.45rem);line-height:1.4;max-width:54ch;margin:18px 0 20px;color:var(--ink)}
+main#content .endcta h2{max-width:30ch;line-height:1.2}
+main#content .endcta .actions{margin-top:22px;gap:12px}
+@media(max-width:900px){
+ main#content .method-grid,main#content .ia-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ main#content .mstep:nth-child(odd){padding-left:0}
+ main#content .mstep:nth-child(even){padding-right:0}
+ main#content .mstep:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media(max-width:760px){
+ main#content{--reading-space:46px;--cluster:22px}
+ main#content .mhero{padding-top:106px}
+ main#content .mhero h1{font-size:clamp(1.82rem,7vw,2.65rem);max-width:27ch}
+ main#content .who,main#content .ik{grid-template-columns:minmax(0,1fr);gap:26px}
+ main#content .credo .item>div:last-child{grid-template-columns:minmax(0,1fr);gap:9px}
+ main#content .credo .item{grid-template-columns:28px minmax(0,1fr);gap:12px}
+ main#content .book{grid-template-columns:minmax(0,1fr)}
+ main#content .bt-cover{width:min(180px,100%)}
+}
+@media(max-width:520px){
+ main#content .method-grid,main#content .ia-grid{grid-template-columns:minmax(0,1fr)}
+ main#content .mstep{padding:18px 0;border-right:none;border-bottom:1px solid var(--line)}
+ main#content .mstep:last-child{border-bottom:0}
+ main#content .ia-grid{gap:18px}
+ main#content .profile-actions,.endcta .actions{flex-direction:column;align-items:stretch}
+ main#content .profile-actions .btn,main#content .endcta .actions .btn{justify-content:center;text-align:center}
+ main#content .resource>img,main#content .article-cover{aspect-ratio:1.95}
+}
+</style>
 <link rel="stylesheet" href="/assets/analytics-consent.css?v=2"><script defer src="/assets/analytics-consent.js?v=3" data-ga4="G-GJMCCQWSE3" data-tone="formal" data-privacy-url="/mentions-legales.html#donnees"></script></head>
 
 <body>
@@ -283,7 +366,7 @@ header.site a:focus-visible,header.site button:focus-visible,footer.common-foote
 </section>
 
 <!-- CONVICTIONS -->
-<section class="wash">
+<section id="convictions">
   <div class="wrap">
     <div class="lead reveal"><span class="label eyebrow">Convictions</span></div>
     <div class="credo reveal">
