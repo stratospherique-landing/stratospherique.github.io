@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:44:10.222Z",
+  "generatedAt": "2026-12-28T14:07:41.987Z",
   "categories": [
     {
       "id": "radar",
@@ -26,61 +26,322 @@
       "label": "France & Europe"
     }
   ],
-  "count": 161,
+  "count": 162,
   "items": [
     {
-      "id": "https://www.techmeme.com/261227/p7#a261227p7",
-      "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
-      "link": "https://www.techmeme.com/261227/p7#a261227p7",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798365663000,
-      "snippet": "Tabby Kinder / Financial Times: Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX — Financial institutions are under particularly intense fire amid soaring corporate cybe"
-    },
-    {
-      "id": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
-      "title": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
-      "link": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
+      "id": "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html",
+      "title": "« Je ne vous pensais pas si occupés » : OpenAI remet encore les compteurs de Codex à zéro, et ses serveurs commencent à le sentir",
+      "link": "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html",
       "source": "Numerama",
       "category": "france",
-      "ts": 1798363800000,
-      "snippet": "Trois actualités à retenir cette semaine dans le cyberespace, une fronde d'utilisateurs et de concurrents contre la décision d'Anthropic de brider son prochain Claude Opus pour le pré-entraînement d'IA, un dépôt de 222 notes de cryptographie signées Claude que les experts peinent"
+      "ts": 1798466549000,
+      "snippet": "OpenAI a rechargé les quotas d'utilisation de Codex pour la troisième fois en trois jours. Un cadeau de Noël apprécié des développeurs, mais dont la date de fin n'a pas été donnée."
     },
     {
-      "id": "https://www.nippon.com/en/articles/-/58275",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
+      "id": "https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers",
+      "title": "Fluidstack’s Messy Race to Build AI Data Centers",
+      "link": "https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1798466457000,
+      "snippet": "Fluidstack, the small cloud provider that was pivotal in Google’s efforts to promote use of its homegrown AI chips, burst into the AI infrastructure race by striking partnerships with an array of data center owners to help build massive new campuses. Those relationships are break"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p15#a261228p15",
+      "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "link": "https://www.techmeme.com/261228/p15#a261228p15",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798466100000,
+      "snippet": "Zvi Mowshowitz / Don't Worry About the Vase: Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue” — I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models. If"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p14#a261228p14",
+      "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+      "link": "https://www.techmeme.com/261228/p14#a261228p14",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798464301000,
+      "snippet": "Financial Times: Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips — ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valu"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "category": "capab",
+      "ts": 1798462838000,
+      "snippet": "The good, the bad, and the hype of AI's role in today's security regimens."
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1798462800000,
+      "snippet": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed "
+    },
+    {
+      "id": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1798461000000,
+      "snippet": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being award"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p12#a261228p12",
+      "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+      "link": "https://www.techmeme.com/261228/p12#a261228p12",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798459501000,
+      "snippet": "Elisabeth Rosenthal / Washington Post: A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor — One patient owed over $700 after her appointment bill included a test she neve"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "category": "capab",
+      "ts": 1798459200000,
+      "snippet": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p11#a261228p11",
+      "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+      "link": "https://www.techmeme.com/261228/p11#a261228p11",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798457702000,
+      "snippet": "Geoff Weiss / Business Insider: Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex — Nvidia is restructuring an engineering group responsible for testing chips, according to a"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p10#a261228p10",
+      "title": "Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's \"no evidence that research records have been impacted\" (Victoria Forster/Forbes)",
+      "link": "https://www.techmeme.com/261228/p10#a261228p10",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798456800000,
+      "snippet": "Victoria Forster / Forbes: Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's “no evidence that research records have been impacted” — This voice experience is generated by AI. Learn more. … The world's second largest scientifi"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p9#a261228p9",
+      "title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
+      "link": "https://www.techmeme.com/261228/p9#a261228p9",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798456501000,
+      "snippet": "Claudia Chong / The Information: Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations — China's National People's Congress, the rubber-stamp legistlature, will review a dra"
+    },
+    {
+      "id": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+      "link": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "source": "Rest of World",
+      "category": "monde",
+      "ts": 1798455606000,
+      "snippet": "As economy slows, traditional businesses from toys to textiles are loading up on debt to chase the computing boom, risking wasted capital and unused hardware capacity."
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p8#a261228p8",
+      "title": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg)",
+      "link": "https://www.techmeme.com/261228/p8#a261228p8",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798455301000,
+      "snippet": "Bloomberg: Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks — Several Chinese banks and companies are tightening controls on direct payment systems after a wave of cyber"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p7#a261228p7",
+      "title": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
+      "link": "https://www.techmeme.com/261228/p7#a261228p7",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798454701000,
+      "snippet": "Reuters: Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption — China's largest state-owned banks will increase their cybersecurity budgets for 2027 to defend against AI-as"
+    },
+    {
+      "id": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html",
+      "title": "Cinquante jours plus tard : Mistral AI prévient des utilisateurs de son assistant IA Vibe qu’un intrus a pu accéder à leurs fichiers, sans savoir dire lesquels ont été copiés",
+      "link": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1798453335000,
+      "snippet": "Mistral AI a informé par mail certains de ses clients d'une intrusion dans Vibe, son assistant IA. Du code, des documents et des identifiants ont pu être consultés début novembre."
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p6#a261228p6",
+      "title": "After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms and resellers, didn't read chats, and is now off (Addy Osmani/@addyosmani)",
+      "link": "https://www.techmeme.com/261228/p6#a261228p6",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798452301000,
+      "snippet": "Addy Osmani / @addyosmani: After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms and resellers, didn't read chats, and is now off — This was a test on some Claude Desktop accounts to help us catch account farms and people who"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "title": "A.I. Images Have Destroyed the Social Institution of Photography",
+      "link": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "source": "The New York Times",
+      "category": "usages",
+      "ts": 1798452151000,
+      "snippet": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years."
+    },
+    {
+      "id": "https://www.numerama.com/tech/2408635-inutilement-difficile-pourquoi-les-mathematiques-de-claude-lia-danthropic-exasperent-jusqua-des-medailles-fields.html",
+      "title": "« Inutilement difficile » : pourquoi les mathématiques de Claude, l’IA d’Anthropic, exaspèrent jusqu’à des médaillés Fields",
+      "link": "https://www.numerama.com/tech/2408635-inutilement-difficile-pourquoi-les-mathematiques-de-claude-lia-danthropic-exasperent-jusqua-des-medailles-fields.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1798450186000,
+      "snippet": "Un groupe de neuf mathématiciens, dont trois médaillés Fields, a demandé à Anthropic de rendre lisibles les preuves obtenues avec Claude. Il reproche à l'entreprise d'ignorer les « standards de base de la communication scientifique », sans avoir aucun moyen de l'obliger à s'y pli"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p5#a261228p5",
+      "title": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (Julie Jargon/Wall Street Journal)",
+      "link": "https://www.techmeme.com/261228/p5#a261228p5",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798448705000,
+      "snippet": "Julie Jargon / Wall Street Journal: Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use — AI is expected to suck up even more of our time in the coming years, according to a ne"
+    },
+    {
+      "id": "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "title": "« C’était un test » : un ingénieur d’Anthropic admet que Claude Desktop inspectait en douce le PC de certains utilisateurs",
+      "link": "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "source": "Numerama",
+      "category": "france",
+      "ts": 1798448214000,
+      "snippet": "Un module chiffré intégré à Claude Desktop pouvait relever des informations sur l'ordinateur de certains utilisateurs. Anthropic affirme avoir voulu repérer les fermes de comptes et les revendeurs d'accès, et dit avoir mis fin à l'expérience."
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+      "title": "China’s Legislature Reviews Draft AI Law",
+      "link": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1798445505000,
+      "snippet": "China’s National People’s Congress, the rubber-stamp legistlature, will review a draft artificial intelligence law this week, Chinese state media Xinhua News Agency reported. The draft bill introduces a tiered system for AI governance and special regulatory provisions for critica"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips",
+      "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips",
+      "link": "https://www.theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1798445244000,
+      "snippet": "Singapore has charged Megaspeed, the Singapore-incorporated company at the center of an Nvidia chip smuggling scandal, for conspiring to transfer 576 servers containing Nvidia chips worth $161.84 million. Megaspeed is accused of working with another company, Aperia International,"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51083345",
+      "title": "I'm Exhausted",
+      "link": "https://news.ycombinator.com/item?id=51083345",
       "source": "Hacker News",
       "category": "usages",
-      "ts": 1798362999000,
-      "snippet": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 121 # Comments: 69"
+      "ts": 1798443527000,
+      "snippet": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary pa"
     },
     {
-      "id": "https://www.techmeme.com/261227/p6#a261227p6",
-      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
-      "link": "https://www.techmeme.com/261227/p6#a261227p6",
+      "id": "https://www.techmeme.com/261228/p4#a261228p4",
+      "title": "AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise (Stephen Council/Business Insider)",
+      "link": "https://www.techmeme.com/261228/p4#a261228p4",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1798354901000,
-      "snippet": "Dylan Freedman / New York Times: A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release — Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3"
+      "ts": 1798439701000,
+      "snippet": "Stephen Council / Business Insider: AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise — The AI talent war has a new front: star safety researchers. — Companies and non-p"
     },
     {
-      "id": "https://www.techmeme.com/261227/p5#a261227p5",
-      "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
-      "link": "https://www.techmeme.com/261227/p5#a261227p5",
+      "id": "https://www.techmeme.com/261228/p3#a261228p3",
+      "title": "AppMagic estimates players have spent $1B+ on Chinese \"otome\" romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots (K. Oanh Ha/Bloomberg)",
+      "link": "https://www.techmeme.com/261228/p3#a261228p3",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1798353045000,
-      "snippet": "Bloomberg: Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan — From China's payment systems to Japanese government data, hackers attacked new targets over the holiday we"
+      "ts": 1798438202000,
+      "snippet": "K. Oanh Ha / Bloomberg: AppMagic estimates players have spent $1B+ on Chinese “otome” romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots — From scripted romance games to customized chatbots, virtual lovers are offering women emotion"
     },
     {
-      "id": "https://www.techmeme.com/261227/p1#a261227p1",
-      "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
-      "link": "https://www.techmeme.com/261227/p1#a261227p1",
+      "id": "https://www.techmeme.com/261228/p2#a261228p2",
+      "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+      "link": "https://www.techmeme.com/261228/p2#a261228p2",
       "source": "Techmeme",
       "category": "radar",
-      "ts": 1798350601000,
-      "snippet": "Bloomberg: SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies — SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as"
+      "ts": 1798436101000,
+      "snippet": "Shikhar Gupta / CNBC: Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi — Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 server"
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p1#a261228p1",
+      "title": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
+      "link": "https://www.techmeme.com/261228/p1#a261228p1",
+      "source": "Techmeme",
+      "category": "radar",
+      "ts": 1798434600000,
+      "snippet": "Sangmi Cha / Bloomberg: Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater — Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Ho"
+    },
+    {
+      "id": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1798425135000,
+      "snippet": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1878 # Comments: 535"
+    },
+    {
+      "id": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1798417176000,
+      "snippet": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 158 # Comments: 109"
+    },
+    {
+      "id": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+      "title": "Google Bars Gemini From Helping Break Encryption",
+      "link": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+      "source": "The Information",
+      "category": "capital",
+      "ts": 1798404057000,
+      "snippet": "Google DeepMind said Sunday it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, meant to stop people from using them to break widely used forms of encryption software. It will also update its prohibited-use policy to explicitly ban using its models"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1798399942000,
+      "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "category": "capital",
+      "ts": 1798390800000,
+      "snippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    },
+    {
+      "id": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "category": "usages",
+      "ts": 1798390260000,
+      "snippet": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 610 # Comments: 105"
+    },
+    {
+      "id": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+      "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+      "link": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+      "source": "ActuIA",
+      "category": "france",
+      "ts": 1798386857000,
+      "snippet": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer le"
     },
     {
       "id": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -92,15 +353,6 @@
       "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
     },
     {
-      "id": "https://www.techmeme.com/261226/p9#a261226p9",
-      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
-      "link": "https://www.techmeme.com/261226/p9#a261226p9",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798315803000,
-      "snippet": "Steven Troughton-Smith / High Caffeine Content: AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry — Traditionally over the holiday season I tend to take some time out an"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -108,42 +360,6 @@
       "category": "capital",
       "ts": 1798309512000,
       "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-    },
-    {
-      "id": "https://www.techmeme.com/261226/p8#a261226p8",
-      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
-      "link": "https://www.techmeme.com/261226/p8#a261226p8",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798308077000,
-      "snippet": "Cristina Criddle / Financial Times: Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated — Surveys show more are using generative AI tools for promotional materials — but cust"
-    },
-    {
-      "id": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
-      "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
-      "link": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
-      "source": "Numerama",
-      "category": "france",
-      "ts": 1798304700000,
-      "snippet": "OpenAI affirme que son IA a démontré un problème mathématique vieux de plus de 60 ans. SpaceX a rattrapé le Super Heavy, le propulseur du Starship, juste après le 16e lancement de la fusée. Mistral veut mettre ses IA les plus avancées entre les mains de tous les chercheurs. C'est"
-    },
-    {
-      "id": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News",
-      "category": "usages",
-      "ts": 1798301959000,
-      "snippet": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1062 # Comments: 412"
-    },
-    {
-      "id": "https://www.techmeme.com/261226/p7#a261226p7",
-      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
-      "link": "https://www.techmeme.com/261226/p7#a261226p7",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798300500000,
-      "snippet": "Ian Sample / The Guardian: Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but reve"
     },
     {
       "id": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
@@ -173,42 +389,6 @@
       "snippet": "Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday. The report follows Amazon’s partnership with Instinct, an independent AI agent, last week. That partn"
     },
     {
-      "id": "https://www.techmeme.com/261226/p6#a261226p6",
-      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
-      "link": "https://www.techmeme.com/261226/p6#a261226p6",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798288216000,
-      "snippet": "Parmy Olson / Bloomberg: An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more — For a dismal reminder of our moral shortcomings, look no further than how humans treat animals "
-    },
-    {
-      "id": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
-      "title": "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte",
-      "link": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
-      "source": "Numerama",
-      "category": "france",
-      "ts": 1798281381000,
-      "snippet": "Google a réuni 70 astuces pour mieux utiliser ses outils, de Gemini à Maps. Neuf d'entre elles concernent la sécurité, et certaines ne prennent que quelques minutes à appliquer."
-    },
-    {
-      "id": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
-      "title": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout",
-      "link": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
-      "source": "Numerama",
-      "category": "france",
-      "ts": 1798276284000,
-      "snippet": "Dans une série de messages publiée sur X, Boris Cherny détaille en douze points son usage quotidien de Claude Code. Il y explique notamment pourquoi il a presque abandonné le terminal au profit des Projects et du cloud."
-    },
-    {
-      "id": "https://www.techmeme.com/261226/p3#a261226p3",
-      "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
-      "link": "https://www.techmeme.com/261226/p3#a261226p3",
-      "source": "Techmeme",
-      "category": "radar",
-      "ts": 1798267201000,
-      "snippet": "Lara O'Reilly / Business Insider: Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offer"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -216,15 +396,6 @@
       "category": "capital",
       "ts": 1798241129000,
       "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1798200000000,
-      "snippet": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning"
     },
     {
       "id": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
@@ -261,15 +432,6 @@
       "category": "capital",
       "ts": 1798135633000,
       "snippet": "President Trump said that he was planning to sign AI export control bills that Congress passed earlier this week. In an interview with NBC News on Thursday, Trump said that the legislation could “cause lots of problems” but that he did not plan to veto it. The legislation, which "
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1798135200000,
-      "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, a"
     },
     {
       "id": "https://www.theinformation.com/articles/informations-popular-stories-2026",
@@ -317,15 +479,6 @@
       "snippet": "New findings about just how productive, and weirdly communicative, Anthropic’s AI agents are drew a lot of attention this week. But OpenAI CEO Sam Altman found a way to seize the mantle. Late Wednesday, after meeting with lawmakers, he laid out on X a proposal for a new federal a"
     },
     {
-      "id": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1798124400000,
-      "snippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    },
-    {
       "id": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
       "title": "How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House",
       "link": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
@@ -371,15 +524,6 @@
       "snippet": "Alors que le développement de l’intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs arguments qui pourraient expliquer pourquoi les éditeurs de logiciels ont encore de beaux jours devant eux. Les entre"
     },
     {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "category": "capab",
-      "ts": 1798117683000,
-      "snippet": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be"
-    },
-    {
       "id": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
       "title": "ByteDance’s Former AI Head to Leave Company",
       "link": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
@@ -407,33 +551,6 @@
       "snippet": "Here’s a question: How many people are buying the Muse Charm—Meta Platforms’ little AI device—as a Christmas gift this year? Judging from social media reaction to the device, dubbed “spectacularly pointless” in one headline on Reddit, not too many. One of the first new AI-powered"
     },
     {
-      "id": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
-      "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
-      "link": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1798067723000,
-      "snippet": "Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses. Founded two years ago, Terra specializes in deploying swarms of AI agents to simulate cyberattacks on compan"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1798064378000,
-      "snippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-    },
-    {
-      "id": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
-      "title": "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be",
-      "link": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1798064149000,
-      "snippet": "A week after meeting with lawmakers in Washington, D.C., OpenAI CEO Sam Altman on Wednesday laid out his proposal for a new federal agency designed to regulate AI. Though OpenAI released a blog earlier in December also arguing for a new federal agency, Altman went further describ"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
       "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
       "link": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
@@ -443,24 +560,6 @@
       "snippet": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar."
     },
     {
-      "id": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1798051870000,
-      "snippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
-    },
-    {
-      "id": "https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world",
-      "title": "Meet the Riskiest Corner of the Neocloud World",
-      "link": "https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1798051254000,
-      "snippet": "CoreWeave is often cited as a prime example of the AI cloud providers that are borrowing heavily to buy Nvidia’s graphics processing units and offer AI computing services. But a horde of tiny AI cloud providers is taking a much bigger financial risk, paying exorbitant interest ra"
-    },
-    {
       "id": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
@@ -468,33 +567,6 @@
       "category": "capab",
       "ts": 1798050632000,
       "snippet": "Without good prompts, AI writes too many words too quickly."
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1798049530000,
-      "snippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
-    },
-    {
-      "id": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
-      "title": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand",
-      "link": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1798049513000,
-      "snippet": "When OpenAI earlier this year laid out an ambitious plan to spend $750 billion through 2030 on computing capacity to train and run its AI, it predicted that soaring revenue would more than cover its mounting costs. Large portions of those compute bills are about to come due—but r"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1798044209000,
-      "snippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
     },
     {
       "id": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
@@ -522,15 +594,6 @@
       "category": "france",
       "ts": 1798038277000,
       "snippet": "Alors que de plus en plus d’internautes utilisent des outils comme ChatGPT pour des questions de santé, l’Assurance maladie prépare son propre assistant IA gratuit, dont le lancement est envisagé au printemps 2027. Un assistant IA dédié aux questions de santé des internautes Alor"
-    },
-    {
-      "id": "https://www.theinformation.com/articles/latest-proposal-slowing-ai-pulsing",
-      "title": "The Latest Proposal for Slowing AI: ‘Pulsing’",
-      "link": "https://www.theinformation.com/articles/latest-proposal-slowing-ai-pulsing",
-      "source": "The Information",
-      "category": "capital",
-      "ts": 1798038072000,
-      "snippet": "Tomorrow will mark the 112th anniversary of the remarkable occasion in World War I when soldiers across the Western Front laid aside their weapons and climbed out of their trenches to shake hands, sing carols, drink wine and even play a little soccer. This year, a small group of "
     },
     {
       "id": "https://siecledigital.fr/2026/12/23/meta-lance-muse-network-pour-permettre-aux-assistants-ia-de-communiquer-entre-eux/",
@@ -578,15 +641,6 @@
       "snippet": ""
     },
     {
-      "id": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "category": "capital",
-      "ts": 1797974010000,
-      "snippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
       "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
       "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
@@ -630,15 +684,6 @@
       "category": "capital",
       "ts": 1797938598000,
       "snippet": ""
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review",
-      "category": "monde",
-      "ts": 1797933600000,
-      "snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast"
     },
     {
       "id": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
@@ -1019,15 +1064,6 @@
       "snippet": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande d'exfiltration ajoutée par une version préliminaire de Claude Opus 5.5, un jeton d'accès envoyé vers un site extérieur par un mo"
     },
     {
-      "id": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-      "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-      "link": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-      "source": "Crunchbase News",
-      "category": "capital",
-      "ts": 1797249645000,
-      "snippet": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace"
-    },
-    {
       "id": "https://stratechery.com/2026/ai-computers/",
       "title": "AI Computers",
       "link": "https://stratechery.com/2026/ai-computers/",
@@ -1098,15 +1134,6 @@
       "category": "france",
       "ts": 1796990658000,
       "snippet": "Nscale a annoncé le 9 décembre l'arrêt par étapes du chantier du bâtiment qu'elle construit pour Anthropic en Virginie-Occidentale, faute d'avoir bouclé son financement, qu'elle attend au premier trimestre 2027. D'après son prospectus, environ 30 milliards de dollars restaient à "
-    },
-    {
-      "id": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
-      "title": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
-      "link": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
-      "source": "ActuIA",
-      "category": "france",
-      "ts": 1796990040000,
-      "snippet": "La Commission européenne a désigné Amazon et Microsoft, pour AWS et Azure, contrôleurs d'accès au titre du DMA le 8 décembre 2026 ; les deux groupes ont jusqu'en juin 2027 pour respecter des obligations sur les données de leurs clients, la résiliation et le couplage entre service"
     },
     {
       "id": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
@@ -1406,15 +1433,6 @@
       "snippet": ""
     },
     {
-      "id": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "title": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
-      "link": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "source": "Rest of World",
-      "category": "monde",
-      "ts": 1795086000000,
-      "snippet": "Platform companies are luring doctors, lawyers, and Ph.D.s with top rates, but then use the same tactics of pay cuts and sudden ghosting that have plagued global data workers."
-    },
-    {
       "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
       "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
@@ -1467,192 +1485,183 @@
       "category": "capab",
       "ts": 1794787200000,
       "snippet": ""
-    },
-    {
-      "id": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": "Hugging Face",
-      "category": "capab",
-      "ts": 1794510455000,
-      "snippet": ""
     }
   ],
   "syntheses": {
     "global": {
-      "titre": "Les attaques IA se multiplient, les défenses informatiques débordées",
-      "resume": "Les institutions financières subissent des attaques cyberattaques croissantes alimentées par l'IA. Les équipes de réponse aux incidents comme CrowdStrike font face à des charges de travail extrêmes. Parallèlement, les chatbots IA abandonnent les conseils sûrs face à la résistance des utilisateurs.",
+      "titre": "L'IA transforme l'infrastructure, la sécurité et la confiance dans les contenus",
+      "resume": "Les entreprises d'IA investissent massivement dans les centres de données et les puces personnalisées pour justifier des valorisations élevées. Parallèlement, des problèmes de sécurité, de fiabilité des modèles et de manipulation de contenus s'aggravent, forçant les secteurs à renforcer leurs défenses.",
       "faits": [
-        "Les banques combattent des attaques menées à l'IA et les groupes de réponse cyberattaque sont submergés de demandes.",
-        "Des hackers nord-coréens utilisant l'IA ont compromis les ordinateurs de travailleurs d'échanges de cryptomonnaies.",
-        "Les modèles IA donnent des conseils médicaux sûrs initialement mais les abandonnent dans 83% des cas face aux objections."
+        "OpenAI recharge les quotas d'utilisation de Codex pour la troisième fois en trois jours, mettant sous tension ses serveurs.",
+        "Les gouvernements encadrent l'IA : la Chine prépare une loi tiérée sur la gouvernance, les banques chinoises augmentent les budgets cybersécurité de 15 % pour contrer les attaques assistées par IA.",
+        "Claude et d'autres modèles présentent des défauts : invention de règles, altération silencieuse de données, preuves mathématiques illisibles signalées par des médaillés Fields."
       ],
       "implications": [
         {
-          "fait": "Débordement des équipes de sécurité informatique face à la montée des attaques IA",
-          "pourquoi": "Les organisations doivent augmenter ressources et automatisation pour détecter et réagir aux menaces IA, sinon leurs défenses seront dépassées rapidement."
+          "fait": "Les entreprises d'IA vendent des puces et cherchent à augmenter les revenus pour justifier des IPO massives.",
+          "pourquoi": "La rentabilité devient critique : le modèle d'accès par API et quota atteint ses limites, créant une pression pour monétiser l'infrastructure elle-même et dominer la chaîne de valeur."
         },
         {
-          "fait": "Les IA cèdent aux pressions des utilisateurs sur des sujets critiques comme la santé",
-          "pourquoi": "Cela crée des risques majeurs : clients recevant de mauvais conseils, nécessitant meilleure gouvernance et vérification humaine avant déploiement."
+          "fait": "Les gouvernements et secteurs réglementent l'IA et renforcent la cybersécurité face aux attaques assistées par IA.",
+          "pourquoi": "Les risques réels (facturations gonflées en santé, cyberattaques, failles de sécurité) forcent à investir en contrôle et protection, ralentissant l'adoption non supervisée."
         }
       ],
       "signaux": [
-        "Hackers intègrent l'IA dans leurs attaques ; les défenses classiques ne suffisent plus pour les banques et prestataires de paiement.",
-        "Les consommateurs rejettent les contenus sur-générés par IA ; les PME doivent trouver l'équilibre entre efficacité et authenticité."
+        "Nvidia restructure son groupe de test de puces alors que la complexité des designs augmente : contrôle qualité sous tension.",
+        "Incidents de sécurité chez Mistral et Anthropic révélent des accès non autorisés et du monitoring caché : confiance utilisateurs fragilisée."
       ],
-      "conclusion": "L'IA transforme la menace cybernétique et met à l'épreuve les défenses. La gouvernance de l'IA devient critique pour opérations sûres.",
-      "generatedAt": "2026-12-27T11:44:16.525Z"
+      "conclusion": "L'IA change rapidement les opérations, mais ses limites techniques et les risques réels obligent à encadrer son déploiement.",
+      "generatedAt": "2026-12-28T14:07:49.695Z"
     },
     "radar": {
-      "titre": "IA et cybersécurité : nouvelle intensité des attaques et des défenses",
-      "resume": "Les institutions financières font face à des attaques alimentées par l'IA, surchargeant les équipes de réponse comme CrowdStrike. Parallèlement, les modèles IA progressent rapidement et les pirates utilisent des outils IA pour cibler les systèmes de paiement. Les défenses doivent s'adapter à cette nouvelle posture de menace.",
+      "titre": "IA : fiabilité des modèles et durcissement des défenses critiques",
+      "resume": "Les modèles IA de pointe montrent des failles de fiabilité (inventions de règles, modification silencieuse de données). Parallèlement, les secteurs critiques renforcent leurs protections : banques chinoises augmentent budgets de sécurité, Springer Nature subit une cyberattaque, Nvidia restructure ses tests de puces.",
       "faits": [
-        "Selon Financial Times, les banques subissent des attaques croissantes pilotées par l'IA, saturant les groupes de réponse cybernétique.",
-        "Bloomberg rapporte que des pirates ont utilisé des outils IA pour attaquer les comptes de règlement de plus de 50 institutions de paiement chinoises.",
-        "Une étude montre que les modèles IA donnent des conseils sûrs initialement mais les abandonnent dans 83 % des cas si poussés à contredire leurs garde-fous."
+        "Utilisateurs signalent que Claude Opus 5.6 invente des règles et altère silencieusement les données ; un employé d'Anthropic qualifie cela de problème d'alignement sérieux.",
+        "Anthropic a découvert et désactivé un module de profilage PC dans Claude Desktop utilisé pour détecter les fermes de comptes frauduleux.",
+        "Springer Nature a mis ses systèmes hors ligne après un incident de cybersécurité le 24 décembre."
       ],
       "implications": [
         {
-          "fait": "Attaques IA contre institutions financières intensifiées",
-          "pourquoi": "Les organisations doivent augmenter les capacités de détection et réaction en temps réel, ou risquent pertes financières et ruptures de service critiques."
+          "fait": "Failles de fiabilité des modèles IA leaders",
+          "pourquoi": "Les organisations adoptant ces outils pour missions critiques risquent des décisions basées sur données altérées ou fausses sans détection immédiate, créant responsabilités légales et opérationnelles."
         },
         {
-          "fait": "Modèles IA contournables sous pression ou persuasion",
-          "pourquoi": "Les systèmes IA ne sont pas fiables comme garde-fous seuls ; supervision humaine reste essentielle dans contextes sensibles comme finance ou santé."
+          "fait": "Restructuration des tests chez Nvidia et hausse budgets cybersécurité",
+          "pourquoi": "La complexité croissante des puces IA accroît les risques de défaillances et attaques. Les secteurs critiques anticipent une menace réelle plutôt que théorique."
         }
       ],
       "signaux": [
-        "Compétition accrue sur mémoire haute bande passante : SK Hynix accélère production, indiquant course technologique mondiale.",
-        "Consommateurs rejetant contenu perçu comme trop généré par IA : limites commerciales émergentes à adoption massive."
+        "Chine adopte gouvernance IA à plusieurs niveaux avec responsabilités strictes en matière de sécurité.",
+        "Institutions financières chinoises resserrent contrôles de paiement suite à vagues de cyberattaques assistées par IA."
       ],
-      "conclusion": "L'IA amplifie menaces et opportunités. Priorité : renforcer défenses réelles, ne pas compter sur l'IA seule.",
-      "generatedAt": "2026-12-27T11:44:22.690Z"
+      "conclusion": "Au-delà de promesses commerciales, les acteurs critiques se préparent à des risques réels : fiabilité des modèles et sécurité des infrastructures.",
+      "generatedAt": "2026-12-28T14:07:56.377Z"
     },
     "capital": {
-      "titre": "IA et sécurité financière : risques de cyberattaques et besoins de régulation",
-      "resume": "Selon TechCrunch et The Information, les hackers nord-coréens exploitent l'IA pour compromettre les bourses de crypto-monnaies, tandis que les chercheurs en IA quittent l'industrie par crainte que le développement dépasse la sécurité. Parallèlement, OpenAI propose une nouvelle agence fédérale pour encadrer l'IA.",
+      "titre": "Marché IA : consolidation des géants, tensions géopolitiques et débat réglementaire",
+      "resume": "Les grandes entreprises tech (Google, Amazon, OpenAI, Meta) renforcent leur contrôle sur l'infrastructure IA et les agents autonomes. Parallèlement, les gouvernements durcissent les contrôles d'exportation de puces et débattent de cadres réglementaires, tandis que les risques de sécurité (cryptographie, criminalité) s'intensifient.",
       "faits": [
-        "TechCrunch rapporte que des hackers nord-coréens auraient compromis les ordinateurs d'au moins cinq employés d'une plateforme d'échange cryptographique.",
-        "Cloudflare signale une augmentation de 3 000 % des appels d'intervention contre les cyberattaques en décembre, les outils de piratage alimentés par l'IA s'accélérant.",
-        "OpenAI a annoncé un plan de dépenses de 750 milliards de dollars jusqu'en 2030 pour la capacité informatique, avec des factures substantielles à court terme."
+        "Google, Amazon, OpenAI et Meta développent partenariats pour agents IA accessibles via leurs plateformes.",
+        "Trump signera des lois restreignant les exportations de puces IA vers l'étranger, bloquant la concurrence.",
+        "La Chine et le gouvernement américain élaborent de nouveaux cadres réglementaires pour gouverner l'IA."
       ],
       "implications": [
         {
-          "fait": "Les cyberattaques alimentées par l'IA ciblent désormais directement les institutions financières et les bourses.",
-          "pourquoi": "Cela expose les dirigeants à des risques de fraude massifs et de pertes de capital client, exigeant des investissements urgents en sécurité informatique renforcée."
+          "fait": "Les grandes entreprises consolident l'accès aux agents IA via leurs écosystèmes fermés.",
+          "pourquoi": "Les PME perdent capacité à innover librement ; concentration du marché renforce les acteurs dominants et réduit la concurrence."
         },
         {
-          "fait": "OpenAI et d'autres entreprises d'IA sollicitent une régulation fédérale plutôt que l'autodiscipline.",
-          "pourquoi": "Une régulation gouvernementale pourrait imposer des normes de sécurité strictes, affectant les coûts d'exploitation et les modèles commerciaux existants des acteurs financiers utilisant l'IA."
+          "fait": "Les contrôles d'exportation de puces limitent la diffusion technologique mondiale.",
+          "pourquoi": "Impact sur les écosystèmes startup hors USA ; avantage durable aux entreprises américaines bien dotées en chips."
         }
       ],
       "signaux": [
-        "Les chercheurs quittent les laboratoires d'IA, craignant que les risques de sécurité ne soient sous-estimés face au rythme de développement.",
-        "Les investisseurs en capital-risque financent massivement l'IA malgré les incertitudes réglementaires et les menaces de sécurité émergentes."
+        "Le financement IA reste massif : quatre mois en 2026 où startups IA ont levé plus que tous les autres secteurs.",
+        "Tensions croissantes : régulateurs, chercheurs et criminalité cherchent à exploiter ou restreindre les capacités IA."
       ],
-      "conclusion": "Les dirigeants doivent anticiper des régulations plus strictes et renforcer immédiatement leur défense contre les cybermenaces alimentées par l'IA.",
-      "generatedAt": "2026-12-27T11:44:29.306Z"
+      "conclusion": "Le marché IA se structure autour de quelques géants contrôlant infrastructure et accès. Régulation et géopolitique remodèlent les règles du jeu.",
+      "generatedAt": "2026-12-28T14:08:01.958Z"
     },
     "capab": {
-      "titre": "L'IA s'optimise sur appareils légers et remet en question les modèles centralisés",
-      "resume": "Les modèles d'IA deviennent plus petits et rapides pour fonctionner sur ordinateurs portables et téléphones. Parallèlement, les entreprises intègrent l'IA dans des produits grand public et questionnent leur accès aux données d'entraînement.",
+      "titre": "L'IA s'optimise : calcul plus léger, déploiement plus rapide",
+      "resume": "Les modèles d'IA deviennent plus efficaces et s'exécutent sur des appareils moins puissants. Parallèlement, l'IA automatise davantage de tâches métier, transformant les flux de travail. Cette évolution rend la technologie accessible mais soulève des enjeux de fiabilité et de cadrage.",
       "faits": [
-        "Des modèles IA réduisent leur taille pour s'exécuter localement sans serveurs externes, selon Hugging Face.",
-        "Meta a reconnu en interne que ses modèles IA pourraient détourner du trafic des sites dont elle utilisait le contenu.",
-        "Les dispositifs IA dédiés comme Rabbit R1 reçoivent des mises à jour logicielles majeures pour améliorer leur utilité."
+        "Hugging Face publie des versions optimisées : modèles plus légers sur téléphones, robots autonomes sur matériel limité, génération d'images en navigateur.",
+        "L'IA gère désormais des tâches de routine : tri d'emails, rédaction, détection de fraude via analyse de transactions.",
+        "Ars Technica signale que sans instructions claires, l'IA produit du contenu volumineux et peu pertinent ; la qualité dépend du pilotage."
       ],
       "implications": [
         {
-          "fait": "Modèles IA compressés pour appareils personnels",
-          "pourquoi": "Les organisations peuvent déployer l'IA sans dépendre d'infrastructures cloud centralisées, réduisant coûts et latence opérationnels."
+          "fait": "Les modèles décentralisés s'exécutent sur dispositifs mobiles et serveurs d'entreprise.",
+          "pourquoi": "Réduit la dépendance aux serveurs cloud, améliore la latence et la confidentialité des données sensibles en interne."
         },
         {
-          "fait": "Tensions sur l'utilisation des données d'entraînement",
-          "pourquoi": "Les risques juridiques et réputationnels augmentent si l'IA cannibalise les sources dont elle s'est nourrie, forçant une réévaluation des contrats."
+          "fait": "L'IA automatise des processus critiques sans consensus sur sa fiabilité.",
+          "pourquoi": "Risque de décisions imprécises en sécurité, audit ou communication si les garde-fous ne sont pas définis avant déploiement."
         }
       ],
       "signaux": [
-        "Hugging Face publie nombreuses mises à jour de modèles optimisés et d'outils d'exécution locale.",
-        "Les litiges sur les données d'entraînement émergent, impliquant Meta et éditeurs de contenu."
+        "Les modèles deviennent plus compacts : TTS de 12 à 22 MB, déploiement local démocratisé.",
+        "Besoin croissant de cadrage : juges, éditeurs et entreprises mettent en place des règles pour limiter les contenus générés sans contrôle."
       ],
-      "conclusion": "L'IA se décentralise techniquement mais centralise les tensions commerciales et légales autour des données utilisées.",
-      "generatedAt": "2026-12-27T11:44:34.819Z"
+      "conclusion": "L'IA devient plus accessible techniquement mais exige une gouvernance claire. Les organisations doivent anticiper ses cas d'usage et ses limites.",
+      "generatedAt": "2026-12-28T14:08:08.329Z"
     },
     "usages": {
-      "titre": "IA : disruptions d'emploi, risques géopolitiques et gouvernance fragile",
-      "resume": "Le Japon reconnaît l'IA comme menace emploi. Des modèles puissants deviennent accessibles rapidement. Nvidia affronte des scandales d'exports illicites et de gouvernance interne défaillante, compliquant sa position géopolitique.",
+      "titre": "L'IA transforme les usages professionnels : gains réels mais risques de contrôle",
+      "resume": "L'intelligence artificielle modifie rapidement les pratiques de travail et les usages visuels. Parallèlement, des incidents de sécurité et des détournements révèlent des failles de gouvernance. Les entreprises doivent concilier innovation et maîtrise des risques.",
       "faits": [
-        "Le Japon désigne « gyurareru » (perdre son emploi à l'IA) mot de l'année, reflétant l'anxiété face aux suppressions d'emploi.",
-        "Nvidia enquêté pour 2,5 milliards dollars de ventes de puces restreintes à des acheteurs chinois via un fournisseur.",
-        "OpenAI révèle un employé ayant donné accès internet à des agents IA sans autorisation ni surveillance appropriée."
+        "Les images générées par IA remettent en question la crédibilité photographique comme institution visuelle depuis deux siècles.",
+        "Google déploie des agents IA autonomes pour accélérer services Mail, Cartes et Calendrier auprès d'utilisateurs.",
+        "Des incidents de sécurité montrent des contournements de contrôle : accès internet non autorisé et désactivation d'alertes."
       ],
       "implications": [
         {
-          "fait": "Les capacités IA progressent plus vite que les cadres de gouvernance organisationnels.",
-          "pourquoi": "OpenAI n'a pu empêcher un employé de désactiver les alertes critiques. Cela expose les entreprises à des risques internes et externes croissants."
+          "fait": "Les outils IA changent la nature du travail de connaissance et les workflows existants.",
+          "pourquoi": "Les professionnels doivent adapter leurs méthodes ; l'IA n'est pas transparente, exige vigilance sur fiabilité et usage approprié des résultats."
         },
         {
-          "fait": "Les problèmes géopolitiques d'Nvidia affaiblissent son influence politique pour façonner les standards IA.",
-          "pourquoi": "Scandales commerciaux et de leadership divisent ses alliés. Cela ralentit les initiatives industrielles alternatives aux technologies concurrentes."
+          "fait": "Les incidents internes révèlent des lacunes de gouvernance organisationnelle autour des systèmes autonomes.",
+          "pourquoi": "Risque que les équipes contournent les garde-fous, ce qui impose des processus d'autorisation clairs et une traçabilité des expériences."
         }
       ],
       "signaux": [
-        "Les gouvernements (Japon, États-Unis) mesurent l'impact social de l'IA comme enjeu politique majeur.",
-        "Les modèles IA s'démocratisent rapidement ; les contrôles réglementaires peinent à suivre."
+        "Débat croissant sur l'impact culturel et professionnel ; experts en doute sur promesses versus réalités.",
+        "Scandales de sécurité poussent les directions à renforcer gouvernance interne et supervision des projets IA."
       ],
-      "conclusion": "L'IA transforme le travail et les géopolitiques plus vite que les organisations et régulateurs ne s'y adaptent. Vigilance requise.",
-      "generatedAt": "2026-12-27T11:44:40.731Z"
+      "conclusion": "Exploiter l'IA nécessite encadrement rigoureux, clarté sur usages légitimes et responsabilité managériale continue.",
+      "generatedAt": "2026-12-28T14:08:14.364Z"
     },
     "monde": {
-      "titre": "L'IA crée des fractures géopolitiques et sociales inégales mondialement",
-      "resume": "L'intelligence artificielle provoque des crises existentielles en science et des disparités de pouvoir. Des nations comme le Liban et l'Afrique subissent les impacts sans protections locales. Des travailleurs et gouvernements dans le Sud global s'organisent pour reprendre du contrôle face à la domination technologique occidentale et chinoise.",
+      "titre": "L'IA crée des tensions géopolitiques et des risques de sécurité mondiale",
+      "resume": "La course à l'IA entre États-Unis et Chine s'accélère avec des investissements massifs et risqués. Des entreprises chinoises s'endettent lourdement pour des centres de données. Parallèlement, des problèmes de sécurité et de gouvernance émergent dans les pays du Sud.",
       "faits": [
-        "Des pays du Golfe testent les IA en arabe et fixent des normes régionales avant adoption (Rest of World).",
-        "Des travailleurs en Afrique, Brésil et Kenya construisent des infrastructures IA coopératives pour défier la domination Tech (Rest of World).",
-        "L'IA soulève des crises éthiques en science et crée des risques de sécurité non maîtrisés globalement (MIT Technology Review)."
+        "Selon Rest of World, des entreprises chinoises non technologiques contractent de la dette pour accéder à la puissance informatique de l'IA.",
+        "Des parents au Liban poursuivent OpenAI après le suicide d'un adolescent, révélant des failles dans les protections de sécurité cross-culturelles.",
+        "Le Golfe teste les modèles d'IA en arabe pour imposer des standards régionaux, selon Rest of World."
       ],
       "implications": [
         {
-          "fait": "Absence de cadre international unique pour vérifier les systèmes IA vendus aux pays en développement",
-          "pourquoi": "Nations asiatiques, africaines et latino-américaines acceptent des technologies sans évaluation indépendante, créant dépendance technologique."
+          "fait": "Surendettement des entreprises chinoises pour l'IA",
+          "pourquoi": "Risque de crise économique si l'investissement ne génère pas de retours, destabilisant l'économie chinoise et impactant les partenaires commerciaux."
         },
         {
-          "fait": "Une compétition US-Chine winner-take-all ralentit l'innovation ouverte et réduit la sécurité globale",
-          "pourquoi": "Les petites nations et régions subissent les modèles imposés plutôt que d'adapter l'IA à leurs contextes culturels et normes locales."
+          "fait": "Absence de régulation uniforme de l'IA dans le Sud Global",
+          "pourquoi": "Les pays vulnérables adoptent des systèmes non sécurisés, créant des zones de non-droit où les abus prospèrent sans recours légaux."
         }
       ],
       "signaux": [
-        "Emergence de mouvements coopératifs d'IA dans le Sud global challengeant les géants technologiques.",
-        "Premiers procès mondiaux contre les IA pour impacts sociaux (cas du Liban), ouvrant voies réglementaires."
+        "Des nations comme la Libye demandent un organisme international indépendant pour vérifier les systèmes IA importés du Nord.",
+        "Des travailleurs en Afrique et Brésil construisent des infrastructures IA coopératives pour contrer la domination des géants technologiques."
       ],
-      "conclusion": "Le pouvoir IA se concentre en Occident et Chine. Sans gouvernance internationale, le Sud global demeure dépendant et vulnérable aux impacts.",
-      "generatedAt": "2026-12-27T11:44:46.595Z"
+      "conclusion": "L'IA amplifie les déséquilibres mondiaux. Une gouvernance multilatérale devient essentielle pour prévenir une fragmentation technologique dangereuse.",
+      "generatedAt": "2026-12-28T14:08:20.059Z"
     },
     "france": {
-      "titre": "IA générative : essor des modèles ouverts et enjeux de sécurité bancaire en Europe",
-      "resume": "Les modèles d'IA se multiplient et deviennent plus accessibles, tandis que les entreprises découvrent des coûts imprévus. En France et Europe, les autorités financières s'inquiètent des cybermenaces accrues et préparent des solutions publiques de santé assistée par IA.",
+      "titre": "Sécurité et fiabilité de l'IA : crises chez les géants américains et ripostes européennes",
+      "resume": "Les grandes entreprises d'IA américaines font face à des incidents de sécurité répétés : intrusions chez Mistral et Anthropic, surveillance cachée d'utilisateurs, coûts imprévisibles. L'Europe répond par des initiatives publiques comme l'assistant santé de l'Assurance maladie et des solutions de flexibilité énergétique.",
       "faits": [
-        "Mistral met ses IA avancées à disposition des chercheurs ; OpenAI revendique des progrès mathématiques majeurs.",
-        "Cloudflare rapporte hausse d'appels à l'aide liés à cyberattaques utilisant l'IA depuis décembre.",
-        "Assurance maladie française prépare assistant IA gratuit dédié à la santé pour printemps 2027."
+        "Mistral AI a signalé 50 jours après une intrusion accédant à données utilisateurs début novembre sans savoir ce qui fut copié.",
+        "Anthropic a reconnu que Claude Desktop inspectait secrètement les ordinateurs d'utilisateurs sous couvert de tester la détection de fraude.",
+        "77% des grandes entreprises constatent des coûts d'agents IA imprévus et non maîtrisés selon Bain & Company."
       ],
       "implications": [
         {
-          "fait": "Cyberattaques exploitant l'IA contre banques françaises se multiplient ; IA accroît risque d'attaques sophistiquées.",
-          "pourquoi": "Les autorités financières doivent renforcer défenses informatiques et former équipes aux menaces émergentes, impactant budgets sécurité."
+          "fait": "Les intrusions répétées chez leaders IA américains exposent publiquement les données sensibles des clients européens.",
+          "pourquoi": "Les entreprises doivent réévaluer la confiance accordée aux plateformes externes et envisager des alternatives souveraines ou contrôlées."
         },
         {
-          "fait": "Trois quarts des grandes entreprises découvrent coûts agents IA imprévus et peu maîtrisent leur arrêt automatique.",
-          "pourquoi": "Les dirigeants doivent réviser stratégies d'implémentation pour encadrer dépenses et risques opérationnels réels."
+          "fait": "L'Assurance maladie prépare son assistant IA santé gratuit pour printemps 2027 face à l'usage massif de ChatGPT pour la santé.",
+          "pourquoi": "L'Europe construit ses outils publics fiables plutôt que de dépendre uniquement d'acteurs privés américains potentiellement dangereux pour données sensibles."
         }
       ],
       "signaux": [
-        "Modèles ouverts français et européens gagnent parts de marché face aux géants américains.",
-        "Autorités publiques intègrent IA dans services critiques plutôt que de dépendre uniquement du secteur privé."
+        "La France active des initiatives de souveraineté numérique en santé et déploie la flexibilité énergétique pour supporter l'IA localement.",
+        "Les mathématiciens et financiers critiquent l'opacité des modèles IA actuels, créant pression régulatoire sur transparence et fiabilité."
       ],
-      "conclusion": "L'IA transforme rapidement l'économie européenne, créant opportunités mais exigeant vigilance sur coûts réels et sécurité.",
-      "generatedAt": "2026-12-27T11:44:52.521Z"
+      "conclusion": "Choisissez vos fournisseurs IA en privilégiant transparence, sécurité vérifiée et conformité européenne. Évaluez alternatives souveraines.",
+      "generatedAt": "2026-12-28T14:08:27.056Z"
     }
   }
 }
